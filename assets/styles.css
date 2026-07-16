@@ -678,6 +678,30 @@ section { padding: 44px 0; }
 
 .footer-copyright { text-align: center; margin-top: 14px; }
 
+/* ---------- Breadcrumb ---------- */
+
+.breadcrumb {
+  font-family: 'Open Sans', Arial, sans-serif;
+  font-size: 14px;
+  color: var(--muted);
+  padding-top: 14px;
+  margin-bottom: 0;
+}
+
+.breadcrumb a { color: var(--link); text-decoration: none; }
+.breadcrumb a:hover { text-decoration: underline; }
+.breadcrumb .sep { color: var(--muted); margin: 0 8px; }
+
+/* ---------- Last updated line ---------- */
+
+.last-updated {
+  font-family: 'Open Sans', Arial, sans-serif;
+  font-size: 14px;
+  color: var(--muted);
+  text-align: center;
+  margin-bottom: 12px;
+}
+
 /* ---------- Utility ---------- */
 
 .mt-0 { margin-top: 0; }
