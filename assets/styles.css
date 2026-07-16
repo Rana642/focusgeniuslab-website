@@ -646,7 +646,7 @@ section { padding: 44px 0; }
   color: var(--muted);
 }
 
-.site-footer img { max-height: 40px; margin: 0 auto 8px; }
+.site-footer img { max-height: 40px; width: auto; margin: 0 auto 8px; }
 
 .footer-tagline {
   text-align: center;
