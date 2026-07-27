@@ -53,58 +53,41 @@
   }
   </script>
 
-  <!-- JSON-LD: ItemList -->
+  <!-- JSON-LD: ItemList (simple ListItem markup — no Product/merchant claims,
+       since only 2 of the 5 items are ones we actually promote as offers) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "ItemList",
+    "itemListOrder": "https://schema.org/ItemListOrderDescending",
+    "numberOfItems": 5,
     "itemListElement": [
       {
         "@type": "ListItem",
         "position": 1,
-        "item": {
-          "@type": "Product",
-          "name": "The Genius Switch",
-          "description": "Short daily audio program built around brain-hemisphere cooperation. Sold through ClickBank with a 90-day money-back guarantee.",
-          "offers": { "@type": "Offer", "price": "39", "priceCurrency": "USD" }
-        }
+        "name": "The Genius Switch",
+        "url": "https://focusgeniuslab.com/genius-switch-review"
       },
       {
         "@type": "ListItem",
         "position": 2,
-        "item": {
-          "@type": "Product",
-          "name": "Genius Wave",
-          "description": "Short daily audio program framed around the theta brainwave state. Sold through Digistore24 with a money-back guarantee.",
-          "offers": { "@type": "Offer", "price": "39", "priceCurrency": "USD" }
-        }
+        "name": "Genius Wave",
+        "url": "https://focusgeniuslab.com/genius-wave-review"
       },
       {
         "@type": "ListItem",
         "position": 3,
-        "item": {
-          "@type": "Product",
-          "name": "BrainTap",
-          "description": "Subscription-based audio and light-therapy platform with a large library, mobile app, and optional light-therapy headset. Aimed at long-term users."
-        }
+        "name": "BrainTap"
       },
       {
         "@type": "ListItem",
         "position": 4,
-        "item": {
-          "@type": "Product",
-          "name": "iAwake Technologies",
-          "description": "Long-running catalogue of individual brainwave audio tracks with a research-orientated marketing angle. Buy tracks individually or in bundles."
-        }
+        "name": "iAwake Technologies"
       },
       {
         "@type": "ListItem",
         "position": 5,
-        "item": {
-          "@type": "Product",
-          "name": "Free binaural beats (YouTube / Insight Timer)",
-          "description": "Free binaural beat and brainwave-entrainment audio widely available on YouTube and free meditation apps. Zero cost, mixed quality."
-        }
+        "name": "Free binaural beats (YouTube / Insight Timer)"
       }
     ]
   }
