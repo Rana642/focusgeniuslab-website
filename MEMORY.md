@@ -7,7 +7,8 @@
 - GA4 "Direct" traffic is mostly bots.
 - Backlinks: 8 domains, spam score 59.
 - ClickBank hoplinks resolve correctly. Genius Wave links match the official promolink.
-- MailerLite opt-in is a placeholder; MailerLite account has 0 forms.
+- MailerLite: account 2519063, embedded form "FocusGeniusLab Home Opt-in"
+  (id 206139228794389572, double opt-in) -> group "FocusGeniusLab Subscribers". Live on home page after upload.
 - Digistore24 (dashboard 2026-12-06): approved for The Genius Wave. Official
   promolink = `https://ingeniuswave.com/DSvsl/#aff=shoaib642` (same as site). 0 promoclicks in last 30 days.
   Genius Wave stats: $46.77, 75% commission, ~$40.48 net/sale, 15% cart
@@ -27,3 +28,4 @@ Format: `YYYY-MM-DD | what | why | result`
 - 2026-12-06 | Audit with GSC, GA4, DataForSEO, PageSpeed | zero sales | traffic/trust problem, not broken links
 - 2026-12-06 | Web research + checklist + CLAUDE/DESIGN/MEMORY docs; .htaccess blocks *.md and /docs | plan the fix | this PR
 - 2026-12-06 | Checked Digistore24 + MailerLite dashboards (user logged in) | P0 | approved for Genius Wave and site link is the official promolink (first read wrongly as not approved, corrected); no MailerLite form; disclosures and rel=sponsored already OK
+- 2026-12-06 | Created MailerLite group + embedded form, wired into index.html opt-in; success redirects to /thankyou; removed undelivered free-guide promise (home, thankyou, privacy); CSS cache-bust v=20261206 | P0 email capture | needs upload + one test signup

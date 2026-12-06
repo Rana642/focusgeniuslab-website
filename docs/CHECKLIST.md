@@ -12,9 +12,12 @@ are done and log them in [../MEMORY.md](../MEMORY.md).
 - [x] FTC disclosure line under the header on every money page (already
       present, checked 2026-12-06).
 - [x] Every affiliate link has `rel="sponsored"` (checked 2026-12-06).
-- [ ] MailerLite has 0 forms (checked 2026-12-06). Create a group + embedded
-      form, paste it in the home opt-in. The thank-you page promises a "free
-      guide" by email that nobody sends: fix with an automation or reword.
+- [x] MailerLite form created 2026-12-06 ("FocusGeniusLab Home Opt-in", group
+      "FocusGeniusLab Subscribers", double opt-in) and wired into the home
+      opt-in. Free-guide promise removed (no guide exists yet).
+- [ ] After upload: subscribe once with your own email to test, then check
+      the subscriber appears in the MailerLite group.
+- [ ] Later (P3): create the lead magnet + welcome automation in MailerLite.
 - [ ] GA4: add a bot filter view / segment so reports show real visitors.
 
 ## P1: recover Google trust (next 2-4 weeks)
