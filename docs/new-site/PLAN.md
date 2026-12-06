@@ -80,28 +80,30 @@ readable body text (18 px on mobile); high contrast.
 ### A. Decisions (owner)
 - [ ] Keep domain focusgeniuslab.com (recommended) or pick a new one.
 - [ ] Brand name and author: real name or stable pen name with true bio.
-- [ ] Approve stack (Astro + Cloudflare Workers).
+- [x] Approve stack (Astro + Cloudflare Workers). Owner approved plan 2026-12-06.
 - [ ] OK to create a new GitHub repo and a Cloudflare project.
 - [ ] Old repo: delete only after the new site is live and redirects work.
 
 ### B. Design first (next step)
-- [ ] DESIGN.md for the new site: colors, type, spacing, components.
-- [ ] Clickable UI mockups: home, review, comparison, article, about/author,
-      how-we-test. Owner approves before building.
+- [x] DESIGN.md for the new site: colors, type, spacing, components (new-site/DESIGN.md).
+- [x] Built as real templates (preview build with drafts): home, review, comparison,
+      guide, author, how-we-test. [ ] Owner approves the look.
 
 ### C. Build
-- [ ] Astro project, product data file, link component (tid / campaign key,
+- [x] Astro project, product data file, link component (tid / campaign key,
       `rel="sponsored noopener"`, `target="_blank"`).
-- [ ] Page templates: home, hub/pillar, article, review, comparison, author,
+- [x] Page templates: home, hub/pillar, article, review, comparison, author,
       how we test, disclosure, privacy, terms, contact, 404.
-- [ ] Components: quick verdict, pros/cons, comparison table + mobile cards,
+- [x] Components: quick verdict, pros/cons, comparison table + mobile cards,
       author box, FAQ (FAQPage schema only where it fits), TOC, opt-in, CTA.
 - [ ] SEO: titles, meta, canonical, sitemap, robots, Open Graph, Review /
       Article / Person schema only with honest data.
 - [ ] Performance: images AVIF/WebP with sizes, no layout shift, fonts
       preloaded; target Lighthouse 95+ mobile, LCP < 2.5 s.
 - [ ] Accessibility: contrast, alt text, keyboard focus, headings order.
-- [ ] Tracking: outbound_click, form_submit, scroll depth.
+- [x] Tracking: outbound_click, form_submit, scroll depth (same GTM container).
+- [x] Audit guards: audit.mjs + self-test + plan-guard + CI workflow (new-site/README.md).
+- [ ] MailerLite form action URL in src/data/site.ts.
 
 ### D. Content (honest, first-hand)
 - [ ] Buy and test both products; screenshots, notes, 7-day log.

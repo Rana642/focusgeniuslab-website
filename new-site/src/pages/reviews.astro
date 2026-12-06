@@ -1,0 +1,13 @@
+---
+import Base from '../layouts/Base.astro';
+import { getPosts, isMoney } from '../lib/posts';
+const reviews = (await getPosts()).filter(isMoney);
+---
+<Base title="Reviews" description="All our focus and brain-audio program reviews and comparisons, each based on our own test with proof and drawbacks.">
+  <div class="page-head"><div class="wrap"><h1>Reviews</h1><p class="lede">Every review here is based on our own use of the product. See <a href="/how-we-test">how we test</a>.</p></div></div>
+  <div class="wrap section">
+    {reviews.length
+      ? <div class="grid-2">{reviews.map((p) => <a class="card stretched" href={`/${p.id}`}><span class="pill">{p.data.kind}</span><h3>{p.data.title}</h3><p class="small muted">{p.data.description}</p></a>)}</div>
+      : <p>Our first tests are in progress. Reviews go live only after we have used the product ourselves.</p>}
+  </div>
+</Base>

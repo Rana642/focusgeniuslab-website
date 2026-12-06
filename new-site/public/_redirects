@@ -1,0 +1,6 @@
+# Old focusgeniuslab.com URLs -> new pages (Cloudflare Workers static assets support this file)
+# Discount pages are merged into the review (no doorway pages, docs/RESEARCH.md section 2)
+/genius-switch-discount  /genius-switch-review#price-and-refund  301
+/genius-wave-discount    /genius-wave-review#price-and-refund    301
+/best-brain-audio-programs-2026  /reviews  301
+/thankyou  /  301

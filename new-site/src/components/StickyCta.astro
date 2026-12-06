@@ -1,0 +1,7 @@
+---
+import AffiliateLink from './AffiliateLink.astro';
+import { products } from '../data/products';
+interface Props { product: string }
+const p = products[Astro.props.product];
+---
+<div class="sticky-cta"><span class="small"><strong>{p.name}</strong></span><AffiliateLink product={p.id} placement="sticky">Check price</AffiliateLink></div>

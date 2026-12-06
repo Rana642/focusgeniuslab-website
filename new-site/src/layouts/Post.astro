@@ -1,0 +1,103 @@
+---
+import Base from './Base.astro';
+import Disclosure from '../components/Disclosure.astro';
+import VerdictBox from '../components/VerdictBox.astro';
+import ProsCons from '../components/ProsCons.astro';
+import AuthorBox from '../components/AuthorBox.astro';
+import Faq from '../components/Faq.astro';
+import OptIn from '../components/OptIn.astro';
+import StickyCta from '../components/StickyCta.astro';
+import AffiliateLink from '../components/AffiliateLink.astro';
+import CompareTable from '../components/CompareTable.astro';
+import { authors } from '../data/authors';
+import { site } from '../data/site';
+import type { Post } from '../lib/posts';
+import { isMoney } from '../lib/posts';
+
+interface Props { post: Post; headings: { depth: number; slug: string; text: string }[] }
+const { post, headings } = Astro.props;
+const d = post.data;
+const author = authors[d.author];
+const money = isMoney(post);
+const mainProduct = d.products[0];
+const draft = d.status === 'draft';
+const updated = d.updated.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
+const url = new URL(`/${post.id}`, Astro.site).toString();
+
+const schema: Record<string, unknown>[] = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: d.title,
+    description: d.description,
+    dateModified: d.updated.toISOString(),
+    mainEntityOfPage: url,
+    author: { '@type': 'Person', name: author.name, url: new URL(`/author/${author.id}`, Astro.site).toString() },
+    publisher: { '@type': 'Organization', name: site.name },
+  },
+];
+const toc = headings.filter((h) => h.depth === 2);
+const kindLabel = { pillar: 'Guide', article: 'Article', review: 'Review', comparison: 'Comparison' }[d.kind];
+---
+<Base title={d.title} description={d.description} draft={draft} schema={schema}>
+  <div class="page-head">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › {money ? <a href="/reviews">Reviews</a> : <a href="/binaural-beats-for-focus">Focus audio guide</a>}</nav>
+      <span class:list={['pill', { 'pill-warn': draft }]}>{draft ? `${kindLabel} · draft` : kindLabel}</span>
+      <h1>{d.title}</h1>
+      <p class="lede">{d.description}</p>
+      <div class="byline">
+        <span>By <strong><a href={`/author/${author.id}`}>{author.name}</a></strong></span>
+        <span>Updated {updated}</span>
+        {d.kind === 'review' && <span>{d.testing.days > 0 ? `Tested for ${d.testing.days} days` : 'Not tested yet'}</span>}
+        <a href="/how-we-test">How we test</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap article-grid">
+    <article class="prose" data-kind={d.kind} data-status={d.status} data-tested-days={d.testing.days} data-evidence={d.testing.evidence.length}>
+      {d.products.length > 0 && <Disclosure />}
+
+      {d.answer && <div class="answer"><strong>Short answer</strong>{d.answer}</div>}
+
+      {d.kind === 'review' && d.verdict && mainProduct && <VerdictBox product={mainProduct} {...d.verdict} />}
+
+      {d.kind === 'comparison' && d.compare.length > 0 && <CompareTable ids={d.products} rows={d.compare} />}
+
+      {(d.pros.length > 0 || d.cons.length > 0) && <ProsCons pros={d.pros} cons={d.cons} />}
+
+      {d.kind === 'review' && (
+        <section aria-labelledby="proof-h">
+          <h2 id="proof-h">Our test: proof</h2>
+          {d.testing.evidence.length > 0
+            ? <div class="evidence">{d.testing.evidence.map((e) => <figure><img src={e.src} alt={e.alt} loading="lazy" /><figcaption>{e.caption}</figcaption></figure>)}</div>
+            : <div class="placeholder-box" data-missing-evidence>No first-hand proof yet. This review stays a draft until we buy the product, use it, and add our own screenshots and notes here.</div>}
+          {d.testing.method && <p>{d.testing.method}</p>}
+        </section>
+      )}
+
+      <slot />
+
+      <Faq items={d.faq} />
+
+      {d.sources.length > 0 && (
+        <section><h2>Sources</h2><ul class="small">{d.sources.map((s) => <li><a href={s.url} rel="noopener">{s.title}</a></li>)}</ul></section>
+      )}
+
+      {money && mainProduct && d.kind === 'review' && (
+        <p><AffiliateLink product={mainProduct} placement="final" /></p>
+      )}
+
+      <AuthorBox id={author.id} />
+      <OptIn />
+    </article>
+    {toc.length > 2 && (
+      <aside class="toc" aria-label="On this page">
+        <p class="small"><strong>On this page</strong></p>
+        <ol>{toc.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ol>
+      </aside>
+    )}
+  </div>
+  {d.kind === 'review' && mainProduct && <StickyCta product={mainProduct} />}
+</Base>

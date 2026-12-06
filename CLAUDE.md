@@ -43,3 +43,22 @@ brain/focus audio. Earns through ClickBank and Digistore24 (affiliate ID
 ## Deploy
 Upload changed files to Hostinger `public_html`. Do not upload `docs/`,
 `*.md` or `.git` (the `.htaccess` also blocks them in case they are uploaded).
+
+## New site (new-site/, Astro on Cloudflare Workers)
+The owner decided to rebuild the site (2026-12-06). New work happens in
+`new-site/`, following [docs/new-site/PLAN.md](docs/new-site/PLAN.md).
+The old HTML files stay until the new site is live and redirects work.
+
+Audit guards (must pass, never weaken them to get green):
+- Every PR: description has `Plan item: <A-E> ...` from PLAN.md, and
+  MEMORY.md activity log is updated (`new-site/scripts/plan-guard.mjs`).
+- `cd new-site && npm run check:preview` before every commit/PR (CI runs it).
+- `npm run check` (production rules) must pass before launch or any deploy.
+- Affiliate links only in `new-site/src/data/products.ts`, rendered by
+  `<AffiliateLink>`.
+- A post goes `status: published` only with first-hand proof (14+ days,
+  2+ own images, real drawbacks), a real author, and the owner's OK
+  (`Owner approved publish: yes` in the PR).
+- To change a rule in the audit, update PLAN.md/RESEARCH.md with the reason
+  first, in the same PR, and say so in the PR description.
+- Ask the owner before creating a repo, a Cloudflare project, DNS changes or deploying.

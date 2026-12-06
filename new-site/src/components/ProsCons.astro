@@ -1,0 +1,8 @@
+---
+interface Props { pros: string[]; cons: string[] }
+const { pros, cons } = Astro.props;
+---
+<div class="proscons" data-proscons>
+  <div class="pros"><h3>What we liked</h3><ul>{pros.map((x) => <li>{x}</li>)}</ul></div>
+  <div class="cons"><h3>Drawbacks</h3><ul>{cons.map((x) => <li>{x}</li>)}</ul></div>
+</div>

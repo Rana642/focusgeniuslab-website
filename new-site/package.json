@@ -1,0 +1,25 @@
+{
+  "name": "fgl-new-site",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "PREVIEW=1 astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "audit": "node scripts/audit.mjs",
+    "check": "npm run build && npm run audit && npm run audit:selftest",
+    "deploy": "npm run check && wrangler deploy",
+    "audit:selftest": "node scripts/audit-selftest.mjs",
+    "check:preview": "PREVIEW=1 npm run build && PREVIEW=1 npm run audit && npm run audit:selftest"
+  },
+  "dependencies": {
+    "astro": "^7.4.14"
+  },
+  "devDependencies": {
+    "node-html-parser": "^9.0.14",
+    "wrangler": "^4.171.0"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}
