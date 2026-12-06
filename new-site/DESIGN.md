@@ -8,7 +8,7 @@ Tokens live in `src/styles/global.css` (`:root`).
 | `--bg` / `--surface` | #ffffff / #f5f7fb | page / soft sections |
 | `--ink` / `--text` / `--muted` | #0b1530 / #26314d / #5b6680 | headings / body / meta |
 | `--accent` | #2a5bd7 | links, buttons, verdict border |
-| `--good` / `--bad` | #0f7f6f / #b4441b | pros / drawbacks |
+| `--good` / `--bad` | #0b6e60 / #b4441b | pros / drawbacks |
 | font | system UI stack | no web font = fast LCP |
 | body size | 18px, line-height 1.7, max 70ch | readability |
 | radius | 14px cards, pill buttons | |
@@ -29,3 +29,25 @@ Tokens live in `src/styles/global.css` (`:root`).
 One primary button style. Max 3 affiliate CTAs per review (verdict, final, sticky on mobile)
 plus table buttons on comparisons. Text says where it goes ("See the official ... page").
 No countdowns, stars, "only X left", or badges we did not earn.
+
+## Why these colors and fonts (decided 2026-12-06)
+- **Light and cool white, not cream/yellow.** The old site used cream (#fffeec) and warm
+  yellow, which looked like a sales page. Review sites people trust (Wirecutter style) use
+  white space and one calm color, so the content and proof stand out, not the decoration.
+- **One blue accent (#2a5bd7).** Blue reads as calm and trustworthy and is the color people
+  expect for links. Using it only for links and buttons means the eye goes straight to the
+  next action. Purple/teal from the old site were dropped to keep one clear CTA color.
+- **Green and orange only for pros and drawbacks.** Readers understand "good / careful"
+  at a glance; nothing else uses these colors.
+- **Contrast checked (WCAG AA needs 4.5:1 for text):** ink on white 18.0, body text 12.9,
+  muted 5.7, accent link 5.9, white on blue button 5.9, drawbacks orange 5.0, pros green
+  raised to #0b6e60 so it also passes.
+- **System font (no web font).** It shows the phone's or computer's own font (San
+  Francisco on iPhone/Mac, Segoe UI on Windows, Roboto on Android). No font download,
+  so pages load faster (old site LCP was 5.6 s on mobile; target is under 2.5 s, web.dev)
+  and text never jumps when a font arrives. The old Lora serif + Open Sans pair needed two
+  font downloads.
+- **18px body text, 1.7 line height, max ~70 characters per line** for easy reading on
+  phones and for older readers.
+- All values live in `src/styles/global.css` (`:root`), so changing a color or font is a
+  one-line edit.
