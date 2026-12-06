@@ -80,10 +80,9 @@ make a sale (a sale usually needs 50-100 affiliate clicks).
   is `https://www.checkout-ds24.com/redir/PRODUCT-ID/AFFILIATE/CAMPAIGNKEY`
   from Marketplace > Promote now > Copy promolink. Campaign key shows in
   Reports > Transactions. Do not use link shorteners.
-- Our Genius Wave product id is 547017 (from its checkout URL), so the
-  link should look like
-  `https://www.checkout-ds24.com/redir/547017/shoaib642/review` (confirm
-  in the Digistore24 dashboard first).
+- Checked in the dashboard 2026-12-06: for Genius Wave the vendor's
+  promolink is `https://ingeniuswave.com/DSvsl/#aff=shoaib642`, exactly what
+  the site uses, so Genius Wave tracking is correct.
 - ClickBank hoplinks already use `tid=` per placement. Good.
 
 ## 6. Site structure

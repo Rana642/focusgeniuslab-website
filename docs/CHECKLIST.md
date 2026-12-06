@@ -4,13 +4,9 @@ Why each step matters is in [RESEARCH.md](RESEARCH.md). Tick items as they
 are done and log them in [../MEMORY.md](../MEMORY.md).
 
 ## P0: fix tracking and trust (this week)
-- [ ] **Get approved for The Genius Wave on Digistore24.** Checked 2026-12-06:
-      marketplace shows "Request promotion" for vendor `thegeniuswave`, so
-      the account is NOT an approved affiliate and no Genius Wave sale would
-      have been credited.
-- [ ] Get the official Digistore24 promolink for Genius Wave (Marketplace >
-      Promote now > Copy promolink) and replace all 10 `#aff=shoaib642`
-      links. Use a campaign key per page (`review`, `compare`, `discount`...).
+- [x] Genius Wave approval on Digistore24: approved ("Copy promo link" shown, checked 2026-12-06).
+- [x] Official Genius Wave promolink from the dashboard is `https://ingeniuswave.com/DSvsl/#aff=shoaib642`, the same link the site already uses (checked 2026-12-06).
+- [ ] Optional: per-page campaign keys for Genius Wave. Test the format with Digistore24's "Test affiliate attribution" tool before changing links.
 - [ ] Test one ClickBank and one Digistore24 link with each network's
       test/attribution tool.
 - [x] FTC disclosure line under the header on every money page (already
