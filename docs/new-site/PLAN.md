@@ -78,7 +78,7 @@ readable body text (18 px on mobile); high contrast.
 ## 4. Checklist for the new site
 
 ### A. Decisions (owner)
-- [ ] Keep domain focusgeniuslab.com (recommended) or pick a new one.
+- [x] Keep domain focusgeniuslab.com (owner decided 2026-12-06).
 - [ ] Brand name and author: real name or stable pen name with true bio.
 - [x] Approve stack (Astro + Cloudflare Workers). Owner approved plan 2026-12-06.
 - [ ] OK to create a new GitHub repo and a Cloudflare project.
