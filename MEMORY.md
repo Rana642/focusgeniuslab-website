@@ -8,7 +8,11 @@
 - Backlinks: 8 domains, spam score 59.
 - Genius Wave links use `#aff=shoaib642` (not the official Digistore24
   promolink). ClickBank hoplinks resolve correctly.
-- MailerLite opt-in is a placeholder.
+- MailerLite opt-in is a placeholder; MailerLite account has 0 forms.
+- Digistore24 (checked in dashboard 2026-12-06): NOT approved for The Genius
+  Wave (shows "Request promotion"). 0 promoclicks in last 30 days.
+  Genius Wave stats: $46.77, 75% commission, ~$40.48 net/sale, 15% cart
+  conversion, 7.79% cancellations, online since 2024-04-05.
 - Content mix: ~85% money pages, ~15% informational.
 
 ## Decisions
@@ -23,3 +27,4 @@ Format: `YYYY-MM-DD | what | why | result`
 - 2026-07-28 | Discount pages, roundup, tracking.js | buy-intent pages | last content change
 - 2026-12-06 | Audit with GSC, GA4, DataForSEO, PageSpeed | zero sales | traffic/trust problem, not broken links
 - 2026-12-06 | Web research + checklist + CLAUDE/DESIGN/MEMORY docs; .htaccess blocks *.md and /docs | plan the fix | this PR
+- 2026-12-06 | Checked Digistore24 + MailerLite dashboards (user logged in) | P0 | not approved for Genius Wave; no MailerLite form; disclosures and rel=sponsored already OK

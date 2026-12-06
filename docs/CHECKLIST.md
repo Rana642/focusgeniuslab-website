@@ -4,15 +4,21 @@ Why each step matters is in [RESEARCH.md](RESEARCH.md). Tick items as they
 are done and log them in [../MEMORY.md](../MEMORY.md).
 
 ## P0: fix tracking and trust (this week)
+- [ ] **Get approved for The Genius Wave on Digistore24.** Checked 2026-12-06:
+      marketplace shows "Request promotion" for vendor `thegeniuswave`, so
+      the account is NOT an approved affiliate and no Genius Wave sale would
+      have been credited.
 - [ ] Get the official Digistore24 promolink for Genius Wave (Marketplace >
       Promote now > Copy promolink) and replace all 10 `#aff=shoaib642`
       links. Use a campaign key per page (`review`, `compare`, `discount`...).
 - [ ] Test one ClickBank and one Digistore24 link with each network's
       test/attribution tool.
-- [ ] Put the FTC disclosure at the top of every money page, near the first
-      link: "We earn a commission if you buy through links on this page."
-- [ ] Check every affiliate link has `rel="sponsored noopener"`.
-- [ ] Paste the real MailerLite embed in the home opt-in (or remove the form).
+- [x] FTC disclosure line under the header on every money page (already
+      present, checked 2026-12-06).
+- [x] Every affiliate link has `rel="sponsored"` (checked 2026-12-06).
+- [ ] MailerLite has 0 forms (checked 2026-12-06). Create a group + embedded
+      form, paste it in the home opt-in. The thank-you page promises a "free
+      guide" by email that nobody sends: fix with an automation or reword.
 - [ ] GA4: add a bot filter view / segment so reports show real visitors.
 
 ## P1: recover Google trust (next 2-4 weeks)
