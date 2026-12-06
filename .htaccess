@@ -37,4 +37,4 @@ RewriteRule ^(.+)$ $1.html [L]
 <FilesMatch "\.(md|gitignore)$">
   Require all denied
 </FilesMatch>
-RewriteRule ^(docs|\.git)(/|$) - [F,L]
+RewriteRule ^(docs|new-site|\.github|\.git)(/|$) - [F,L]
