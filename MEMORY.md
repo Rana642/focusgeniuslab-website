@@ -29,3 +29,4 @@ Format: `YYYY-MM-DD | what | why | result`
 - 2026-12-06 | Web research + checklist + CLAUDE/DESIGN/MEMORY docs; .htaccess blocks *.md and /docs | plan the fix | this PR
 - 2026-12-06 | Checked Digistore24 + MailerLite dashboards (user logged in) | P0 | approved for Genius Wave and site link is the official promolink (first read wrongly as not approved, corrected); no MailerLite form; disclosures and rel=sponsored already OK
 - 2026-12-06 | Created MailerLite group + embedded form, wired into index.html opt-in; success redirects to /thankyou; removed undelivered free-guide promise (home, thankyou, privacy); CSS cache-bust v=20261206 | P0 email capture | needs upload + one test signup
+- 2026-12-06 | Owner wants a brand-new site on Cloudflare (old repo deletion pending confirmation). Research + checklist + stack in docs/new-site/PLAN.md | redesign | recommended Astro static on Cloudflare Workers; next = UI design after owner OK
