@@ -35,3 +35,4 @@ Format: `YYYY-MM-DD | what | why | result`
 - 2026-12-06 | Documented why colors/fonts were chosen (new-site/DESIGN.md), contrast checked, pros green darkened to #0b6e60 to pass AA; opened GitHub Settings > Actions for owner to enable CI | owner asked | waiting on owner to allow Actions
 - 2026-12-06 | Added new-site/.nvmrc (Node 22) so Cloudflare builds and local dev use the Node version Astro 7 needs | owner enabled GitHub Actions | first CI run on PR 2
 - 2026-12-06 | Old site .htaccess now also blocks /new-site and /.github if the repo is uploaded to Hostinger by hand | owner enabled Actions | first CI run on PR 2
+- 2026-12-07 | PR 1 merged by owner; PR 2 retargeted to main and main merged in | so CI guards run on PR 2 | waiting for checks
