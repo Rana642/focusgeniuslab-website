@@ -647,6 +647,15 @@ section { padding: 44px 0; }
   margin-bottom: 12px;
 }
 
+/* MailerLite embedded form inside .optin-box */
+.optin-box .ml-form-recaptcha {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 12px;
+}
+.optin-box .ml-error input { border-color: #dc2626; }
+.optin-box .ml-form-successBody p { margin: 12px 0 0; }
+
 /* ---------- Science / reference images ---------- */
 
 .ref-logos {

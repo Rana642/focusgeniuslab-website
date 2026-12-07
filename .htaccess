@@ -32,3 +32,9 @@ RewriteRule ^(.+)$ $1.html [L]
   ExpiresByType image/webp "access plus 30 days"
   ExpiresByType text/css "access plus 7 days"
 </IfModule>
+
+# Keep internal notes private if the repo folder is uploaded as-is
+<FilesMatch "\.(md|gitignore)$">
+  Require all denied
+</FilesMatch>
+RewriteRule ^(docs|\.git)(/|$) - [F,L]
