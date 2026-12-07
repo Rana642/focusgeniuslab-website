@@ -1,5 +1,7 @@
 # DESIGN.md: look and page structure
 
+> New site (rebuild, Dec 2026): see [new-site/DESIGN.md](new-site/DESIGN.md). This file describes the old static site.
+
 ## Visual system (from `assets/styles.css`)
 - Fonts: headings `Lora` (serif), body `Open Sans`.
 - Colors: navy `#0f172a` (headlines, theme), body `#1e293b`, secondary

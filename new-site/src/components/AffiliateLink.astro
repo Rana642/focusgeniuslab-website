@@ -1,0 +1,16 @@
+---
+// The ONLY way to render an affiliate link (audit guard checks rel/target/data attributes).
+import { affiliateUrl, products } from '../data/products';
+interface Props { product: string; placement: string; class?: string; block?: boolean }
+const { product, placement, class: cls = 'btn btn-primary', block = false } = Astro.props;
+const p = products[product];
+const href = affiliateUrl(product, placement);
+---
+<a
+  href={href}
+  class:list={[cls, { 'btn-block': block }]}
+  target="_blank"
+  rel="sponsored noopener"
+  data-aff={product}
+  data-placement={placement}
+><slot>Visit the official site: {p.name}</slot> <span aria-hidden="true">→</span></a>

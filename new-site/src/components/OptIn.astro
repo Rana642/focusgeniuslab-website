@@ -1,0 +1,16 @@
+---
+import { site } from '../data/site';
+---
+<section class="optin" aria-labelledby="optin-h">
+  <div>
+    <h2 id="optin-h">Get our test notes by email</h2>
+    <p>New tests and honest results, about twice a month. No spam, unsubscribe any time.</p>
+  </div>
+  {site.mailerliteAction
+    ? <form action={site.mailerliteAction} method="post" data-optin>
+        <label class="sr-only" for="optin-email">Email</label>
+        <input id="optin-email" type="email" name="fields[email]" required placeholder="you@example.com" autocomplete="email" />
+        <button class="btn btn-primary" type="submit">Subscribe</button>
+      </form>
+    : <p class="small" data-optin-pending>Sign-up form coming soon.</p>}
+</section>

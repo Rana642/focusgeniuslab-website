@@ -1,0 +1,23 @@
+---
+import AffiliateLink from './AffiliateLink.astro';
+import { products } from '../data/products';
+interface Props { product: string; summary: string; bestFor: string; skipIf: string }
+const { product, summary, bestFor, skipIf } = Astro.props;
+const p = products[product];
+---
+<section class="verdict" aria-labelledby="verdict-h" data-verdict>
+  <div class="verdict-head">
+    <h2 id="verdict-h">Quick verdict</h2>
+    <span class="pill">{p.network === 'clickbank' ? 'ClickBank' : 'Digistore24'}</span>
+  </div>
+  <p>{summary}</p>
+  <dl>
+    <dt>Good for</dt><dd>{bestFor}</dd>
+    <dt>Skip it if</dt><dd>{skipIf}</dd>
+    <dt>Format</dt><dd>{p.format}</dd>
+    <dt>Price</dt><dd>{p.price ?? 'See the current price on the official page'}</dd>
+    <dt>Refund</dt><dd>{p.guarantee}</dd>
+  </dl>
+  <AffiliateLink product={product} placement="verdict" block />
+  <p class="cta-note">Opens the official page in a new tab.</p>
+</section>

@@ -1,0 +1,24 @@
+---
+import { site } from '../data/site';
+const year = new Date().getFullYear();
+---
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <p><strong>{site.name}</strong><br /><span class="muted">{site.tagline}.</span></p>
+      <p class="small muted">Not medical advice. Audio programs are not a treatment for any condition. Talk to a doctor about health concerns.</p>
+    </div>
+    <ul>
+      <li><a href="/about">About</a></li>
+      <li><a href="/how-we-test">How we test</a></li>
+      <li><a href="/disclosure">Affiliate disclosure</a></li>
+      <li><a href="/contact">Contact</a></li>
+    </ul>
+    <ul>
+      <li><a href="/privacy">Privacy</a></li>
+      <li><a href="/terms">Terms</a></li>
+      <li><a href="/sitemap.xml">Sitemap</a></li>
+    </ul>
+  </div>
+  <div class="wrap"><p class="small muted">© {year} {site.name}</p></div>
+</footer>

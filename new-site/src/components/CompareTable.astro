@@ -1,0 +1,25 @@
+---
+import AffiliateLink from './AffiliateLink.astro';
+import { products } from '../data/products';
+interface Row { label: string; values: Record<string, string> }
+interface Props { ids: string[]; rows: Row[] }
+const { ids, rows } = Astro.props;
+---
+<table class="compare-table">
+  <thead><tr><th scope="col"><span class="sr-only">Feature</span></th>{ids.map((id) => <th scope="col">{products[id].name}</th>)}</tr></thead>
+  <tbody>
+    {rows.map((r) => (
+      <tr><th scope="row">{r.label}</th>{ids.map((id) => <td>{r.values[id] ?? '–'}</td>)}</tr>
+    ))}
+    <tr><th scope="row">Official page</th>{ids.map((id) => <td><AffiliateLink product={id} placement="table" class="btn btn-ghost">Check price</AffiliateLink></td>)}</tr>
+  </tbody>
+</table>
+<div class="compare-cards">
+  {ids.map((id) => (
+    <div class="card">
+      <h3>{products[id].name}</h3>
+      <dl>{rows.map((r) => <><dt>{r.label}</dt><dd>{r.values[id] ?? '–'}</dd></>)}</dl>
+      <AffiliateLink product={id} placement="cards" block>Check price</AffiliateLink>
+    </div>
+  ))}
+</div>

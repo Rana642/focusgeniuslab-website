@@ -1,0 +1,12 @@
+---
+import { authors } from '../data/authors';
+interface Props { id: string }
+const a = authors[Astro.props.id];
+---
+<aside class="author-box" data-author={a.id} data-author-placeholder={a.placeholder ? "true" : undefined}>
+  <div class="avatar" aria-hidden="true">{a.name.slice(0, 1)}</div>
+  <div>
+    <p><strong><a href={`/author/${a.id}`}>{a.name}</a></strong> · <span class="muted">{a.role}</span></p>
+    <p class="small muted">{a.bio}</p>
+  </div>
+</aside>
