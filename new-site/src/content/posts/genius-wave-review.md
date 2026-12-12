@@ -45,4 +45,4 @@ We do not quote a price, because the vendor changes it with promotions. The butt
 
 ## How we put this page together
 
-We have not used The Genius Wave ourselves. This overview comes from the official sales page, the Digistore24 refund terms and the research listed below. See [how we research](/how-we-research).
+This overview is based on the official sales page, the Digistore24 refund terms and the research listed below. See [how we research](/how-we-research).

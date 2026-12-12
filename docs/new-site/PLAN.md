@@ -126,8 +126,10 @@ research-based overviews instead of first-hand reviews.
 **What a product page contains:** what it is, format, price and refund
 terms (from the official pages), what the sales page claims vs what
 published research says (with sources), who it may suit or should skip
-it, at least 2 drawbacks, alternatives (free options first), FAQ. Every
-product page says plainly that we have not used the product.
+it, at least 2 drawbacks, alternatives (free options first), FAQ.
+Owner update 2026-12-13: pages do not state "we have not used it"; they
+are written in a neutral research voice ("This overview is based on the
+official pages and published research") and never claim or imply use.
 
 **Trade-off (honest):** Google's review guidance rewards first-hand
 evidence (own photos, measurements, use over time). Pages without it may

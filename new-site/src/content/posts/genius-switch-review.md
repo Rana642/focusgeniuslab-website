@@ -46,7 +46,7 @@ One-time price on the official page when we checked, with a 90-day money-back gu
 
 ## How we put this page together
 
-We have not used The Genius Switch ourselves. This overview comes from the official sales page, the ClickBank refund terms and the research listed below. See [how we research](/how-we-research).
+This overview is based on the official sales page, the ClickBank refund terms and the research listed below. See [how we research](/how-we-research).
 
 ## Alternatives
 

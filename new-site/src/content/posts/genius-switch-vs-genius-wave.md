@@ -22,7 +22,7 @@ compare:
 
 ## The short version
 
-Both are short daily audio programs with a 90-day refund. The main differences are where they are sold, how the price is shown, and what their sales pages promise. We have not used either one ourselves. This comparison comes from their official pages and published research.
+Both are short daily audio programs with a 90-day refund. The main differences are where they are sold, how the price is shown, and what their sales pages promise. This comparison is based on their official pages and published research.
 
 ## Who should pick which
 
