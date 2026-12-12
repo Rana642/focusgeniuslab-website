@@ -10,7 +10,7 @@ const posts = defineCollection({
     /** info = helps readers (no affiliate CTA needed); money = review/comparison/roundup */
     kind: z.enum(['pillar', 'article', 'review', 'comparison']),
     status: z.enum(['draft', 'published']).default('draft'),
-    author: z.string().default('owner'),
+    author: z.string().default('daniel-hart'),
     updated: z.coerce.date(),
     hub: z.string().optional(),
     /** Products this page links to (ids from src/data/products.ts) */

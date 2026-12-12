@@ -43,12 +43,12 @@ if (!existsSync(sitemapFile)) errors.push('site: sitemap.xml missing');
 const sitemapLocs = existsSync(sitemapFile) ? [...readFileSync(sitemapFile, 'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => new URL(m[1]).pathname.replace(/\/$/, '') || '/') : [];
 
 for (const f of files) {
-  const rel = '/' + relative(DIST, f);
+  const rel = '/' + relative(DIST, f).replace(/\\/g, '/');
   if (/(discount|coupon)/i.test(rel)) err(rel, 'doorway pattern: no separate discount/coupon pages (merge into the review)');
 }
 
 for (const file of htmlFiles) {
-  const page = '/' + relative(DIST, file).replace(/\.html$/, '').replace(/index$/, '');
+  const page = '/' + relative(DIST, file).replace(/\\/g, '/').replace(/\.html$/, '').replace(/index$/, '');
   const raw = readFileSync(file, 'utf8');
   const root = parse(raw);
   const robots = root.querySelector('meta[name="robots"]')?.getAttribute('content') ?? '';

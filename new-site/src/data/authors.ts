@@ -10,11 +10,11 @@ export interface Author {
 }
 
 export const authors: Record<string, Author> = {
-  owner: {
-    id: 'owner',
-    name: 'Site author (name to be set)',
+  // Stable pen name chosen with the owner (2026-12-13). The bio states only what the editor really does.
+  'daniel-hart': {
+    id: 'daniel-hart',
+    name: 'Daniel Hart',
     role: 'Editor',
-    bio: 'Owner to fill in: real name or stable pen name, true background, why you write about focus audio. No invented degrees or titles.',
-    placeholder: true,
+    bio: 'Daniel Hart is the editor of Focus Genius Lab. Daniel reads the published research on binaural beats and focus music, checks vendor sales pages and refund terms, and writes plain-English guides and comparisons so readers can decide before they buy.',
   },
 };

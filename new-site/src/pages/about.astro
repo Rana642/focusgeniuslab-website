@@ -1,10 +1,20 @@
 ---
 import Base from '../layouts/Base.astro';
+import { authors } from '../data/authors';
+import { site } from '../data/site';
+const editor = authors['daniel-hart'];
 ---
-<Base title="About" description="Who runs Focus Genius Lab and why we write about focus and brain-audio programs.">
+<Base title="About" description="Who runs Focus Genius Lab, what the site covers, and how it earns money from affiliate links to focus and brain-audio programs.">
   <div class="page-head"><div class="wrap"><h1>About</h1></div></div>
   <div class="wrap section prose">
-    <p data-owner-todo>Owner to write: who you are, why you started writing about focus audio, and how to reach you. Keep it true and specific. No invented degrees or titles.</p>
-    <p>Read <a href="/how-we-research">how we research</a> and our <a href="/disclosure">affiliate disclosure</a>.</p>
+    <p>Focus Genius Lab is a small site about focus audio: binaural beats, focus music and the paid programs built on them. We write plain guides first and product pages second, so you can try the free options before you spend money.</p>
+    <h2>Who writes it</h2>
+    <p>{editor.bio} <a href={`/author/${editor.id}`}>More about {editor.name}</a>.</p>
+    <h2>How we work</h2>
+    <p>Every product page is built from the official sales page, the refund terms and published research, with sources linked at the end. Each one lists drawbacks and says who should skip the product. Read <a href="/how-we-research">how we research</a>.</p>
+    <h2>How the site makes money</h2>
+    <p>Some links are affiliate links through ClickBank and Digistore24. If you buy through one, we earn a commission and you pay the same price. See our <a href="/disclosure">affiliate disclosure</a>.</p>
+    <h2>Get in touch</h2>
+    <p>Questions, corrections or a product you want us to look at: <a href={`mailto:${site.contactEmail}`}>{site.contactEmail}</a>.</p>
   </div>
 </Base>

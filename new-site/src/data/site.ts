@@ -3,6 +3,8 @@ export const site = {
   tagline: 'Focus audio, checked against research',
   // Existing Google Tag Manager container (pushes outbound_click / form_submit / scroll_75).
   gtmId: 'GTM-NDV8LHWX',
+  // Only place the contact email is set. Owner must create this mailbox before launch.
+  contactEmail: 'contact@focusgeniuslab.com',
   // MailerLite form "FocusGeniusLab Home Opt-in" (double opt-in). Action URL to be pasted from MailerLite embed code.
   mailerliteAction: '',
   disclosure:

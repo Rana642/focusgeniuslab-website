@@ -79,7 +79,7 @@ readable body text (18 px on mobile); high contrast.
 
 ### A. Decisions (owner)
 - [x] Keep domain focusgeniuslab.com (owner decided 2026-12-06).
-- [ ] Brand name and author: real name or stable pen name with true bio.
+- [x] Author: stable pen name "Daniel Hart" (owner asked for a non-Pakistani pen name, 2026-12-13); bio states only what the editor does.
 - [x] Approve stack (Astro + Cloudflare Workers). Owner approved plan 2026-12-06.
 - [ ] OK to create a new GitHub repo and a Cloudflare project.
 - [ ] Old repo: delete only after the new site is live and redirects work.
