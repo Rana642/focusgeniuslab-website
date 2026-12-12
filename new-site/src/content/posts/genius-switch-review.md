@@ -1,14 +1,16 @@
 ---
 title: "The Genius Switch review: what you get and what it costs"
-description: "The Genius Switch is a 7-minute daily audio track sold on ClickBank for $39. What you get, how refunds work, and what research says about focus audio."
+description: "Genius Switch review: a 7-minute daily audio track sold on ClickBank for $39 one-time. What you get, refund terms, drawbacks and what research says."
 kind: review
+keyword: "genius switch review"
+intent: commercial
 method: research
 status: draft
 updated: 2026-12-13
 hub: reviews
 products: [genius-switch]
 verdict:
-  summary: "A 7-minute daily audio track, sold as a one-time $39 download with a 90-day refund through ClickBank. Research on focus audio is mixed, so expect small effects at best. The refund window means you can try it and ask for your money back if it does nothing for you."
+  summary: "A 7-minute daily audio track for $39 one-time, with a 90-day ClickBank refund. Focus audio research shows small, mixed effects, so judge it within the refund window."
   bestFor: "People who want a short daily listening habit and are fine with headphones."
   skipIf: "You want proven medical effects, or you dislike audio-only programs."
 pros:
@@ -25,6 +27,10 @@ faq:
     a: "Yes. When we checked the official page it was a one-time digital purchase, not a subscription. Upsells may be offered after checkout."
   - q: "How do refunds work?"
     a: "ClickBank handles the refund. You ask ClickBank support within the 90-day window."
+  - q: "Do I need headphones for The Genius Switch?"
+    a: "Yes. The daily track is meant to be played with headphones or earbuds."
+  - q: "Is The Genius Switch a scam?"
+    a: "It is a real digital product sold through ClickBank, which handles payment and the 90-day refund. The big brain claims on its sales page are not backed by published research."
 sources:
   - title: "Garcia-Argibay, Santed & Reales (2019). Efficacy of binaural auditory beats in cognition, anxiety, and pain perception: a meta-analysis. Psychological Research."
     url: "https://doi.org/10.1007/s00426-018-1066-8"

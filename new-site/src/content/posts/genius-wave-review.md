@@ -1,14 +1,16 @@
 ---
 title: "The Genius Wave review: what you get and what the claims mean"
-description: "The Genius Wave is a 7-minute daily binaural-beat track sold through Digistore24. What you get, which sales claims we could not check, and what research says."
+description: "Genius Wave review: a 7-minute daily binaural-beat track sold through Digistore24. What you get, the refund, which claims hold up and the drawbacks."
 kind: review
+keyword: "genius wave review"
+intent: commercial
 method: research
 status: draft
 updated: 2026-12-13
 hub: reviews
 products: [genius-wave]
 verdict:
-  summary: "A 7-minute daily binaural-beat track, sold through Digistore24 with a 90-day refund. Binaural-beat research shows mixed, usually small effects, and we could not verify the creator claims on the sales page. If you already like binaural beats, the refund window lets you try it at low risk."
+  summary: "A 7-minute daily binaural-beat track with a 90-day Digistore24 refund. Binaural-beat research shows mixed, small effects, and the creator claims could not be verified."
   bestFor: "People who already like binaural beats and want a short, guided daily track."
   skipIf: "You expect a big change in IQ or memory, or you cannot use headphones."
 pros:
@@ -24,6 +26,8 @@ faq:
     a: "Yes. Binaural beats only work when each ear gets a slightly different tone, which needs headphones or earbuds."
   - q: "How do refunds work?"
     a: "Digistore24 handles payment and refunds. You request it through Digistore24 within the guarantee window."
+  - q: "Is The Genius Wave a scam?"
+    a: "It is a real digital product sold through Digistore24, which handles payment and the 90-day refund. The creator credentials and brainwave claims on its sales page could not be verified."
 sources:
   - title: "Garcia-Argibay, Santed & Reales (2019). Efficacy of binaural auditory beats in cognition, anxiety, and pain perception: a meta-analysis. Psychological Research."
     url: "https://doi.org/10.1007/s00426-018-1066-8"
@@ -46,3 +50,7 @@ We do not quote a price, because the vendor changes it with promotions. The butt
 ## How we put this page together
 
 This overview is based on the official sales page, the Digistore24 refund terms and the research listed below. See [how we research](/how-we-research).
+
+## Alternatives
+
+See how it stacks up against [The Genius Switch](/genius-switch-review) in our [Genius Switch vs Genius Wave comparison](/genius-switch-vs-genius-wave). Free binaural-beat tracks also exist. Try one for a week first.

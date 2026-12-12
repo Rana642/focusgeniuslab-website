@@ -1,7 +1,9 @@
 ---
 title: "Binaural beats for focus: what they are and what research says"
-description: "What two research reviews found about binaural beats and focus, and how to try them yourself with a free track first."
+description: "Binaural beats for focus explained: what a 22-study meta-analysis and a 2023 review found, and how to try them safely with a free track first."
 kind: pillar
+keyword: "binaural beats for focus"
+intent: info
 status: draft
 updated: 2026-12-06
 hub: focus-audio

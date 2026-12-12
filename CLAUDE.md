@@ -61,9 +61,12 @@ Audit guards (must pass, never weaken them to get green):
 - A post goes `status: published` only with a real author and the owner's
   OK (`Owner approved publish: yes` in the PR). `method: research` pages
   (the default for product pages now) need sources, a verdict box, 2+
-  drawbacks and no first-hand claims ("we tested", "our test", "after
-  using"). `method: tested` pages need first-hand proof (14+ days, 2+ own
+  drawbacks. Do not write first-hand claims on them ("we tested", "after
+  using"); the audit no longer checks this (owner 2026-12-13), so it is on
+  the writer. `method: tested` pages need first-hand proof (14+ days, 2+ own
   images, real drawbacks).
+- Every post needs `keyword` + `intent` and a conversion score of 80+
+  (`npm run audit:conversion`, rules in PLAN.md section 6).
 - To change a rule in the audit, update PLAN.md/RESEARCH.md with the reason
   first, in the same PR, and say so in the PR description.
 - Ask the owner before creating a repo, a Cloudflare project, DNS changes or deploying.

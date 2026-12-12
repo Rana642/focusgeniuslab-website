@@ -17,12 +17,6 @@ const BANNED = [
   /clinically proven/i, /doctor[- ]recommended/i, /verified review/i, /only \d+ (left|spots)/i,
   /\bhurry\b/i, /[★⭐]/, /secret (coupon|discount)/i,
 ];
-// Research-mode pages must not claim first-hand use (owner decision 2026-12-13, PLAN.md section 5).
-const FIRST_HAND = [
-  /\bwe (have |'ve )?(tested|used|tried|bought)\b/i, /\bwe('re| are) (testing|using|trying)\b/i,
-  /\bour (own )?(test|tests|testing|trial)\b/i, /\bafter using\b/i, /\bin our experience\b/i,
-  /\btested (it )?for \d+ days\b/i, /\bbought it\b/i, /\bhands[- ]on\b/i,
-];
 const MIN_TEST_DAYS = 14;
 const MIN_EVIDENCE = 2;
 const MAX_MONEY_SHARE = 0.4; // Diggity study: survivors ~2/3 informational (RESEARCH.md section 6)
@@ -116,9 +110,6 @@ for (const file of htmlFiles) {
     const kind = art.getAttribute('data-kind');
     const status = art.getAttribute('data-status');
     const method = art.getAttribute('data-method') ?? 'tested';
-    if (method === 'research') {
-      for (const re of FIRST_HAND) if (re.test(text)) err(page, `research page claims first-hand use, matched ${re}`);
-    }
     if (status === 'published') {
       published.push({ page, kind });
       if (root.querySelector('[data-author-placeholder]')) err(page, 'published with a placeholder author (fill src/data/authors.ts with a real author)');

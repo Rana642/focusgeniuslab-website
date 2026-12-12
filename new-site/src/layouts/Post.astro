@@ -58,7 +58,7 @@ const kindLabel = { pillar: 'Guide', article: 'Article', review: 'Review', compa
   </div>
 
   <div class="wrap article-grid">
-    <article class="prose" data-kind={d.kind} data-status={d.status} data-method={d.method} data-tested-days={d.testing.days} data-evidence={d.testing.evidence.length}>
+    <article class="prose" data-kind={d.kind} data-status={d.status} data-method={d.method} data-keyword={d.keyword} data-intent={d.intent} data-tested-days={d.testing.days} data-evidence={d.testing.evidence.length}>
       {d.products.length > 0 && <Disclosure />}
 
       {d.answer && <div class="answer"><strong>Short answer</strong>{d.answer}</div>}

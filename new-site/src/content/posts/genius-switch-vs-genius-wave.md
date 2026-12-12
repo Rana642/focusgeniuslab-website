@@ -1,7 +1,9 @@
 ---
 title: "Genius Switch vs Genius Wave: which one fits you?"
-description: "The Genius Switch and The Genius Wave side by side: format, price, refund and where each is sold. Research-based, with sources."
+description: "Genius Switch vs Genius Wave: format, price, refund and headphones compared side by side, plus which one fits which reader. Sources included."
 kind: comparison
+keyword: "genius switch vs genius wave"
+intent: commercial
 method: research
 status: draft
 updated: 2026-12-13
@@ -18,6 +20,13 @@ compare:
     values: { genius-switch: "90 days", genius-wave: "90 days" }
   - label: Headphones
     values: { genius-switch: "Recommended", genius-wave: "Needed (binaural beats)" }
+faq:
+  - q: "Which is cheaper, The Genius Switch or The Genius Wave?"
+    a: "The Genius Switch showed $39 one-time on its official page. The Genius Wave's price changes with promotions, so check its official page."
+  - q: "Do both have a refund?"
+    a: "Yes. Both have a 90-day refund: ClickBank handles it for The Genius Switch, Digistore24 for The Genius Wave."
+  - q: "Do I need headphones for both?"
+    a: "The Genius Wave needs headphones because it uses binaural beats. Headphones are also recommended for The Genius Switch."
 ---
 
 ## The short version

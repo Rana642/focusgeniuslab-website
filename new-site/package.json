@@ -7,10 +7,11 @@
     "build": "astro build",
     "preview": "astro preview",
     "audit": "node scripts/audit.mjs",
-    "check": "npm run build && npm run audit && npm run audit:selftest",
+    "check": "npm run build && npm run audit && npm run audit:conversion && npm run audit:selftest",
     "deploy": "npm run check && wrangler deploy",
     "audit:selftest": "node scripts/audit-selftest.mjs",
-    "check:preview": "cross-env PREVIEW=1 npm run build && cross-env PREVIEW=1 npm run audit && npm run audit:selftest"
+    "audit:conversion": "node scripts/conversion-audit.mjs",
+    "check:preview": "cross-env PREVIEW=1 npm run build && cross-env PREVIEW=1 npm run audit && cross-env PREVIEW=1 npm run audit:conversion && npm run audit:selftest"
   },
   "dependencies": {
     "astro": "^7.4.14"
