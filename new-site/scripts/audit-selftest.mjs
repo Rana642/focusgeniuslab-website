@@ -4,6 +4,7 @@ import { mkdtempSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { spawnSync } from 'node:child_process';
+import { fileURLToPath } from 'node:url';
 
 const dir = mkdtempSync(join(tmpdir(), 'audit-'));
 writeFileSync(join(dir, 'sitemap.xml'), '<urlset><url><loc>https://x.test/bad</loc></url></urlset>');
@@ -18,7 +19,7 @@ writeFileSync(join(dir, 'bad.html'), `<!doctype html><html lang="en"><head><titl
 <article data-kind="review" data-status="published" data-tested-days="0" data-evidence="0"></article>
 </main></body></html>`);
 
-const r = spawnSync('node', [new URL('./audit.mjs', import.meta.url).pathname], { env: { ...process.env, AUDIT_DIST: dir + '/' }, encoding: 'utf8' });
+const r = spawnSync('node', [fileURLToPath(new URL('./audit.mjs', import.meta.url))], { env: { ...process.env, AUDIT_DIST: dir + '/' }, encoding: 'utf8' });
 const out = r.stdout + r.stderr;
 const expect = [
   'doorway pattern', 'exactly one <h1>', 'img without alt', 'not built by <AffiliateLink>', 'rel="sponsored noopener"',

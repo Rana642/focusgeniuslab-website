@@ -4,9 +4,10 @@
 // Production mode is the default; PREVIEW=1 allows draft pages (they must be noindex).
 import { readFileSync, readdirSync, statSync, existsSync } from 'node:fs';
 import { join, relative } from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { parse } from 'node-html-parser';
 
-const DIST = process.env.AUDIT_DIST ?? new URL('../dist/', import.meta.url).pathname;
+const DIST = process.env.AUDIT_DIST ?? fileURLToPath(new URL('../dist/', import.meta.url));
 const PREVIEW = process.env.PREVIEW === '1';
 const AFF_ID = 'shoaib642';
 const AFF_HOST = /(hop\.clickbank\.net|\.hop\.clickbank\.net|ingeniuswave\.com|checkout-ds24\.com|digistore24\.com\/redir)/i;
