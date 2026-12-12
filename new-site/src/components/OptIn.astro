@@ -1,16 +1,53 @@
 ---
+// MailerLite embedded form "FocusGeniusLab Home Opt-in" (account 2519063, form 206139228794389572,
+// group "FocusGeniusLab Subscribers", double opt-in). Same form as the old site.
+// reCAPTCHA + MailerLite scripts load only when the reader reaches or focuses the form (keeps pages fast).
 import { site } from '../data/site';
+const ml = site.mailerlite;
 ---
 <section class="optin" aria-labelledby="optin-h">
   <div>
     <h2 id="optin-h">Get new guides by email</h2>
-    <p>One email when a new guide or product page goes up, about twice a month. Every email has an unsubscribe link.</p>
+    <p>One email when a new guide or product page goes up, about twice a month. Every email has an unsubscribe link. <a href="/privacy" style="color:#fff">Privacy</a>.</p>
   </div>
-  {site.mailerliteAction
-    ? <form action={site.mailerliteAction} method="post" data-optin>
-        <label class="sr-only" for="optin-email">Email</label>
-        <input id="optin-email" type="email" name="fields[email]" required placeholder="Your email" autocomplete="email" />
-        <button class="btn btn-primary" type="submit">Subscribe</button>
+  <div id={`mlb2-${ml.embedId}`} class={`ml-form-embedContainer ml-subscribe-form ml-subscribe-form-${ml.embedId}`} data-ml-lazy>
+    <div class="ml-form-embedBody row-form">
+      <form class="ml-block-form" action={ml.action} data-code="" method="post" target="_blank" data-optin>
+        <div class="ml-field-group ml-field-email ml-validate-email ml-validate-required optin-row">
+          <label class="sr-only" for="optin-email">Email</label>
+          <input id="optin-email" type="email" class="form-control" name="fields[email]" required placeholder="Your email" autocomplete="email" aria-required="true" />
+          <button type="submit" class="btn btn-primary primary">Subscribe</button>
+          <button disabled style="display:none" type="button" class="btn loading">Sending...</button>
+        </div>
+        <div class="ml-form-recaptcha ml-validate-required"><div class="g-recaptcha" data-sitekey={ml.recaptchaSiteKey}></div></div>
+        <input type="hidden" name="ml-submit" value="1" />
+        <input type="hidden" name="anticsrf" value="true" />
       </form>
-    : <p class="small" data-optin-pending>Sign-up form coming soon.</p>}
+    </div>
+    <div class="ml-form-successBody row-success" style="display:none">
+      <p><strong>Almost done!</strong> Check your inbox and click the link to confirm your email.</p>
+    </div>
+  </div>
 </section>
+<script is:inline define:vars={{ embedId: ml.embedId, webformsJs: ml.webformsJs }}>
+  (function () {
+    var box = document.getElementById('mlb2-' + embedId);
+    if (!box || window.__mlLoaded) return;
+    window['ml_webform_success_' + embedId] = function () {
+      box.querySelector('.row-form').style.display = 'none';
+      box.querySelector('.row-success').style.display = 'block';
+      (window.dataLayer = window.dataLayer || []).push({ event: 'form_submit', page: location.pathname });
+    };
+    function load() {
+      if (window.__mlLoaded) return; window.__mlLoaded = true;
+      ['https://www.google.com/recaptcha/api.js', webformsJs].forEach(function (src) {
+        var s = document.createElement('script'); s.src = src; s.async = true; document.body.appendChild(s);
+      });
+    }
+    box.addEventListener('focusin', load, { once: true });
+    if ('IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (e) { if (e[0].isIntersecting) { io.disconnect(); load(); } }, { rootMargin: '400px' });
+      io.observe(box);
+    } else load();
+  })();
+</script>
