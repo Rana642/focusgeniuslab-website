@@ -24,6 +24,9 @@ const posts = defineCollection({
         skipIf: z.string(),
       })
       .optional(),
+    /** tested = we used it (needs testing.days + evidence). research = overview from the sales page,
+     *  official terms and published research; must not claim personal use (audit guard). */
+    method: z.enum(['tested', 'research']).default('tested'),
     pros: z.array(z.string()).default([]),
     cons: z.array(z.string()).default([]),
     faq: z.array(z.object({ q: z.string(), a: z.string() })).default([]),

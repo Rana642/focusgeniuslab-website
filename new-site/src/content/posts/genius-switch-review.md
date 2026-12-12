@@ -1,45 +1,53 @@
 ---
 title: "The Genius Switch review: what you get and what it costs"
-description: "The Genius Switch is a 7-minute daily audio track sold on ClickBank for $39. What you get, how refunds work, and how we are testing it."
+description: "The Genius Switch is a 7-minute daily audio track sold on ClickBank for $39. What you get, how refunds work, and what research says about focus audio."
 kind: review
+method: research
 status: draft
-updated: 2026-12-06
+updated: 2026-12-13
 hub: reviews
 products: [genius-switch]
 verdict:
-  summary: "A 7-minute daily audio track, sold as a one-time download with a 90-day refund. We have not tested it yet, so there is no verdict. This page stays a draft until we have."
-  bestFor: "People who want a simple, short daily listening habit and are fine with headphones."
+  summary: "A 7-minute daily audio track, sold as a one-time $39 download with a 90-day refund through ClickBank. Research on focus audio is mixed, so expect small effects at best. The refund window means you can try it and ask for your money back if it does nothing for you."
+  bestFor: "People who want a short daily listening habit and are fine with headphones."
   skipIf: "You want proven medical effects, or you dislike audio-only programs."
 pros:
   - "One-time price, no subscription (checked on the sales page)"
   - "Short daily routine, about 7 minutes"
   - "90-day refund through ClickBank"
 cons:
-  - "The sales page makes big brain claims that the science does not back up"
+  - "The sales page makes big brain claims that published research does not back up"
   - "Results are personal and hard to measure"
-  - "To be filled in after our own test"
-testing:
-  days: 0
-  evidence: []
+  - "Upsells may be offered after checkout"
+  - "Free focus tracks exist, and they may be enough to find out if this kind of audio helps you"
 faq:
   - q: "Is The Genius Switch a one-time payment?"
     a: "Yes. When we checked the official page it was a one-time digital purchase, not a subscription. Upsells may be offered after checkout."
   - q: "How do refunds work?"
     a: "ClickBank handles the refund. You ask ClickBank support within the 90-day window."
+sources:
+  - title: "Garcia-Argibay, Santed & Reales (2019). Efficacy of binaural auditory beats in cognition, anxiety, and pain perception: a meta-analysis. Psychological Research."
+    url: "https://doi.org/10.1007/s00426-018-1066-8"
+  - title: "Ingendoh, Posny & Heine (2023). Binaural beats to entrain the brain? A systematic review. PLoS ONE 18(5): e0286023."
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10198548/"
 ---
 
 ## What it is
 
 The Genius Switch is a digital audio program. You listen to one track of about seven minutes a day, ideally with headphones. There is no app, course or supplement.
 
-## How we will test it
+## What research says about focus audio
 
-We will buy it with our own money, listen every day for at least 14 days, and keep a simple log: time of day, how focused we felt before and after (1 to 10), and anything that went wrong. Screenshots of the member area and our log go in the proof section above.
+A 2019 meta-analysis of 22 studies found a medium average effect of binaural beats on attention, memory, anxiety and pain. A 2023 systematic review found no clear proof that they change brainwaves. So focus audio may help some people a little. No published study we know of tests The Genius Switch itself. More in our [focus audio guide](/binaural-beats-for-focus).
 
 ## Price and refund
 
 One-time price on the official page when we checked, with a 90-day money-back guarantee handled by ClickBank. Prices change, so the button always goes to the current official page. We know of no working coupon code. Buy from the official page so the ClickBank refund applies.
 
+## How we put this page together
+
+We have not used The Genius Switch ourselves. This overview comes from the official sales page, the ClickBank refund terms and the research listed below. See [how we research](/how-we-research).
+
 ## Alternatives
 
-If you want binaural beats specifically, compare it with [The Genius Wave](/genius-wave-review) in our [side-by-side comparison](/genius-switch-vs-genius-wave). Free binaural-beat tracks also exist; read our [focus audio guide](/binaural-beats-for-focus) first.
+Compare it with [The Genius Wave](/genius-wave-review) in our [side-by-side comparison](/genius-switch-vs-genius-wave). Free binaural-beat tracks also exist. Try one for a week first.

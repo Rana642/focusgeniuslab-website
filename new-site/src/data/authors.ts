@@ -13,8 +13,8 @@ export const authors: Record<string, Author> = {
   owner: {
     id: 'owner',
     name: 'Site author (name to be set)',
-    role: 'Editor and tester',
-    bio: 'Owner to fill in: real name or stable pen name, true background, why you test focus audio. No invented degrees or titles.',
+    role: 'Editor',
+    bio: 'Owner to fill in: real name or stable pen name, true background, why you write about focus audio. No invented degrees or titles.',
     placeholder: true,
   },
 };

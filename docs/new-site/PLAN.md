@@ -106,16 +106,50 @@ readable body text (18 px on mobile); high contrast.
 - [ ] MailerLite form action URL in src/data/site.ts.
 
 ### D. Content (honest, first-hand)
-- [ ] Buy and test both products; screenshots, notes, 7-day log.
+- [x] ~~Buy and test both products~~ Owner decided 2026-12-13: research-based product pages instead (section 5).
 - [ ] 1 review per product, 1 comparison, pillar "binaural beats for focus"
       + 6-10 supporting articles before or soon after launch.
-- [ ] Author page + How we test page + disclosure page.
+- [ ] Author page + How we research page + disclosure page.
 
 ### E. Launch
 - [ ] Deploy preview, check all links with both networks' test tools.
 - [ ] 301 redirects old URLs -> new URLs; discount pages -> review sections.
 - [ ] Move DNS to Cloudflare, go live, submit sitemap in GSC, watch errors.
 - [ ] Log everything in MEMORY.md.
+
+## 5. Decision 2026-12-13: research-based product pages (no own testing)
+
+The owner decided not to buy or test the products. Their reasoning: the
+products sell well, so demand is proven. Product pages therefore become
+research-based overviews instead of first-hand reviews.
+
+**What a product page contains:** what it is, format, price and refund
+terms (from the official pages), what the sales page claims vs what
+published research says (with sources), who it may suit or should skip
+it, at least 2 drawbacks, alternatives (free options first), FAQ. Every
+product page says plainly that we have not used the product.
+
+**Trade-off (honest):** Google's review guidance rewards first-hand
+evidence (own photos, measurements, use over time). Pages without it may
+rank lower than tested reviews and are closer to what Google calls thin
+affiliate content. Product demand also says nothing about whether the
+product works for a reader. To make up for it:
+- stronger informational content (pillar guide + 6-10 supporting
+  articles), so money pages stay under 40% of published posts;
+- original work Google cannot find elsewhere: our own comparison tables,
+  plain summaries of the research, own diagrams and images;
+- never imply testing: no "we tested", "our test", "after using".
+
+**Audit changes (same PR):** posts get `method: tested | research`
+(default `tested`, the old strict rules). `research` pages skip the
+14-day / 2-image proof rule, but fail if the text claims personal use,
+need at least 1 source, a verdict box and 2+ drawbacks. Everything else
+stays: disclosure, banned hype, no rating schema, real author, owner
+publish sign-off. "How we test" became "How we research"
+(/how-we-test 301 to /how-we-research).
+
+If the owner later tests a product, switch that page to `method: tested`
+and add the proof; the old rules then apply again.
 
 ## Sources
 - Google, write high quality reviews: https://developers.google.com/search/docs/specialty/ecommerce/write-high-quality-reviews

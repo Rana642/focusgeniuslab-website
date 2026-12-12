@@ -7,23 +7,23 @@ const posts = await getPosts();
 const guides = posts.filter((p) => !isMoney(p));
 const reviews = posts.filter(isMoney);
 const steps = [
-  { n: '1', t: 'We buy it', d: 'With our own money, through the normal checkout. No free review copies.' },
-  { n: '2', t: 'We use it for 14+ days', d: 'Every day, with a short log: focus before and after, rated 1 to 10.' },
-  { n: '3', t: 'We check the claims', d: 'We hold the sales page up against published research and say what we could not verify.' },
-  { n: '4', t: 'We show the proof', d: 'Our own screenshots and notes go in the review, next to the drawbacks.' },
+  { n: '1', t: 'We read the official pages', d: 'Sales page, checkout and refund terms: format, price and guarantee, written down.' },
+  { n: '2', t: 'We check the claims', d: 'Each claim goes up against published studies. If we cannot verify it, we say so.' },
+  { n: '3', t: 'We list the drawbacks', d: 'At least two per product, plus who should skip it.' },
+  { n: '4', t: 'We point to free options', d: 'When a free track does the same job, we tell you before you pay.' },
 ];
 ---
-<Base title={site.name} description="We buy focus and brain-audio programs and use them for at least 14 days before we review them. Plus plain guides to binaural beats and focus music.">
+<Base title={site.name} description="Plain guides to binaural beats and focus music, plus research-based overviews of paid focus audio programs with drawbacks and sources.">
   <section class="hero">
     <div class="wrap">
-      <span class="pill">Focus audio, tested</span>
+      <span class="pill">Focus audio, checked against research</span>
       <h1>Find out if focus audio helps you before you pay for it</h1>
-      <p class="lede">We buy brain-audio and focus programs, use them for at least 14 days and write down what happened. Every review lists the drawbacks and says who should skip it. New to this? Start with the free guide.</p>
+      <p class="lede">We read what focus and brain-audio programs promise and check it against published research. Every product page lists the drawbacks and says who should skip it. New to this? Start with the free guide.</p>
       <div class="hero-actions">
         <a class="btn btn-primary" href="/binaural-beats-for-focus">Read the focus audio guide</a>
-        <a class="btn btn-ghost" href="/how-we-test">How we test</a>
+        <a class="btn btn-ghost" href="/how-we-research">How we research</a>
       </div>
-      <div class="trust-row"><span>Bought with our own money</span><span>14+ days of use before a verdict</span><span>Drawbacks in every review</span><span>No fake ratings or testimonials</span></div>
+      <div class="trust-row"><span>Sources linked on every page</span><span>Drawbacks on every product page</span><span>No fake ratings or testimonials</span><span>Free options first</span></div>
     </div>
   </section>
 
@@ -41,13 +41,13 @@ const steps = [
       <div class="section-head"><h2>Reviews and comparisons</h2><a href="/reviews">All reviews →</a></div>
       {reviews.length
         ? <div class="grid-3">{reviews.map((p) => <a class="card stretched" href={`/${p.id}`}><span class="pill">{p.data.kind === 'review' ? 'Review' : 'Comparison'}</span><h3>{p.data.title}</h3><p class="small muted">{p.data.description}</p></a>)}</div>
-        : <p class="muted">No reviews yet. A review goes live only after we have bought the product and used it for at least 14 days.</p>}
+        : <p class="muted">Product overviews are being written.</p>}
     </div>
   </section>
 
   <section class="section">
     <div class="wrap">
-      <h2>How every review is made</h2>
+      <h2>How every product page is made</h2>
       <div class="grid-2">{steps.map((s) => <div class="card"><span class="pill">Step {s.n}</span><h3>{s.t}</h3><p class="small">{s.d}</p></div>)}</div>
       <OptIn />
     </div>

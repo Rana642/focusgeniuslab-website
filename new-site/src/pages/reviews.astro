@@ -3,11 +3,11 @@ import Base from '../layouts/Base.astro';
 import { getPosts, isMoney } from '../lib/posts';
 const reviews = (await getPosts()).filter(isMoney);
 ---
-<Base title="Reviews" description="All our focus and brain-audio program reviews and comparisons, each based on our own test with proof and drawbacks.">
-  <div class="page-head"><div class="wrap"><h1>Reviews</h1><p class="lede">Every review here is based on our own use of the product. See <a href="/how-we-test">how we test</a>.</p></div></div>
+<Base title="Reviews" description="Research-based overviews and comparisons of paid focus and brain-audio programs, with price, refund terms, drawbacks and sources.">
+  <div class="page-head"><div class="wrap"><h1>Reviews</h1><p class="lede">These pages are built from official pages, refund terms and published research. We have not used the products ourselves. See <a href="/how-we-research">how we research</a>.</p></div></div>
   <div class="wrap section">
     {reviews.length
       ? <div class="grid-2">{reviews.map((p) => <a class="card stretched" href={`/${p.id}`}><span class="pill">{p.data.kind}</span><h3>{p.data.title}</h3><p class="small muted">{p.data.description}</p></a>)}</div>
-      : <p>No reviews yet. A review goes live only after we have bought the product and used it for at least 14 days.</p>}
+      : <p>Product overviews are being written.</p>}
   </div>
 </Base>
