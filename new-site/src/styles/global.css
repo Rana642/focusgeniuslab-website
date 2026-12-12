@@ -188,3 +188,6 @@ p, ul, ol { margin: 0 0 var(--s4); }
   body:has(.sticky-cta) { padding-bottom: 76px; }
 }
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.optin-row { display: flex; gap: var(--s2); flex-wrap: wrap; }
+.optin .g-recaptcha { margin-top: var(--s3); min-height: 78px; }
+.optin .row-success p { color: #fff; margin: 0; }

@@ -103,7 +103,7 @@ readable body text (18 px on mobile); high contrast.
 - [ ] Accessibility: contrast, alt text, keyboard focus, headings order.
 - [x] Tracking: outbound_click, form_submit, scroll depth (same GTM container).
 - [x] Audit guards: audit.mjs + self-test + plan-guard + CI workflow (new-site/README.md).
-- [ ] MailerLite form action URL in src/data/site.ts.
+- [x] MailerLite form (same form as old site) wired in OptIn, scripts lazy-loaded.
 
 ### D. Content (honest, first-hand)
 - [ ] Buy and test both products; screenshots, notes, 7-day log.

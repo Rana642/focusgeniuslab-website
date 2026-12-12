@@ -36,3 +36,4 @@ Format: `YYYY-MM-DD | what | why | result`
 - 2026-12-06 | Added new-site/.nvmrc (Node 22) so Cloudflare builds and local dev use the Node version Astro 7 needs | owner enabled GitHub Actions | first CI run on PR 2
 - 2026-12-06 | Old site .htaccess now also blocks /new-site and /.github if the repo is uploaded to Hostinger by hand | owner enabled Actions | first CI run on PR 2
 - 2026-12-07 | PR 1 merged by owner; PR 2 retargeted to main and main merged in | so CI guards run on PR 2 | waiting for checks
+- 2026-12-07 | PR 2 merged; workflow now registered on main. Wired the existing MailerLite form into the new site opt-in (lazy-loaded reCAPTCHA + MailerLite JS); added workflow_dispatch so guards can be run by hand | PLAN.md C | needs one test signup after launch
