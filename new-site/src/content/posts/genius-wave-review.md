@@ -1,13 +1,13 @@
 ---
-title: "The Genius Wave review: our honest test"
-description: "What The Genius Wave binaural-beat audio is, how it is sold, who it suits and what we found after using it. Claims checked, drawbacks included."
+title: "The Genius Wave review: what you get and what the claims mean"
+description: "The Genius Wave is a 7-minute daily binaural-beat track sold through Digistore24. What you get, which sales claims we could not check, and our test plan."
 kind: review
 status: draft
 updated: 2026-12-06
 hub: reviews
 products: [genius-wave]
 verdict:
-  summary: "A daily binaural-beat audio of about 7 minutes, sold through Digistore24 with a 90-day refund. Our verdict will be written after our own test. Until then this page stays a draft."
+  summary: "A 7-minute daily binaural-beat track, sold through Digistore24 with a 90-day refund. We have not tested it yet, so there is no verdict. This page stays a draft until we have."
   bestFor: "People who already like binaural beats and want a short, guided daily track."
   skipIf: "You expect a big change in IQ or memory, or you cannot use headphones."
 pros:
@@ -41,4 +41,4 @@ Same method as all our reviews: bought with our own money, at least 14 days of d
 
 ## Price and refund
 
-We do not quote a price, because the vendor changes it with promotions. The button always opens the current official page. Coupon sites do not have a special code for it: buy only from the official page so the Digistore24 refund applies.
+We do not quote a price, because the vendor changes it with promotions. The button always opens the current official page. We know of no working coupon code. Buy from the official page so the Digistore24 refund applies.

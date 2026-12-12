@@ -1,13 +1,13 @@
 ---
-title: "The Genius Switch review: our honest test"
-description: "What The Genius Switch is, what it costs, who it suits, and what we found after using it ourselves. Drawbacks included."
+title: "The Genius Switch review: what you get and what it costs"
+description: "The Genius Switch is a 7-minute daily audio track sold on ClickBank for $39. What you get, how refunds work, and how we are testing it."
 kind: review
 status: draft
 updated: 2026-12-06
 hub: reviews
 products: [genius-switch]
 verdict:
-  summary: "A short daily audio track sold as a one-time download with a 90-day refund window. Our verdict will be written after our own test. Until then this page stays a draft."
+  summary: "A 7-minute daily audio track, sold as a one-time download with a 90-day refund. We have not tested it yet, so there is no verdict. This page stays a draft until we have."
   bestFor: "People who want a simple, short daily listening habit and are fine with headphones."
   skipIf: "You want proven medical effects, or you dislike audio-only programs."
 pros:
@@ -38,7 +38,7 @@ We will buy it with our own money, listen every day for at least 14 days, and ke
 
 ## Price and refund
 
-One-time price on the official page when we checked, with a 90-day money-back guarantee handled by ClickBank. Prices change, so the button always goes to the current official page. Coupon sites do not have a special code for it: the official page is the only safe place to buy.
+One-time price on the official page when we checked, with a 90-day money-back guarantee handled by ClickBank. Prices change, so the button always goes to the current official page. We know of no working coupon code. Buy from the official page so the ClickBank refund applies.
 
 ## Alternatives
 

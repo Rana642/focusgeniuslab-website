@@ -8,6 +8,6 @@ const reviews = (await getPosts()).filter(isMoney);
   <div class="wrap section">
     {reviews.length
       ? <div class="grid-2">{reviews.map((p) => <a class="card stretched" href={`/${p.id}`}><span class="pill">{p.data.kind}</span><h3>{p.data.title}</h3><p class="small muted">{p.data.description}</p></a>)}</div>
-      : <p>Our first tests are in progress. Reviews go live only after we have used the product ourselves.</p>}
+      : <p>No reviews yet. A review goes live only after we have bought the product and used it for at least 14 days.</p>}
   </div>
 </Base>

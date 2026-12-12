@@ -8,7 +8,7 @@ export function getStaticPaths() {
 const { a } = Astro.props;
 const posts = (await getPosts()).filter((p) => p.data.author === a.id);
 ---
-<Base title={a.name} description={`${a.name}, ${a.role} at Focus Genius Lab. Background, how they test, and all their articles.`} noindex={a.placeholder}>
+<Base title={a.name} description={`${a.name}, ${a.role} at Focus Genius Lab. Their background and every article they wrote.`} noindex={a.placeholder}>
   <div class="page-head"><div class="wrap"><span class="pill">Author</span><h1>{a.name}</h1><p class="lede">{a.role}</p></div></div>
   <div class="wrap section prose">
     <p>{a.bio}</p>
