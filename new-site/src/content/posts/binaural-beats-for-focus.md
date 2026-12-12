@@ -1,7 +1,9 @@
 ---
 title: "Binaural beats for focus: what they are and what research says"
-description: "A plain guide to binaural beats for focus and study: how they work, what research found, how to try them safely, and free options first."
+description: "Binaural beats for focus explained: what a 22-study meta-analysis and a 2023 review found, and how to try them safely with a free track first."
 kind: pillar
+keyword: "binaural beats for focus"
+intent: info
 status: draft
 updated: 2026-12-06
 hub: focus-audio
@@ -22,7 +24,7 @@ sources:
 
 ## How binaural beats work
 
-Play a 200 Hz tone in the left ear and a 210 Hz tone in the right ear, and the brain perceives a 10 Hz "beat". The idea is that the brain's rhythm may follow that beat a little, which some people find calming or focusing.
+Play a 200 Hz tone in the left ear and a 210 Hz tone in the right ear, and the brain perceives a 10 Hz "beat". The idea is that the brain's rhythm may follow that beat a little, Some people say it helps them calm down or focus.
 
 ## What the research says
 
@@ -30,7 +32,7 @@ A 2019 meta-analysis pooled 22 studies and found a medium average effect on atte
 
 A 2023 systematic review looked at whether binaural beats really change brainwaves. Of 14 studies, 5 said yes, 8 said no and 1 was mixed, so the "brain follows the beat" idea is not proven.
 
-So binaural beats may help some people focus a bit. They are not a proven way to raise IQ or "switch on" a genius brain.
+So binaural beats may help some people focus a little. They are not a proven way to raise IQ or "switch on" a genius brain.
 
 ## How to try them
 
@@ -39,6 +41,6 @@ So binaural beats may help some people focus a bit. They are not a proven way to
 3. Try it for a week and write down how focused you felt (1 to 10).
 4. If it helps, a paid program may give you more structure. Read our [reviews](/reviews) first.
 
-## Paid programs we are testing
+## Paid programs we cover
 
-We are testing [The Genius Switch](/genius-switch-review) and [The Genius Wave](/genius-wave-review). See them [side by side](/genius-switch-vs-genius-wave).
+We have research-based overviews of [The Genius Switch](/genius-switch-review) and [The Genius Wave](/genius-wave-review). You can also see them [side by side](/genius-switch-vs-genius-wave).

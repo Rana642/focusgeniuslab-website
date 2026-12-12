@@ -10,7 +10,7 @@ const posts = defineCollection({
     /** info = helps readers (no affiliate CTA needed); money = review/comparison/roundup */
     kind: z.enum(['pillar', 'article', 'review', 'comparison']),
     status: z.enum(['draft', 'published']).default('draft'),
-    author: z.string().default('owner'),
+    author: z.string().default('daniel-hart'),
     updated: z.coerce.date(),
     hub: z.string().optional(),
     /** Products this page links to (ids from src/data/products.ts) */
@@ -24,6 +24,12 @@ const posts = defineCollection({
         skipIf: z.string(),
       })
       .optional(),
+    /** tested = we used it (needs testing.days + evidence). research = overview from the sales page,
+     *  official terms and published research; must not claim personal use (audit guard). */
+    method: z.enum(['tested', 'research']).default('tested'),
+    /** Primary search term (conversion audit: title, H1, description, slug, first 100 words) */
+    keyword: z.string().optional(),
+    intent: z.enum(['info', 'commercial', 'transactional']).optional(),
     pros: z.array(z.string()).default([]),
     cons: z.array(z.string()).default([]),
     faq: z.array(z.object({ q: z.string(), a: z.string() })).default([]),

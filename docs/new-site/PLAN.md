@@ -79,7 +79,7 @@ readable body text (18 px on mobile); high contrast.
 
 ### A. Decisions (owner)
 - [x] Keep domain focusgeniuslab.com (owner decided 2026-12-06).
-- [ ] Brand name and author: real name or stable pen name with true bio.
+- [x] Author: stable pen name "Daniel Hart" (owner asked for a non-Pakistani pen name, 2026-12-13); bio states only what the editor does.
 - [x] Approve stack (Astro + Cloudflare Workers). Owner approved plan 2026-12-06.
 - [ ] OK to create a new GitHub repo and a Cloudflare project.
 - [ ] Old repo: delete only after the new site is live and redirects work.
@@ -106,16 +106,89 @@ readable body text (18 px on mobile); high contrast.
 - [x] MailerLite form (same form as old site) wired in OptIn, scripts lazy-loaded.
 
 ### D. Content (honest, first-hand)
-- [ ] Buy and test both products; screenshots, notes, 7-day log.
+- [x] ~~Buy and test both products~~ Owner decided 2026-12-13: research-based product pages instead (section 5).
 - [ ] 1 review per product, 1 comparison, pillar "binaural beats for focus"
       + 6-10 supporting articles before or soon after launch.
-- [ ] Author page + How we test page + disclosure page.
+- [ ] Author page + How we research page + disclosure page.
 
 ### E. Launch
 - [ ] Deploy preview, check all links with both networks' test tools.
 - [ ] 301 redirects old URLs -> new URLs; discount pages -> review sections.
 - [ ] Move DNS to Cloudflare, go live, submit sitemap in GSC, watch errors.
 - [ ] Log everything in MEMORY.md.
+
+## 5. Decision 2026-12-13: research-based product pages (no own testing)
+
+The owner decided not to buy or test the products. Their reasoning: the
+products sell well, so demand is proven. Product pages therefore become
+research-based overviews instead of first-hand reviews.
+
+**What a product page contains:** what it is, format, price and refund
+terms (from the official pages), what the sales page claims vs what
+published research says (with sources), who it may suit or should skip
+it, at least 2 drawbacks, alternatives (free options first), FAQ.
+Owner update 2026-12-13: pages do not state "we have not used it"; they
+are written in a neutral research voice ("This overview is based on the
+official pages and published research") and never claim or imply use.
+
+**Trade-off (honest):** Google's review guidance rewards first-hand
+evidence (own photos, measurements, use over time). Pages without it may
+rank lower than tested reviews and are closer to what Google calls thin
+affiliate content. Product demand also says nothing about whether the
+product works for a reader. To make up for it:
+- stronger informational content (pillar guide + 6-10 supporting
+  articles), so money pages stay under 40% of published posts;
+- original work Google cannot find elsewhere: our own comparison tables,
+  plain summaries of the research, own diagrams and images;
+- never imply testing: no "we tested", "our test", "after using".
+
+**Audit changes (same PR):** posts get `method: tested | research`
+(default `tested`, the old strict rules). `research` pages skip the
+14-day / 2-image proof rule, but need at least 1 source, a verdict box and 2+ drawbacks. Everything else
+stays: disclosure, banned hype, no rating schema, real author, owner
+publish sign-off. "How we test" became "How we research"
+(/how-we-test 301 to /how-we-research).
+
+If the owner later tests a product, switch that page to `method: tested`
+and add the proof; the old rules then apply again.
+
+Owner update 2026-12-13 (later the same day): the owner asked to remove
+the audit check that failed research pages on first-hand phrases ("we
+tested", "after using"). Removed. The writing rule stays in CLAUDE.md:
+pages do not say we used or tested a product, because we have not.
+
+## 6. Conversion guard (owner request 2026-12-13)
+
+The owner asked for a guard focused on traffic and sales instead.
+`new-site/scripts/conversion-audit.mjs` scores every post page 0-100
+(share of checks passed). A published page under 80 fails the build; a
+draft under 80 is a warning. It runs in `npm run check` and
+`npm run check:preview`. Each post sets `keyword` (main search term,
+demand from DataForSEO in docs/RESEARCH.md) and `intent`
+(info / commercial / transactional).
+
+| Group | Check | Source / reason |
+|---|---|---|
+| Traffic | keyword in title, H1, meta description | Google title links + snippet docs: titles and descriptions should describe the page in the words people search |
+| Traffic | keyword in the first 100 words (lede + article) | SEO convention, not a Google rule; matches what the reader came for |
+| Traffic | slug = keyword | Google SEO starter guide: descriptive URLs |
+| Traffic | meta description 120-160 characters | convention; Google cuts long snippets, our base audit already needs 50-160 |
+| Traffic | 3+ internal links; info page links a review/comparison; money page links the pillar; no orphan pages | Google SEO starter guide: link related pages so people and Google find them; topic hub (section 1) |
+| Traffic | money page FAQ with 3+ questions | real buyer questions (price, refund, "is it a scam") match search queries |
+| Conversion | first CTA above the fold (first 25% of `<main>` or at most 150 visible words before it) | most readers skim (section 2) |
+| Conversion | review: verdict box with a CTA, pros and cons, mobile sticky CTA | section 2 UI patterns |
+| Conversion | 2-4 CTAs per product, each with its own placement id | "one CTA style, max 3 times" (section 2) + tid tracking per placement |
+| Conversion | comparison or alternatives section; price and refund info | Baymard: comparison features; buyers check price and guarantee first |
+| Conversion | info page: email opt-in | own audience (section 1, point 7) |
+| Speed | page weight under 300 KB (HTML + local CSS/JS/images), JS under 30 KB | Core Web Vitals (web.dev) |
+| Speed | images have width/height; images below the fold lazy-load | web.dev: optimize CLS; browser-level lazy loading |
+
+Sources for this section:
+- Google title links: https://developers.google.com/search/docs/appearance/title-link
+- Google snippets / meta description: https://developers.google.com/search/docs/appearance/snippet
+- Google SEO starter guide: https://developers.google.com/search/docs/fundamentals/seo-starter-guide
+- web.dev, optimize CLS: https://web.dev/articles/optimize-cls
+- web.dev, browser-level image lazy loading: https://web.dev/articles/browser-level-image-lazy-loading
 
 ## Sources
 - Google, write high quality reviews: https://developers.google.com/search/docs/specialty/ecommerce/write-high-quality-reviews

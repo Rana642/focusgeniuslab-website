@@ -7,15 +7,15 @@ const ml = site.mailerlite;
 ---
 <section class="optin" aria-labelledby="optin-h">
   <div>
-    <h2 id="optin-h">Get our test notes by email</h2>
-    <p>New tests and honest results, about twice a month. No spam, unsubscribe any time. <a href="/privacy" style="color:#fff">Privacy</a>.</p>
+    <h2 id="optin-h">Get new guides by email</h2>
+    <p>One email when a new guide or product page goes up, about twice a month. Every email has an unsubscribe link. <a href="/privacy" style="color:#fff">Privacy</a>.</p>
   </div>
   <div id={`mlb2-${ml.embedId}`} class={`ml-form-embedContainer ml-subscribe-form ml-subscribe-form-${ml.embedId}`} data-ml-lazy>
     <div class="ml-form-embedBody row-form">
       <form class="ml-block-form" action={ml.action} data-code="" method="post" target="_blank" data-optin>
         <div class="ml-field-group ml-field-email ml-validate-email ml-validate-required optin-row">
           <label class="sr-only" for="optin-email">Email</label>
-          <input id="optin-email" type="email" class="form-control" name="fields[email]" required placeholder="you@example.com" autocomplete="email" aria-required="true" />
+          <input id="optin-email" type="email" class="form-control" name="fields[email]" required placeholder="Your email" autocomplete="email" aria-required="true" />
           <button type="submit" class="btn btn-primary primary">Subscribe</button>
           <button disabled style="display:none" type="button" class="btn loading">Sending...</button>
         </div>

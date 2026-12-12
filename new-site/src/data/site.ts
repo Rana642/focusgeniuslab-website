@@ -1,8 +1,10 @@
 export const site = {
   name: 'Focus Genius Lab',
-  tagline: 'Honest tests of focus and brain-audio programs',
+  tagline: 'Focus audio, checked against research',
   // Existing Google Tag Manager container (pushes outbound_click / form_submit / scroll_75).
   gtmId: 'GTM-NDV8LHWX',
+  // Only place the contact email is set. Owner must create this mailbox before launch.
+  contactEmail: 'contact@focusgeniuslab.com',
   // MailerLite form "FocusGeniusLab Home Opt-in" (double opt-in), copied from the old site's embed (2026-12-06).
   mailerlite: {
     embedId: '49562211',
@@ -11,12 +13,12 @@ export const site = {
     webformsJs: 'https://groot.mailerlite.com/js/w/webforms.min.js?v83147fa8ce2d95cb73ece7f28b469519',
   },
   disclosure:
-    'We earn a commission if you buy through links on this page, at no extra cost to you. We only recommend what we have tested, and this never changes our verdict.',
+    'We earn a commission if you buy through links on this page. You pay the same price, and the commission does not change what we write.',
 };
 
 export const nav = [
   { href: '/binaural-beats-for-focus', label: 'Focus audio guide' },
   { href: '/reviews', label: 'Reviews' },
   { href: '/genius-switch-vs-genius-wave', label: 'Compare' },
-  { href: '/how-we-test', label: 'How we test' },
+  { href: '/how-we-research', label: 'How we research' },
 ];

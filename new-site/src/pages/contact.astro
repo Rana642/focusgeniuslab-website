@@ -1,9 +1,12 @@
 ---
 import Base from '../layouts/Base.astro';
+import { site } from '../data/site';
 ---
-<Base title="Contact" description="How to contact Focus Genius Lab with questions, corrections or review suggestions.">
+<Base title="Contact" description="How to contact Focus Genius Lab with questions, corrections or product suggestions. One email address, read by the editor.">
   <div class="page-head"><div class="wrap"><h1>Contact</h1></div></div>
   <div class="wrap section prose">
-    <p data-owner-todo>Owner to add a real contact email. We answer questions, fix mistakes quickly, and welcome product suggestions.</p>
+    <p>Email us at <a href={`mailto:${site.contactEmail}`}>{site.contactEmail}</a>.</p>
+    <p>Write to us if you spot a mistake, a price that has changed, or a product you want us to cover. If you need help with an order or a refund, contact ClickBank or Digistore24 directly. They handle payments for the products we cover, and we cannot see or change orders.</p>
+    <p>We do not give medical advice. For health questions, talk to a doctor.</p>
   </div>
 </Base>

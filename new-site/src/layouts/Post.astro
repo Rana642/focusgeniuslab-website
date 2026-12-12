@@ -21,6 +21,7 @@ const author = authors[d.author];
 const money = isMoney(post);
 const mainProduct = d.products[0];
 const draft = d.status === 'draft';
+const tested = d.method === 'tested';
 const updated = d.updated.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
 const url = new URL(`/${post.id}`, Astro.site).toString();
 
@@ -49,14 +50,15 @@ const kindLabel = { pillar: 'Guide', article: 'Article', review: 'Review', compa
       <div class="byline">
         <span>By <strong><a href={`/author/${author.id}`}>{author.name}</a></strong></span>
         <span>Updated {updated}</span>
-        {d.kind === 'review' && <span>{d.testing.days > 0 ? `Tested for ${d.testing.days} days` : 'Not tested yet'}</span>}
-        <a href="/how-we-test">How we test</a>
+        {d.kind === 'review' && tested && <span>{d.testing.days > 0 ? `Tested for ${d.testing.days} days` : 'Not tested yet'}</span>}
+        {money && !tested && <span>Research-based overview</span>}
+        <a href="/how-we-research">How we research</a>
       </div>
     </div>
   </div>
 
   <div class="wrap article-grid">
-    <article class="prose" data-kind={d.kind} data-status={d.status} data-tested-days={d.testing.days} data-evidence={d.testing.evidence.length}>
+    <article class="prose" data-kind={d.kind} data-status={d.status} data-method={d.method} data-keyword={d.keyword} data-intent={d.intent} data-tested-days={d.testing.days} data-evidence={d.testing.evidence.length}>
       {d.products.length > 0 && <Disclosure />}
 
       {d.answer && <div class="answer"><strong>Short answer</strong>{d.answer}</div>}
@@ -67,7 +69,7 @@ const kindLabel = { pillar: 'Guide', article: 'Article', review: 'Review', compa
 
       {(d.pros.length > 0 || d.cons.length > 0) && <ProsCons pros={d.pros} cons={d.cons} />}
 
-      {d.kind === 'review' && (
+      {d.kind === 'review' && tested && (
         <section aria-labelledby="proof-h">
           <h2 id="proof-h">Our test: proof</h2>
           {d.testing.evidence.length > 0
@@ -82,7 +84,7 @@ const kindLabel = { pillar: 'Guide', article: 'Article', review: 'Review', compa
       <Faq items={d.faq} />
 
       {d.sources.length > 0 && (
-        <section><h2>Sources</h2><ul class="small">{d.sources.map((s) => <li><a href={s.url} rel="noopener">{s.title}</a></li>)}</ul></section>
+        <section data-sources><h2>Sources</h2><ul class="small">{d.sources.map((s) => <li><a href={s.url} rel="noopener">{s.title}</a></li>)}</ul></section>
       )}
 
       {money && mainProduct && d.kind === 'review' && (

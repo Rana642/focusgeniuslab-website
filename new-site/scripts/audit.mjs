@@ -4,9 +4,10 @@
 // Production mode is the default; PREVIEW=1 allows draft pages (they must be noindex).
 import { readFileSync, readdirSync, statSync, existsSync } from 'node:fs';
 import { join, relative } from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { parse } from 'node-html-parser';
 
-const DIST = process.env.AUDIT_DIST ?? new URL('../dist/', import.meta.url).pathname;
+const DIST = process.env.AUDIT_DIST ?? fileURLToPath(new URL('../dist/', import.meta.url));
 const PREVIEW = process.env.PREVIEW === '1';
 const AFF_ID = 'shoaib642';
 const AFF_HOST = /(hop\.clickbank\.net|\.hop\.clickbank\.net|ingeniuswave\.com|checkout-ds24\.com|digistore24\.com\/redir)/i;
@@ -42,12 +43,12 @@ if (!existsSync(sitemapFile)) errors.push('site: sitemap.xml missing');
 const sitemapLocs = existsSync(sitemapFile) ? [...readFileSync(sitemapFile, 'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => new URL(m[1]).pathname.replace(/\/$/, '') || '/') : [];
 
 for (const f of files) {
-  const rel = '/' + relative(DIST, f);
+  const rel = '/' + relative(DIST, f).replace(/\\/g, '/');
   if (/(discount|coupon)/i.test(rel)) err(rel, 'doorway pattern: no separate discount/coupon pages (merge into the review)');
 }
 
 for (const file of htmlFiles) {
-  const page = '/' + relative(DIST, file).replace(/\.html$/, '').replace(/index$/, '');
+  const page = '/' + relative(DIST, file).replace(/\\/g, '/').replace(/\.html$/, '').replace(/index$/, '');
   const raw = readFileSync(file, 'utf8');
   const root = parse(raw);
   const robots = root.querySelector('meta[name="robots"]')?.getAttribute('content') ?? '';
@@ -108,10 +109,17 @@ for (const file of htmlFiles) {
   if (art) {
     const kind = art.getAttribute('data-kind');
     const status = art.getAttribute('data-status');
+    const method = art.getAttribute('data-method') ?? 'tested';
     if (status === 'published') {
       published.push({ page, kind });
       if (root.querySelector('[data-author-placeholder]')) err(page, 'published with a placeholder author (fill src/data/authors.ts with a real author)');
-      if (kind === 'review') {
+      if (kind === 'review' && method === 'research') {
+        if (!root.querySelector('[data-verdict]')) err(page, 'review without Quick verdict box');
+        if (root.querySelectorAll('.cons li').length < 2) err(page, 'review needs at least 2 real drawbacks');
+        if (!root.querySelectorAll('[data-sources] a').length) err(page, 'research review needs at least 1 source');
+        if (/to be (filled|written)/i.test(text)) err(page, 'review still contains "to be filled/written" text');
+      }
+      if (kind === 'review' && method !== 'research') {
         const days = Number(art.getAttribute('data-tested-days'));
         const ev = Number(art.getAttribute('data-evidence'));
         if (days < MIN_TEST_DAYS) err(page, `review published after ${days} test days (min ${MIN_TEST_DAYS})`);

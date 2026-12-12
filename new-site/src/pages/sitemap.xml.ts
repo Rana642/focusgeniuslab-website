@@ -3,7 +3,7 @@ import { getCollection } from 'astro:content';
 import { authors } from '../data/authors';
 
 // Only indexable URLs: published posts, static pages, real authors. Drafts never appear.
-const STATIC = ['', '/reviews', '/how-we-test', '/disclosure', '/about', '/contact', '/privacy', '/terms'];
+const STATIC = ['', '/reviews', '/how-we-research', '/disclosure', '/about', '/contact', '/privacy', '/terms'];
 
 export const GET: APIRoute = async ({ site }) => {
   const posts = (await getCollection('posts')).filter((p) => p.data.status === 'published');

@@ -16,7 +16,9 @@ brain/focus audio. Earns through ClickBank and Digistore24 (affiliate ID
 - **Log every activity** in MEMORY.md (date, what, why, result) in the same
   commit as the change.
 - People-first content only (Google helpful content + review guidelines).
-  Every review needs first-hand proof: our own screenshots/notes.
+  New site: product pages are research-based overviews (owner decision
+  2026-12-13, docs/new-site/PLAN.md section 5). Never claim we used or
+  tested a product unless we really did and have the proof.
 - Never invent testimonials, authors, credentials, ratings or "studies".
   Do not copy hype claims from vendor sales pages.
 - FTC disclosure near the top of every page with affiliate links.
@@ -56,9 +58,15 @@ Audit guards (must pass, never weaken them to get green):
 - `npm run check` (production rules) must pass before launch or any deploy.
 - Affiliate links only in `new-site/src/data/products.ts`, rendered by
   `<AffiliateLink>`.
-- A post goes `status: published` only with first-hand proof (14+ days,
-  2+ own images, real drawbacks), a real author, and the owner's OK
-  (`Owner approved publish: yes` in the PR).
+- A post goes `status: published` only with a real author and the owner's
+  OK (`Owner approved publish: yes` in the PR). `method: research` pages
+  (the default for product pages now) need sources, a verdict box, 2+
+  drawbacks. Do not write first-hand claims on them ("we tested", "after
+  using"); the audit no longer checks this (owner 2026-12-13), so it is on
+  the writer. `method: tested` pages need first-hand proof (14+ days, 2+ own
+  images, real drawbacks).
+- Every post needs `keyword` + `intent` and a conversion score of 80+
+  (`npm run audit:conversion`, rules in PLAN.md section 6).
 - To change a rule in the audit, update PLAN.md/RESEARCH.md with the reason
   first, in the same PR, and say so in the PR description.
 - Ask the owner before creating a repo, a Cloudflare project, DNS changes or deploying.
