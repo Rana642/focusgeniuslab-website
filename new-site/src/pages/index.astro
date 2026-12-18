@@ -1,6 +1,9 @@
 ---
 import Base from '../layouts/Base.astro';
 import OptIn from '../components/OptIn.astro';
+import Photo from '../components/Photo.astro';
+import { products } from '../data/products';
+import type { PhotoId } from '../data/photos';
 import { getPosts, isMoney } from '../lib/posts';
 import { site } from '../data/site';
 const posts = await getPosts();
@@ -15,7 +18,8 @@ const steps = [
 ---
 <Base home title={`${site.name}: ${site.tagline}`} description="Plain guides to binaural beats and focus music, plus research-based overviews of paid focus audio programs with drawbacks and sources.">
   <section class="hero">
-    <div class="wrap">
+    <div class="wrap hero-grid">
+      <div>
       <span class="pill">Focus audio, checked against research</span>
       <h1>Find out if focus audio helps you before you pay for it</h1>
       <p class="lede">We read what focus and brain-audio programs promise and check it against published research. Every product page lists the drawbacks and says who should skip it. New to this? Start with the free guide. Already looking at a program? Compare the two we cover.</p>
@@ -24,6 +28,8 @@ const steps = [
         <a class="btn btn-ghost" href="/genius-switch-vs-genius-wave">Compare the two programs</a>
       </div>
       <div class="trust-row"><span>Sources linked on every page</span><span>Drawbacks on every product page</span><span>No fake ratings or testimonials</span><span>Free options first</span><a href="/how-we-research">How we research →</a></div>
+      </div>
+      <figure class="hero-photo"><Photo id="focus-reading-headphones" eager sizes="(max-width: 960px) 100vw, 520px" alt="A young woman with headphones reads a book at a bright desk" /></figure>
     </div>
   </section>
 
@@ -31,7 +37,14 @@ const steps = [
     <div class="wrap">
       <div class="section-head"><h2>Reviews and comparisons</h2><a href="/reviews">All reviews →</a></div>
       {reviews.length
-        ? <div class="grid-3">{reviews.map((p) => <a class="card stretched" href={`/${p.id}`}><span class="pill">{p.data.kind === 'review' ? 'Review' : 'Comparison'}</span><h3>{p.data.title}</h3><p class="small muted">{p.data.description}</p></a>)}</div>
+        ? <div class="grid-3">{reviews.map((p) => <a class="card stretched has-media" href={`/${p.id}`}>
+          <div class="card-media product-media">
+            {p.data.kind === 'review'
+              ? <img src={products[p.data.products[0]].image.src} alt="" width={products[p.data.products[0]].image.width} height={products[p.data.products[0]].image.height} loading="lazy" decoding="async" />
+              : p.data.products.map((id) => <img src={products[id].image.src} alt="" width={products[id].image.width} height={products[id].image.height} loading="lazy" decoding="async" />)}
+          </div>
+          <div class="card-body"><span class="pill">{p.data.kind === 'review' ? 'Review' : 'Comparison'}</span><h3>{p.data.title}</h3><p class="small muted">{p.data.description}</p></div>
+        </a>)}</div>
         : <p class="muted">Product overviews are being written.</p>}
     </div>
   </section>
@@ -40,7 +53,10 @@ const steps = [
     <div class="wrap">
       <div class="section-head"><h2>Free guides</h2><a href="/binaural-beats-for-focus">All guides →</a></div>
       {guides.length
-        ? <div class="grid-3">{guides.map((p) => <a class="card stretched" href={`/${p.id}`}><span class="pill">{p.data.kind === 'pillar' ? 'Guide' : 'Article'}</span><h3>{p.data.title}</h3><p class="small muted">{p.data.description}</p></a>)}</div>
+        ? <div class="grid-3">{guides.map((p) => <a class="card stretched has-media" href={`/${p.id}`}>
+          {p.data.photo && <div class="card-media"><Photo id={p.data.photo as PhotoId} sizes="(max-width: 860px) 100vw, 360px" alt="" /></div>}
+          <div class="card-body"><span class="pill">{p.data.kind === 'pillar' ? 'Guide' : 'Article'}</span><h3>{p.data.title}</h3><p class="small muted">{p.data.description}</p></div>
+        </a>)}</div>
         : <p class="muted">Guides are being written.</p>}
     </div>
   </section>

@@ -1,6 +1,7 @@
 ---
 title: "Binaural beats for studying: how to use them and what to expect"
 description: "Binaural beats for studying: what a 22-study meta-analysis found about memory and attention, and a simple way to test them in your own study sessions."
+photo: student-library-earbuds
 kind: article
 keyword: "binaural beats for studying"
 intent: info

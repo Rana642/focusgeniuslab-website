@@ -13,6 +13,9 @@ import PickCards from '../components/PickCards.astro';
 import GuideProducts from '../components/GuideProducts.astro';
 import SideBox from '../components/SideBox.astro';
 import ProductImage from '../components/ProductImage.astro';
+import Photo from '../components/Photo.astro';
+import { products } from '../data/products';
+import type { PhotoId } from '../data/photos';
 import { authors } from '../data/authors';
 import { site } from '../data/site';
 import type { Post } from '../lib/posts';
@@ -53,7 +56,7 @@ if (!money && html) {
 }
 const kindLabel = { pillar: 'Guide', article: 'Article', review: 'Review', comparison: 'Comparison' }[d.kind];
 ---
-<Base title={d.title} description={d.description} draft={draft} schema={schema}>
+<Base title={d.title} description={d.description} draft={draft} schema={schema} ogImage={d.photo ? `/images/photos/${d.photo}-1200.webp` : mainProduct ? products[mainProduct].image.src : undefined}>
   <div class="page-head">
     <div class="wrap">
       <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › {money ? <a href="/reviews">Reviews</a> : <a href="/binaural-beats-for-focus">Focus audio guide</a>}</nav>
@@ -73,6 +76,8 @@ const kindLabel = { pillar: 'Guide', article: 'Article', review: 'Review', compa
   <div class="wrap article-grid">
     <article class="prose" data-kind={d.kind} data-status={d.status} data-method={d.method} data-keyword={d.keyword} data-intent={d.intent} data-tested-days={d.testing.days} data-evidence={d.testing.evidence.length}>
       {d.products.length > 0 && <Disclosure />}
+
+      {d.photo && <figure class="post-photo"><Photo id={d.photo as PhotoId} eager /></figure>}
 
       {d.answer && <div class="answer"><strong>Short answer</strong>{d.answer}</div>}
 

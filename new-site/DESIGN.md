@@ -29,6 +29,8 @@ Tokens live in `src/styles/global.css` (`:root`).
 Vendor product images only as mock-ups with a caption saying the product is a digital download.
 Crop out third-party logos (NASA, universities) and badges that may be out of date (guarantee seals).
 Our own diagrams are SVG in the site's colors (`public/images/*.svg`).
+Logo: `public/images/logo.webp`, the brain icon and wordmark from the old site, background removed. Favicons come from the same icon.
+Photos: light, cool-white scenes made with an image model, saved as WebP at 480, 800 and 1200 px in `public/images/photos/`. Add the id and alt text in `src/data/photos.ts`, then use `<Photo>` or a post's `photo:` field. No people shown as customers and no product claims in a photo.
 
 ## Email opt-in
 Offers the free 7-day focus audio test (`/free/7-day-focus-test`, noindex, plus a PDF in

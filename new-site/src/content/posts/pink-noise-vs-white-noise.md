@@ -1,6 +1,7 @@
 ---
 title: "Pink noise vs white noise: which is better for focus and sleep?"
 description: "Pink noise vs white noise: how they sound different, what studies on focus and ADHD found, and why pink noise sleep studies are not about apps."
+photo: laptop-headphones-home
 kind: article
 keyword: "pink noise vs white noise"
 intent: info

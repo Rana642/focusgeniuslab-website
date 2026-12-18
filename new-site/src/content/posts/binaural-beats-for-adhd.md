@@ -1,6 +1,7 @@
 ---
 title: "Binaural beats for ADHD: what the small studies show"
 description: "Binaural beats for ADHD: what two small trials found, how white and pink noise compare, and why audio is an add-on to treatment, not a replacement."
+photo: laptop-headphones-home
 kind: article
 keyword: "binaural beats for adhd"
 intent: info

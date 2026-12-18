@@ -1,6 +1,7 @@
 ---
 title: "Music for studying: what research says about lyrics and focus"
 description: "Music for studying can help or hurt. What a big meta-analysis and a lyrics study found, and how to pick music that keeps you reading and learning."
+photo: student-library-earbuds
 kind: article
 keyword: "music for studying"
 intent: info
