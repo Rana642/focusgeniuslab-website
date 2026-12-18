@@ -24,11 +24,11 @@ sources:
 
 ## What the research found
 
-Music for studying is one of the most searched study tips, and the research gives a mixed answer.
+Many students play music while they study, and the research on music for studying gives a mixed answer.
 
-A 2011 meta-analysis pooled studies on background music and adult listeners. Across all tasks the average effect was close to zero. When the authors looked closer, background music had a small but steady negative effect on memory tasks, such as learning lists of words, and the effect was larger when the music was loud.
+A 2011 meta-analysis pooled studies on background music and adult listeners. Across all tasks the average effect was close to zero. When the authors looked closer, background music had a small, consistent negative effect on memory tasks, such as learning lists of words, and the effect was larger when the music was loud.
 
-Lyrics matter most. In a 2014 study, students did a reading test in silence, with instrumental music, or with music that had lyrics. Music with lyrics hurt their scores more than the other two, and it did not matter whether they liked the songs.
+Lyrics were the biggest problem. In a 2014 study, students did a reading test in silence, with instrumental music, or with music that had lyrics. Music with lyrics hurt their scores more than the other two, and it did not matter whether they liked the songs.
 
 ## How to pick music for studying
 

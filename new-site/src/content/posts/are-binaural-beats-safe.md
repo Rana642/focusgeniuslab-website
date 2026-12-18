@@ -40,7 +40,7 @@ Some tracks are made to relax you or help you sleep. Do not listen while driving
 
 ## If a track feels wrong
 
-Stop if a track makes you dizzy, uneasy or gives you a headache. Try a lower volume or a different track. Your reaction matters more than the claims on the track's label.
+Stop if a track makes you dizzy, uneasy or gives you a headache. Try a lower volume or a different track.
 
 ## Before you start
 

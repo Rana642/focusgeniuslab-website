@@ -24,7 +24,7 @@ sources:
 
 ## How binaural beats work
 
-Play a 200 Hz tone in the left ear and a 210 Hz tone in the right ear, and the brain perceives a 10 Hz "beat". The idea is that the brain's rhythm may follow that beat a little, Some people say it helps them calm down or focus.
+Play a 200 Hz tone in the left ear and a 210 Hz tone in the right ear, and the brain perceives a 10 Hz "beat". The idea is that the brain's rhythm may follow that beat a little. Some people say it helps them calm down or focus.
 
 ## What the research says
 

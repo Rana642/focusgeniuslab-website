@@ -38,7 +38,7 @@ A 2007 study found that background noise helped children with ADHD on a cognitiv
 
 A 2024 meta-analysis pooled the studies on white and pink noise. People with ADHD or high attention problems got a small benefit. People without attention problems did slightly worse.
 
-So white noise for studying is a personal test, not a sure thing. If your mind wanders easily, it may help. If you already focus well in silence, it may get in the way.
+So whether white noise helps you study is something to test on yourself. If your mind wanders easily, it may help. If you already focus well in silence, it may get in the way.
 
 ## How to try it
 

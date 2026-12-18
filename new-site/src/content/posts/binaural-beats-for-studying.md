@@ -32,7 +32,7 @@ A 2019 meta-analysis pooled 22 studies and found a medium average effect on atte
 
 A 2023 systematic review checked whether binaural beats change brainwaves. Of 14 studies, 5 said yes, 8 said no and 1 was mixed.
 
-So binaural beats for studying are worth a try, but expect a small change, not a new brain.
+So binaural beats for studying are worth a try, but expect only a small change.
 
 ## A one-week study test
 

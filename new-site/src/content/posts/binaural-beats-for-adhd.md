@@ -26,7 +26,7 @@ sources:
 
 ## What the trials found
 
-Binaural beats for ADHD is a common search, but the research is thin.
+The research on binaural beats for ADHD is thin.
 
 In a 2010 trial, 20 children and teens with ADHD listened to either binaural beats or a sham track, 20 minutes a session, three times a week for three weeks. Attention tests showed no difference between the groups. Parents of the binaural beats group did report fewer homework problems, and families said the tracks were easy to use.
 
@@ -40,7 +40,7 @@ A 2024 meta-analysis of studies on white and pink noise found a small benefit on
 
 ## How to try it safely
 
-1. Keep your current treatment. Audio can sit next to it, not replace it.
+1. Keep your current treatment. Use audio alongside it, not instead of it.
 2. Try a free track at a low volume, during homework or study time.
 3. Compare a week with audio and a week without, and note what changes.
 4. Read [are binaural beats safe](/are-binaural-beats-safe) first if you have a seizure history.
