@@ -15,7 +15,9 @@ interface Props {
   ogImage?: string;
 }
 const { title, description, noindex = false, draft = false, schema = [], home = false, ogImage } = Astro.props;
-const canonical = new URL(Astro.url.pathname.replace(/\/$/, '') || '/', Astro.site);
+// build.format 'file' makes pathnames like /reviews.html and /index.html; the live URLs have no .html.
+const cleanPath = Astro.url.pathname.replace(/\.html$/, '').replace(/\/index$/, '').replace(/\/$/, '') || '/';
+const canonical = new URL(cleanPath, Astro.site);
 const withBrand = `${title} | ${site.name}`;
 // build.format 'file' gives the home page a pathname like /index.html, so the home page says so itself.
 const fullTitle = home ? title : withBrand.length <= 65 ? withBrand : title;
