@@ -1,8 +1,9 @@
 export const site = {
   name: 'Focus Genius Lab',
   tagline: 'Focus audio, checked against research',
-  // Existing Google Tag Manager container (pushes outbound_click / form_submit / scroll_75).
-  gtmId: 'GTM-NDV8LHWX',
+  // GA4 property 545689724, loaded directly with gtag.js (owner 2026-12-19: no GTM on the new site).
+  // Events: outbound_click (affiliate_product, placement), form_submit, scroll_75.
+  ga4Id: 'G-MJJGV2NZ46',
   // Only place the contact email is set. Owner must create this mailbox before launch.
   contactEmail: 'contact@focusgeniuslab.com',
   // MailerLite form "FocusGeniusLab Home Opt-in" (double opt-in), copied from the old site's embed (2026-12-06).
