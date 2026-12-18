@@ -1,6 +1,6 @@
 ---
 import { site, nav } from '../data/site';
-const path = Astro.url.pathname.replace(/\/$/, '');
+const path = Astro.url.pathname.replace(/\.html$/, '').replace(/\/index$/, '').replace(/\/$/, '') || '/';
 ---
 <header class="site-header" id="top">
   <div class="wrap">

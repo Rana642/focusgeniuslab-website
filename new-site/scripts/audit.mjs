@@ -63,6 +63,9 @@ for (const file of htmlFiles) {
   const desc = root.querySelector('meta[name="description"]')?.getAttribute('content') ?? '';
   if (desc.length < 50 || desc.length > 160) err(page, `meta description should be 50-160 chars (${desc.length})`);
   if (!root.querySelector('link[rel="canonical"]')) err(page, 'missing canonical');
+  // Canonical must be the live clean URL (no .html): .html URLs redirect, and a canonical that redirects is ignored by Google.
+  const canon = root.querySelector('link[rel="canonical"]')?.getAttribute('href') || '';
+  if (/\.html$/.test(canon)) err(page, 'canonical ends in .html (use the clean URL)');
   const h1s = root.querySelectorAll('h1').length;
   if (h1s !== 1) err(page, `needs exactly one <h1> (found ${h1s})`);
   for (const img of root.querySelectorAll('img')) if (!img.hasAttribute('alt')) err(page, `img without alt: ${img.getAttribute('src')}`);

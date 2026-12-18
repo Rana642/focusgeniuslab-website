@@ -97,6 +97,10 @@ readable body text (18 px on mobile); high contrast.
       sends its placement as the Digistore24 campaign key. The audit's affiliate
       host list gains `realgeniuswave.com` so these links stay checked (no rule
       is loosened).
+      2026-12-19 (launch SEO audit): canonicals were /page.html, which 307-redirects
+      to /page, and Google ignores a canonical that redirects. Canonical and og:url now
+      use the clean URL, and `audit.mjs` gains a rule: canonical must not end in .html
+      (a stricter rule, nothing loosened).
 - [x] Page templates: home, hub/pillar, article, review, comparison, author,
       how we test, disclosure, privacy, terms, contact, 404.
 - [x] Components: quick verdict, pros/cons, comparison table + mobile cards,
