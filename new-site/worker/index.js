@@ -49,7 +49,10 @@ async function cbPostback(url, env) {
     placement,
     network: 'clickbank',
   };
-  if (event.includes('TEST')) params.debug_mode = true;
+  // ClickBank's "Test" button sends receipt=ABC12345, vendor=vendor, tid=tid (seen 2026-12-19):
+  // mark those as debug so they stay out of GA4 revenue reports (they show only in DebugView).
+  const isTest = event.includes('TEST') || receipt === 'ABC12345' || vendor === 'vendor';
+  if (isTest) params.debug_mode = true;
 
   const res = await fetch(
     `https://www.google-analytics.com/mp/collect?measurement_id=${GA4_ID}&api_secret=${encodeURIComponent(env.GA4_API_SECRET)}`,
