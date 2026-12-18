@@ -1,6 +1,7 @@
 ---
 title: "Brown noise for focus: what it is and what we know"
 description: "Brown noise for focus is popular online, but no study has tested it yet. What brown noise is, how it differs from white noise, and how to try it."
+photo: laptop-headphones-home
 kind: article
 keyword: "brown noise for focus"
 intent: info

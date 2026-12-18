@@ -11,8 +11,10 @@ interface Props {
   schema?: Record<string, unknown>[];
   /** Home page: title is used as is (no "| Focus Genius Lab" suffix). */
   home?: boolean;
+  /** Share image path (Open Graph). Default: the home page photo. */
+  ogImage?: string;
 }
-const { title, description, noindex = false, draft = false, schema = [], home = false } = Astro.props;
+const { title, description, noindex = false, draft = false, schema = [], home = false, ogImage } = Astro.props;
 const canonical = new URL(Astro.url.pathname.replace(/\/$/, '') || '/', Astro.site);
 const withBrand = `${title} | ${site.name}`;
 // build.format 'file' gives the home page a pathname like /index.html, so the home page says so itself.
@@ -33,8 +35,11 @@ const isProd = import.meta.env.PROD && process.env.PREVIEW !== '1';
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
     <meta property="og:site_name" content={site.name} />
+    <meta property="og:image" content={new URL(ogImage ?? '/images/photos/focus-reading-headphones-1200.webp', Astro.site)} />
     <meta name="theme-color" content="#ffffff" />
-    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
+    <link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="sitemap" href="/sitemap.xml" />
     {schema.map((s) => <script type="application/ld+json" set:html={JSON.stringify(s)} />)}
     {isProd && site.gtmId && (

@@ -4,7 +4,7 @@ const path = Astro.url.pathname.replace(/\/$/, '');
 ---
 <header class="site-header" id="top">
   <div class="wrap">
-    <a class="brand" href="/"><span class="brand-mark" aria-hidden="true"></span>{site.name}</a>
+    <a class="brand" href="/"><img src="/images/logo.webp" alt={site.name} width="142" height="44" /></a>
     <button class="nav-toggle" aria-expanded="false" aria-controls="nav" onclick="const h=this.closest('header');const o=h.toggleAttribute('data-open');this.setAttribute('aria-expanded',o)">Menu</button>
     <nav class="nav" id="nav" aria-label="Main">
       {nav.map((n) => <a href={n.href} aria-current={path === n.href ? 'page' : undefined}>{n.label}</a>)}

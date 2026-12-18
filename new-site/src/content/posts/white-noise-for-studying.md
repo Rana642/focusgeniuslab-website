@@ -1,6 +1,7 @@
 ---
 title: "White noise for studying: does it help you focus?"
 description: "White noise for studying helps some people and distracts others. What studies on word learning and ADHD found, and how loud is too loud."
+photo: student-library-earbuds
 kind: article
 keyword: "white noise for studying"
 intent: info

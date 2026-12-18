@@ -1,6 +1,7 @@
 ---
 title: "Are binaural beats safe? Volume, seizures and side effects"
 description: "Are binaural beats safe? For most people, yes, at a low volume. The real risks are loud headphones, driving, and caution for people with epilepsy."
+photo: phone-volume-earbuds
 kind: article
 keyword: "are binaural beats safe"
 intent: info

@@ -1,6 +1,7 @@
 ---
 title: "Do binaural beats work? What two big research reviews found"
 description: "Do binaural beats work? A 22-study meta-analysis found a medium effect, a 2023 review found mixed brainwave results. What that means for you."
+photo: headphones-desk
 kind: article
 keyword: "do binaural beats work"
 intent: info
