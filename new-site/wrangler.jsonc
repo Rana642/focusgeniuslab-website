@@ -5,6 +5,11 @@
   "compatibility_date": "2026-12-01",
   // Worker only for /api/* (ClickBank postback -> GA4). Everything else is static.
   "main": "worker/index.js",
+  // Live domain (owner approved 2026-12-19). Cloudflare zone focusgeniuslab.com on the same account.
+  "routes": [
+    { "pattern": "focusgeniuslab.com", "custom_domain": true },
+    { "pattern": "www.focusgeniuslab.com", "custom_domain": true }
+  ],
   "assets": {
     "directory": "./dist",
     "binding": "ASSETS",

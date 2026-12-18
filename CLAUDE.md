@@ -50,7 +50,8 @@ brain/focus audio. Earns through ClickBank and Digistore24 (affiliate ID
   scroll_75, form_submit.
 
 ## Deploy
-Upload changed files to Hostinger `public_html`. Do not upload `docs/`,
+New site is live on focusgeniuslab.com since 2026-12-19 (Cloudflare Workers, `cd new-site && npm run deploy`).
+Old HTML site (Hostinger): upload changed files to `public_html`. Do not upload `docs/`,
 `*.md` or `.git` (the `.htaccess` also blocks them in case they are uploaded).
 
 ## New site (new-site/, Astro on Cloudflare Workers)
