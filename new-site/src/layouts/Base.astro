@@ -59,9 +59,10 @@ const isProd = import.meta.env.PROD && process.env.PREVIEW !== '1';
       window.dataLayer = window.dataLayer || [];
       document.addEventListener('click', function (e) {
         var a = e.target.closest && e.target.closest('a[data-aff]');
-        if (a) dataLayer.push({ event: 'outbound_click', product: a.dataset.aff, placement: a.dataset.placement, page: location.pathname });
+        // Parameter names match the GTM tag "GA4 — Outbound Affiliate Click" (affiliate_product, outbound_url, link_text).
+        if (a) dataLayer.push({ event: 'outbound_click', affiliate_product: a.dataset.aff, placement: a.dataset.placement, outbound_url: a.href, link_text: (a.textContent || '').trim().slice(0, 100), page: location.pathname });
       });
-      document.addEventListener('submit', function (e) { if (e.target.matches('[data-optin]')) dataLayer.push({ event: 'form_submit', page: location.pathname }); });
+      // form_submit is pushed by OptIn.astro only after MailerLite reports success, so one signup counts once.
       var s75 = false;
       addEventListener('scroll', function () {
         if (!s75 && scrollY + innerHeight > document.body.scrollHeight * 0.75) { s75 = true; dataLayer.push({ event: 'scroll_75', page: location.pathname }); }
