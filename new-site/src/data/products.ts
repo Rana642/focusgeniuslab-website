@@ -16,6 +16,8 @@ export interface Product {
   /** One line for product cards in guides and sidebars (facts only, no claims). */
   summary: string;
   reviewSlug: string;
+  /** Vendor product image (mock-up of a digital product), cropped to drop third-party logos and badges. */
+  image: { src: string; width: number; height: number; alt: string };
   /** Official link builder input */
   link: { base: string; placementParam?: 'tid' | 'campaignkey' };
 }
@@ -33,6 +35,7 @@ export const products: Record<string, Product> = {
     format: 'Digital audio, about 7 minutes a day, headphones',
     summary: 'A daily 7-minute audio track. $39 one-time, 90-day refund through ClickBank.',
     reviewSlug: 'genius-switch-review',
+    image: { src: '/images/genius-switch-product.webp', width: 694, height: 473, alt: 'The Genius Switch product mock-up: a box, a disc and a phone screen' },
     link: {
       base: `https://hop.clickbank.net/?affiliate=${AFFILIATE_ID}&vendor=thegeniusx&pid=vsl`,
       placementParam: 'tid',
@@ -43,11 +46,14 @@ export const products: Record<string, Product> = {
     name: 'The Genius Wave',
     network: 'digistore24',
     vendor: 'thegeniuswave',
-    price: null,
-    guarantee: '90-day money-back guarantee (Digistore24)',
+    // Checked on the Digistore24 order form (product 547017) on 2026-12-18: $39.00, one line, no recurring charge
+    // shown, product named "60-Day 100% Money Back Guarantee". Older pages said 90 days. Re-check before launch.
+    price: '$39 one-time (order form, Dec 18, 2026)',
+    guarantee: '60-day money-back guarantee (Digistore24)',
     format: 'Digital binaural-beat audio, about 7 minutes a day, headphones',
-    summary: 'A daily 7-minute binaural-beat track. Price changes with promotions, 90-day refund through Digistore24.',
+    summary: 'A daily binaural-beat audio track. $39 one-time on the order form, 60-day refund through Digistore24.',
     reviewSlug: 'genius-wave-review',
+    image: { src: '/images/genius-wave-product.webp', width: 610, height: 490, alt: 'The Genius Wave product mock-up: a box, a disc and a phone screen' },
     // Official promolink copied from the Digistore24 dashboard (checked 2026-12-06).
     // Campaign keys are not added until tested with Digistore24's attribution tool (CHECKLIST P0).
     link: { base: `https://ingeniuswave.com/DSvsl/#aff=${AFFILIATE_ID}` },

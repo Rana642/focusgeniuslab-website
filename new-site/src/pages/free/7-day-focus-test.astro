@@ -1,0 +1,69 @@
+---
+// Lead magnet for the email opt-in. Shown after someone signs up (OptIn success message).
+// noindex and not in the sitemap: it is the thank-you gift, not a search page.
+import Base from '../../layouts/Base.astro';
+const days = [
+  { d: 'Day 1', what: 'Silence', how: 'Do your task with no sound. This is your baseline.' },
+  { d: 'Day 2', what: 'Silence', how: 'Same task, same time, no sound again. Two days give a fairer baseline than one.' },
+  { d: 'Day 3', what: 'Brown or white noise', how: 'Play a free noise track at a low volume during the task.' },
+  { d: 'Day 4', what: 'Brown or white noise', how: 'Same track, same volume.' },
+  { d: 'Day 5', what: 'Binaural beats', how: 'Play a free binaural-beat track with headphones for 10 to 15 minutes before or during the task.' },
+  { d: 'Day 6', what: 'Binaural beats', how: 'Same track, same timing as day 5.' },
+  { d: 'Day 7', what: 'Compare', how: 'Add up your scores for each pair of days. Keep the sound that scored best.' },
+];
+---
+<Base title="Your free 7-day focus audio test" description="A free 7-day plan and score sheet to find out if focus audio (noise or binaural beats) helps you, before you pay for any program." noindex>
+  <div class="page-head">
+    <div class="wrap">
+      <span class="pill">Free plan</span>
+      <h1>Your 7-day focus audio test</h1>
+      <p class="lede">Find out in one week if focus audio helps you. It costs nothing, and you will know before you spend money on any program.</p>
+      <p class="no-print"><a class="btn btn-primary" href="/downloads/7-day-focus-audio-test.pdf" download>Download the PDF</a></p>
+    </div>
+  </div>
+  <div class="wrap section prose plan">
+    <img src="/images/7-day-focus-test.svg" alt="The 7-day test at a glance: days 1 and 2 silence, days 3 and 4 noise, days 5 and 6 binaural beats, day 7 compare" width="800" height="300" />
+
+    <h2>Before you start</h2>
+    <ul>
+      <li><strong>Pick one task</strong> you do every day for 20 minutes or more: reading, studying, writing or deep work.</li>
+      <li><strong>Pick one time</strong> of day and keep it all week. Focus changes a lot between morning and evening.</li>
+      <li><strong>Find two free tracks</strong> on YouTube or a music app: one brown or white noise track, and one binaural-beat track (search "binaural beats focus").</li>
+      <li><strong>Use headphones</strong> for the binaural beats. They only work when each ear gets its own tone.</li>
+      <li><strong>Keep the volume low.</strong> You should still hear someone talk to you. The WHO-ITU standard for safe listening puts adults at about 80 dB for up to 40 hours a week.</li>
+    </ul>
+
+    <h2>The plan</h2>
+    <p>After each session, rate your focus from 1 (could not focus) to 10 (fully in the zone). Write the score down right away, before you check your phone.</p>
+    <table class="plan-table">
+      <thead><tr><th scope="col">Day</th><th scope="col">Sound</th><th scope="col">What to do</th><th scope="col">Score (1-10)</th></tr></thead>
+      <tbody>
+        {days.map((x) => <tr><th scope="row">{x.d}</th><td>{x.what}</td><td>{x.how}</td><td class="score"></td></tr>)}
+      </tbody>
+    </table>
+
+    <h2>How to read your scores</h2>
+    <ul>
+      <li><strong>A sound's two-day total beats silence's total by 2 points or more:</strong> that sound helps you. Keep using the free track.</li>
+      <li><strong>Less than 2 points apart:</strong> it is probably noise in your numbers, not a real effect. Silence is fine for you.</li>
+      <li><strong>Lower than silence:</strong> sound distracts you. Skip focus audio and save your money.</li>
+    </ul>
+    <p>One week is a small test, so treat the result as a hint, not proof. You can run it again in a month.</p>
+
+    <h2>Stop and skip it if</h2>
+    <ul>
+      <li>you have epilepsy or have had a seizure (talk to a doctor first),</li>
+      <li>a track gives you a headache, dizziness or a bad mood,</li>
+      <li>you are driving or doing anything that needs your full attention on safety.</li>
+    </ul>
+
+    <h2>Thinking about a paid program after the test?</h2>
+    <p>If the free binaural beats helped, a paid program may give you a set daily routine. It will not do more than the research supports, which is a small effect for some people. Before you buy:</p>
+    <ol>
+      <li>Read the drawbacks in our <a href="/genius-switch-review">Genius Switch</a> and <a href="/genius-wave-review">Genius Wave</a> overviews, or see them <a href="/genius-switch-vs-genius-wave">side by side</a>.</li>
+      <li>Check the refund window on the order form on the day you buy.</li>
+      <li>Put the refund deadline in your calendar, and run this same test again with the paid track.</li>
+    </ol>
+    <p class="small muted">Focus Genius Lab. Not medical advice. Audio programs are not a treatment for any condition.</p>
+  </div>
+</Base>

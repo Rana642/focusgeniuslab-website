@@ -221,3 +221,36 @@ a.card.stretched:hover h3 { color: var(--accent); text-decoration: underline; }
 .pick { display: flex; flex-direction: column; }
 .pick .btn { margin-top: auto; }
 .pick-label { font-weight: 800; color: var(--ink); margin-bottom: var(--s2); }
+
+/* Product image (vendor mock-up) and diagrams in posts */
+.product-figure { margin: var(--s5) 0; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: var(--s4); }
+.product-figure img { margin: 0 auto; max-height: 320px; width: auto; }
+.product-figure figcaption { font-size: .875rem; color: var(--muted); margin-top: var(--s2); text-align: center; }
+.prose img { border-radius: var(--radius); margin: var(--s5) 0; }
+.pick img { max-height: 150px; width: auto; margin: 0 auto var(--s3); }
+
+.optin-kicker { font-size: .8125rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: #9fb8ff; margin: 0 0 var(--s2); }
+.optin .row-success p + p { margin-top: var(--s2); }
+
+/* Free 7-day plan page (lead magnet) */
+.plan-table { width: 100%; border-collapse: collapse; font-size: 1rem; margin: var(--s4) 0 var(--s5); }
+.plan-table th, .plan-table td { border: 1px solid var(--line); padding: var(--s3); text-align: left; vertical-align: top; }
+.plan-table thead th { background: var(--surface); color: var(--ink); }
+.plan-table td.score { width: 90px; }
+.plan-table tbody th, .plan-table thead th { white-space: nowrap; }
+@media (max-width: 560px) { .plan-table { font-size: .9375rem; } .plan-table th, .plan-table td { padding: var(--s2); } }
+.plan > img { margin-top: 0; }
+@media print {
+  .site-header, .site-footer, .skip, .no-print, .optin { display: none !important; }
+  body { font-size: 10.5pt; line-height: 1.5; }
+  .page-head { background: none; padding: 0 0 8px; border: 0; }
+  .section { padding-top: 8px; }
+  .prose { max-width: none; }
+  h1 { font-size: 22pt; } h2 { font-size: 14pt; margin: 14px 0 6px; }
+  .plan-table { font-size: 9.5pt; }
+  .plan-table th, .plan-table td { padding: 5px 8px; }
+  .plan > img { max-height: 210px; width: auto; }
+  .plan-table td.score { border: 1px solid #999; }
+  h2 { break-after: avoid; }
+  table, img { break-inside: avoid; }
+}

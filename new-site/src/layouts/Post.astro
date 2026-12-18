@@ -12,6 +12,7 @@ import CompareTable from '../components/CompareTable.astro';
 import PickCards from '../components/PickCards.astro';
 import GuideProducts from '../components/GuideProducts.astro';
 import SideBox from '../components/SideBox.astro';
+import ProductImage from '../components/ProductImage.astro';
 import { authors } from '../data/authors';
 import { site } from '../data/site';
 import type { Post } from '../lib/posts';
@@ -82,6 +83,8 @@ const kindLabel = { pillar: 'Guide', article: 'Article', review: 'Review', compa
       {d.kind === 'comparison' && d.picks.length > 0 && <PickCards picks={d.picks} />}
 
       {(d.pros.length > 0 || d.cons.length > 0) && <ProsCons pros={d.pros} cons={d.cons} tested={tested} />}
+
+      {d.kind === 'review' && mainProduct && <ProductImage product={mainProduct} />}
 
       {d.kind === 'review' && tested && (
         <section aria-labelledby="proof-h">

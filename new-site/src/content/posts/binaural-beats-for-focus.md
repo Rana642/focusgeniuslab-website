@@ -26,6 +26,8 @@ sources:
 
 Play a 200 Hz tone in the left ear and a 210 Hz tone in the right ear, and the brain perceives a 10 Hz "beat". The idea is that the brain's rhythm may follow that beat a little. Some people say it helps them calm down or focus.
 
+<img src="/images/binaural-beats-diagram.svg" alt="Diagram: a 200 Hz tone in the left ear and a 210 Hz tone in the right ear make the brain hear a 10 Hz beat" width="800" height="360" loading="lazy" />
+
 ## What the research says
 
 A 2019 meta-analysis pooled 22 studies and found a medium average effect on attention, memory, anxiety and pain. The effect depended on the beat frequency, how long people listened, and whether they listened before or during the task.

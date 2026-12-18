@@ -7,8 +7,9 @@ const ml = site.mailerlite;
 ---
 <section class="optin" aria-labelledby="optin-h">
   <div>
-    <h2 id="optin-h">Get new guides by email</h2>
-    <p>One email when a new guide or product page goes up, about twice a month. Every email has an unsubscribe link. <a href="/privacy" style="color:#fff">Privacy</a>.</p>
+    <p class="optin-kicker">Free plan</p>
+    <h2 id="optin-h">Find out if focus audio helps you, before you pay</h2>
+    <p>Get our free 7-day focus audio test: a simple day-by-day plan and score sheet (PDF). After that, one email when a new guide goes up, about twice a month. Unsubscribe any time. <a href="/privacy" style="color:#fff">Privacy</a>.</p>
   </div>
   <div id={`mlb2-${ml.embedId}`} class={`ml-form-embedContainer ml-subscribe-form ml-subscribe-form-${ml.embedId}`} data-ml-lazy>
     <div class="ml-form-embedBody row-form">
@@ -16,7 +17,7 @@ const ml = site.mailerlite;
         <div class="ml-field-group ml-field-email ml-validate-email ml-validate-required optin-row">
           <label class="sr-only" for="optin-email">Email</label>
           <input id="optin-email" type="email" class="form-control" name="fields[email]" required placeholder="Your email" autocomplete="email" aria-required="true" />
-          <button type="submit" class="btn btn-primary primary">Subscribe</button>
+          <button type="submit" class="btn btn-primary primary">Send me the plan</button>
           <button disabled style="display:none" type="button" class="btn loading">Sending...</button>
         </div>
         <div class="ml-form-recaptcha ml-validate-required"><div class="g-recaptcha" data-sitekey={ml.recaptchaSiteKey}></div></div>
@@ -25,7 +26,8 @@ const ml = site.mailerlite;
       </form>
     </div>
     <div class="ml-form-successBody row-success" style="display:none">
-      <p><strong>Almost done!</strong> Check your inbox and click the link to confirm your email.</p>
+      <p><strong>Thanks! Your plan is ready.</strong> <a href="/free/7-day-focus-test" style="color:#fff">Open the 7-day test</a> or <a href="/downloads/7-day-focus-audio-test.pdf" style="color:#fff" download>download the PDF</a>.</p>
+      <p class="small">Please also click the link in the email we just sent, so we can send you new guides.</p>
     </div>
   </div>
 </section>
