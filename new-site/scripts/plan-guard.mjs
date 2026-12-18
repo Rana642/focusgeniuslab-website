@@ -26,7 +26,7 @@ if (!item) errors.push('PR description needs a line "Plan item: <letter> ..." po
 else if (!sections.includes(item[1].toUpperCase())) errors.push(`Plan item ${item[1]} does not exist in PLAN.md (sections: ${sections.join(', ')})`);
 
 // 3. Affiliate links only live in src/data/products.ts
-const AFF = /(hop\.clickbank\.net|ingeniuswave\.com|checkout-ds24\.com)/;
+const AFF = /(hop\.clickbank\.net|ingeniuswave\.com|realgeniuswave\.com|checkout-ds24\.com)/;
 for (const f of changed.filter((f) => f.startsWith('new-site/src/') && f !== 'new-site/src/data/products.ts')) {
   if (existsSync(`${repo}/${f}`) && AFF.test(readFileSync(`${repo}/${f}`, 'utf8'))) errors.push(`${f}: affiliate URL outside src/data/products.ts`);
 }

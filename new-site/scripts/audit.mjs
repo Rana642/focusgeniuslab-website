@@ -10,7 +10,7 @@ import { parse } from 'node-html-parser';
 const DIST = process.env.AUDIT_DIST ?? fileURLToPath(new URL('../dist/', import.meta.url));
 const PREVIEW = process.env.PREVIEW === '1';
 const AFF_ID = 'shoaib642';
-const AFF_HOST = /(hop\.clickbank\.net|\.hop\.clickbank\.net|ingeniuswave\.com|checkout-ds24\.com|digistore24\.com\/redir)/i;
+const AFF_HOST = /(hop\.clickbank\.net|\.hop\.clickbank\.net|ingeniuswave\.com|realgeniuswave\.com|checkout-ds24\.com|digistore24\.com\/redir)/i;
 // Hype or unverifiable claims copied from sales pages (RESEARCH.md P1, FTC, Google spam policy)
 const BANNED = [
   /\bnasa\b/i, /genius[- ]iq/i, /100% of your brain/i, /guaranteed results/i, /\bcures?\b/i,

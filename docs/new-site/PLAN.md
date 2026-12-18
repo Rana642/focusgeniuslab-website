@@ -92,6 +92,11 @@ readable body text (18 px on mobile); high contrast.
 ### C. Build
 - [x] Astro project, product data file, link component (tid / campaign key,
       `rel="sponsored noopener"`, `target="_blank"`).
+      2026-12-19: Genius Wave link now comes from the vendor's own affiliate link
+      tool (`realgeniuswave.com/DSvsl/?aff=ID&cam=KEY&pid=vsl`), so each button
+      sends its placement as the Digistore24 campaign key. The audit's affiliate
+      host list gains `realgeniuswave.com` so these links stay checked (no rule
+      is loosened).
 - [x] Page templates: home, hub/pillar, article, review, comparison, author,
       how we test, disclosure, privacy, terms, contact, 404.
 - [x] Components: quick verdict, pros/cons, comparison table + mobile cards,

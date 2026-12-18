@@ -27,8 +27,10 @@ brain/focus audio. Earns through ClickBank and Digistore24 (affiliate ID
 - ClickBank link format:
   `https://hop.clickbank.net/?affiliate=shoaib642&vendor=VENDOR&pid=vsl&tid=PLACEMENT`
 - Digistore24: always use the promolink copied from the dashboard
-  (Marketplace > Copy promo link). Genius Wave:
-  `https://ingeniuswave.com/DSvsl/#aff=shoaib642`. Generic format is
+  (Marketplace > Copy promo link) or the vendor's own affiliate link tool. Genius Wave
+  (new site, from realgeniuswave.com/DSAffiliates, 2026-12-19):
+  `https://realgeniuswave.com/DSvsl/?aff=shoaib642&cam=PLACEMENT&pid=vsl`.
+  Old site: `https://ingeniuswave.com/DSvsl/#aff=shoaib642`. Generic format is
   `https://www.checkout-ds24.com/redir/PRODUCT_ID/shoaib642/CAMPAIGNKEY`.
 - No near-duplicate pages for the same query (no separate "discount" +
   "review" + "coupon" pages per product).

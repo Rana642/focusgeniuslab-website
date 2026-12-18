@@ -32,7 +32,7 @@ faq:
     a: "Digistore24 handles payment and refunds. Use the support link in your order confirmation email, or email Digistore24 support with your order ID, within the 60-day guarantee window."
   - q: "Is anything shipped?"
     a: "No. The sales page says nothing is shipped. The box and disc in the product image are a mock-up of a digital download."
-  - q: "Is The Genius Wave a scam?"
+  - q: "Is The Genius Wave legit?"
     a: "It is a real digital product sold through Digistore24, which handles payment and refunds. The creator uses a pen name and the brain claims on its sales page go further than the research, so treat it as a low-cost experiment, not a fix."
 sources:
   - title: "Garcia-Argibay, Santed & Reales (2019). Efficacy of binaural auditory beats in cognition, anxiety, and pain perception: a meta-analysis. Psychological Research."

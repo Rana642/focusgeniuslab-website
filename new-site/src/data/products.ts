@@ -19,7 +19,7 @@ export interface Product {
   /** Vendor product image (mock-up of a digital product), cropped to drop third-party logos and badges. */
   image: { src: string; width: number; height: number; alt: string };
   /** Official link builder input */
-  link: { base: string; placementParam?: 'tid' | 'campaignkey' };
+  link: { base: string; placementParam?: 'tid' | 'cam' };
 }
 
 export const AFFILIATE_ID = 'shoaib642';
@@ -54,9 +54,10 @@ export const products: Record<string, Product> = {
     summary: 'A daily binaural-beat audio track. $39 one-time on the order form, 60-day refund through Digistore24.',
     reviewSlug: 'genius-wave-review',
     image: { src: '/images/genius-wave-product.webp', width: 610, height: 490, alt: 'The Genius Wave product mock-up: a box, a disc and a phone screen' },
-    // Official promolink copied from the Digistore24 dashboard (checked 2026-12-06).
-    // Campaign keys are not added until tested with Digistore24's attribution tool (CHECKLIST P0).
-    link: { base: `https://ingeniuswave.com/DSvsl/#aff=${AFFILIATE_ID}` },
+    // Link from the vendor's own affiliate link tool (realgeniuswave.com/DSAffiliates, read 2026-12-19):
+    // https://realgeniuswave.com/DSvsl/?aff=ID&cam=CAMPAIGNKEY&pid=vsl. The campaign key shows per sale
+    // in Digistore24 Reports > Transactions and is sent to GA4 as `placement` by the thank-you page tag.
+    link: { base: `https://realgeniuswave.com/DSvsl/?aff=${AFFILIATE_ID}&pid=vsl`, placementParam: 'cam' },
   },
 };
 
@@ -64,8 +65,10 @@ export const products: Record<string, Product> = {
 export function affiliateUrl(productId: string, placement: string): string {
   const p = products[productId];
   if (!p) throw new Error(`Unknown product: ${productId}`);
-  if (p.link.placementParam === 'tid') {
-    return `${p.link.base}&tid=${encodeURIComponent(placement)}`;
+  if (p.link.placementParam) {
+    // Campaign keys and tids: letters and digits only (Digistore24 rule), so "mid-guide" becomes "midguide".
+    const key = placement.replace(/[^A-Za-z0-9]/g, '').slice(0, 64);
+    return `${p.link.base}&${p.link.placementParam}=${key}`;
   }
   return p.link.base;
 }
