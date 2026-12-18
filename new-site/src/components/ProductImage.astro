@@ -1,0 +1,9 @@
+---
+import { products } from '../data/products';
+interface Props { product: string }
+const p = products[Astro.props.product];
+---
+<figure class="product-figure" data-product-image>
+  <img src={p.image.src} alt={p.image.alt} width={p.image.width} height={p.image.height} loading="lazy" decoding="async" />
+  <figcaption>Product image from the vendor. {p.name} is a digital download: the box and disc are a mock-up.</figcaption>
+</figure>

@@ -15,21 +15,21 @@ compare:
   - label: Sold through
     values: { genius-switch: "ClickBank", genius-wave: "Digistore24" }
   - label: Price
-    values: { genius-switch: "$39 one-time (official page, Dec 2026)", genius-wave: "Changes with promotions" }
+    values: { genius-switch: "$39 one-time (official page)", genius-wave: "$39 one-time (order form, Dec 18, 2026)" }
   - label: Refund
-    values: { genius-switch: "90 days", genius-wave: "90 days" }
+    values: { genius-switch: "90 days (ClickBank)", genius-wave: "60 days (Digistore24)" }
   - label: Headphones
     values: { genius-switch: "Recommended", genius-wave: "Needed (binaural beats)" }
 picks:
   - product: genius-switch
-    fit: "You want a fixed one-time price you can see before checkout, and a plain daily audio track."
+    fit: "You want the longer refund window (90 days) and a plain daily track that does not have to be binaural beats."
   - product: genius-wave
     fit: "You want binaural beats specifically and are fine using headphones every time."
 faq:
   - q: "Which is cheaper, The Genius Switch or The Genius Wave?"
-    a: "The Genius Switch showed $39 one-time on its official page. The Genius Wave's price changes with promotions, so check its official page."
+    a: "Neither, right now. Both showed $39 one-time: The Genius Switch on its official page, The Genius Wave on its Digistore24 order form on December 18, 2026. Prices can change, so check before you buy."
   - q: "Do both have a refund?"
-    a: "Yes. Both have a 90-day refund: ClickBank handles it for The Genius Switch, Digistore24 for The Genius Wave."
+    a: "Yes, but not the same length. The Genius Switch has 90 days through ClickBank. The Genius Wave's order form now says 60 days through Digistore24."
   - q: "Do I need headphones for both?"
     a: "The Genius Wave needs headphones because it uses binaural beats. Headphones are also recommended for The Genius Switch."
 sources:
@@ -41,10 +41,10 @@ sources:
 
 ## How they differ
 
-Both are short daily audio programs with a 90-day refund. The main differences are where they are sold, how the price is shown, and what their sales pages promise. This comparison is based on their official pages and published research.
+Both are short daily audio programs that cost $39 one-time when we checked. The main differences are the refund window (90 days for The Genius Switch, 60 for The Genius Wave), where they are sold, and what their sales pages promise. This comparison is based on their official pages and published research.
 
 ## Before you pay
 
-Both have a 90-day refund, so you can try either at low risk. Still, try a free binaural-beat track for a week first, as our [focus audio guide](/binaural-beats-for-focus) explains. If it helps, a paid program gives you a set daily routine.
+Both come with a money-back guarantee, so you can try either at low risk. Still, try a free binaural-beat track for a week first, as our [focus audio guide](/binaural-beats-for-focus) explains. If it helps, a paid program gives you a set daily routine.
 
 Read the full overviews: [The Genius Switch](/genius-switch-review) · [The Genius Wave](/genius-wave-review).

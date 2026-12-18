@@ -10,6 +10,7 @@ const { picks } = Astro.props;
   <div class="grid-2">
     {picks.map((k) => (
       <div class="card pick">
+        <img src={products[k.product].image.src} alt={products[k.product].image.alt} width={products[k.product].image.width} height={products[k.product].image.height} loading="lazy" decoding="async" />
         <p class="pick-label">Pick {products[k.product].name} if</p>
         <p>{k.fit}</p>
         <AffiliateLink product={k.product} placement="pick" block>Check the price</AffiliateLink>

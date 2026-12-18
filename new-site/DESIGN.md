@@ -25,6 +25,17 @@ Tokens live in `src/styles/global.css` (`:root`).
 - **Home**: hero (promise + guide CTA + compare CTA), trust row, Reviews and comparisons,
   Free guides, 3-step method, opt-in.
 
+## Images
+Vendor product images only as mock-ups with a caption saying the product is a digital download.
+Crop out third-party logos (NASA, universities) and badges that may be out of date (guarantee seals).
+Our own diagrams are SVG in the site's colors (`public/images/*.svg`).
+
+## Email opt-in
+Offers the free 7-day focus audio test (`/free/7-day-focus-test`, noindex, plus a PDF in
+`public/downloads/`). The success message links to it right away; the MailerLite double opt-in
+email is for the newsletter. Regenerate the PDF from the page after editing it (print styles are
+in global.css).
+
 ## CTA rules
 One primary button style. Reviews: verdict, final, plus one that follows the reader
 (sticky bar on mobile, shown only after the verdict button scrolls away; sidebar box on desktop),

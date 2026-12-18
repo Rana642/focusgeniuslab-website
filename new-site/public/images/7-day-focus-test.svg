@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" width="800" height="300" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+  <title>The 7-day focus audio test: days 1 and 2 silence, days 3 and 4 noise, days 5 and 6 binaural beats, day 7 compare your scores</title>
+  <rect width="800" height="300" rx="18" fill="#f5f7fb"/>
+  <text x="40" y="52" font-size="18" font-weight="800" fill="#0b1530">The 7-day focus audio test</text>
+  <text x="40" y="76" font-size="14" fill="#5b6680">Same task, same time of day. Rate your focus from 1 to 10 after each session.</text>
+  <g font-size="14">
+    <rect x="40" y="104" width="160" height="130" rx="12" fill="#fff" stroke="#e3e8f2"/>
+    <text x="58" y="134" font-weight="700" fill="#2a5bd7">Days 1–2</text>
+    <text x="58" y="160" font-weight="700" fill="#0b1530">Silence</text>
+    <text x="58" y="184" fill="#5b6680">Your baseline</text>
+    <rect x="220" y="104" width="160" height="130" rx="12" fill="#fff" stroke="#e3e8f2"/>
+    <text x="238" y="134" font-weight="700" fill="#2a5bd7">Days 3–4</text>
+    <text x="238" y="160" font-weight="700" fill="#0b1530">Brown or</text>
+    <text x="238" y="180" font-weight="700" fill="#0b1530">white noise</text>
+    <text x="238" y="204" fill="#5b6680">Free, low volume</text>
+    <rect x="400" y="104" width="160" height="130" rx="12" fill="#fff" stroke="#e3e8f2"/>
+    <text x="418" y="134" font-weight="700" fill="#2a5bd7">Days 5–6</text>
+    <text x="418" y="160" font-weight="700" fill="#0b1530">Binaural beats</text>
+    <text x="418" y="184" fill="#5b6680">Free track,</text>
+    <text x="418" y="204" fill="#5b6680">headphones</text>
+    <rect x="580" y="104" width="180" height="130" rx="12" fill="#e6f6f3" stroke="#bfe5dd"/>
+    <text x="598" y="134" font-weight="700" fill="#0b6e60">Day 7</text>
+    <text x="598" y="160" font-weight="700" fill="#0b1530">Compare</text>
+    <text x="598" y="184" fill="#26314d">Keep what scored</text>
+    <text x="598" y="204" fill="#26314d">best. Skip the rest.</text>
+  </g>
+  <text x="40" y="270" font-size="13" fill="#5b6680">Free plan from Focus Genius Lab. Not medical advice.</text>
+</svg>
