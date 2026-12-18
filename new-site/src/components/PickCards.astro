@@ -1,0 +1,20 @@
+---
+// Comparison pages: "which one fits you", one card and one CTA per product (placement "pick").
+import AffiliateLink from './AffiliateLink.astro';
+import { products } from '../data/products';
+interface Props { picks: { product: string; fit: string }[] }
+const { picks } = Astro.props;
+---
+<section class="picks" aria-labelledby="picks-h" data-picks>
+  <h2 id="picks-h">Which one fits you</h2>
+  <div class="grid-2">
+    {picks.map((k) => (
+      <div class="card pick">
+        <p class="pick-label">Pick {products[k.product].name} if</p>
+        <p>{k.fit}</p>
+        <AffiliateLink product={k.product} placement="pick" block>Check the price</AffiliateLink>
+        <p class="cta-note"><a href={`/${products[k.product].reviewSlug}`}>Read our overview first</a></p>
+      </div>
+    ))}
+  </div>
+</section>

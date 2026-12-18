@@ -11,7 +11,7 @@ const p = products[product];
     <span class="pill">{p.network === 'clickbank' ? 'ClickBank' : 'Digistore24'}</span>
   </div>
   <p>{summary}</p>
-  <AffiliateLink product={product} placement="verdict" block />
+  <AffiliateLink product={product} placement="verdict" block>Check the price on the official site</AffiliateLink>
   <p class="cta-note">Opens the official page in a new tab.</p>
   <dl>
     <dt>Good for</dt><dd>{bestFor}</dd>

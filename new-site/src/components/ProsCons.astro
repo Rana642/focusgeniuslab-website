@@ -1,8 +1,9 @@
 ---
-interface Props { pros: string[]; cons: string[] }
-const { pros, cons } = Astro.props;
+// "What we liked" only when we really used the product (method: tested). Research pages say "What stands out".
+interface Props { pros: string[]; cons: string[]; tested?: boolean }
+const { pros, cons, tested = false } = Astro.props;
 ---
 <div class="proscons" data-proscons>
-  <div class="pros"><h3>What we liked</h3><ul>{pros.map((x) => <li>{x}</li>)}</ul></div>
+  <div class="pros"><h3>{tested ? 'What we liked' : 'What stands out'}</h3><ul>{pros.map((x) => <li>{x}</li>)}</ul></div>
   <div class="cons"><h3>Drawbacks</h3><ul>{cons.map((x) => <li>{x}</li>)}</ul></div>
 </div>

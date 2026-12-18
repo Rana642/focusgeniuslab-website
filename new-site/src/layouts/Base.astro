@@ -9,11 +9,14 @@ interface Props {
   noindex?: boolean;
   draft?: boolean;
   schema?: Record<string, unknown>[];
+  /** Home page: title is used as is (no "| Focus Genius Lab" suffix). */
+  home?: boolean;
 }
-const { title, description, noindex = false, draft = false, schema = [] } = Astro.props;
+const { title, description, noindex = false, draft = false, schema = [], home = false } = Astro.props;
 const canonical = new URL(Astro.url.pathname.replace(/\/$/, '') || '/', Astro.site);
 const withBrand = `${title} | ${site.name}`;
-const fullTitle = Astro.url.pathname === '/' ? `${site.name}: ${site.tagline}` : withBrand.length <= 65 ? withBrand : title;
+// build.format 'file' gives the home page a pathname like /index.html, so the home page says so itself.
+const fullTitle = home ? title : withBrand.length <= 65 ? withBrand : title;
 const isProd = import.meta.env.PROD && process.env.PREVIEW !== '1';
 ---
 <!doctype html>

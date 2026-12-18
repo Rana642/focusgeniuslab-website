@@ -19,15 +19,18 @@ Tokens live in `src/styles/global.css` (`:root`).
   pros and drawbacks -> proof (own screenshots) -> body (what it is, claims vs research,
   how we tested, price and refund, alternatives) -> FAQ -> sources -> final CTA -> author box
   -> email opt-in. Sticky CTA bar on mobile only.
-- **Comparison**: table on desktop, stacked cards on mobile (Baymard), then who-should-pick-which.
+- **Comparison**: table on desktop, stacked cards on mobile (Baymard), then "Which one fits you" cards with a CTA each.
 - **Guide / article**: short answer box first (quotable), H2 sections, sources, soft links to
   reviews, opt-in. Sticky table of contents on desktop.
-- **Home**: hero (promise + guide CTA + how we test), trust row, Start here (guides),
-  Reviews, 3-step method, opt-in.
+- **Home**: hero (promise + guide CTA + compare CTA), trust row, Reviews and comparisons,
+  Free guides, 3-step method, opt-in.
 
 ## CTA rules
-One primary button style. Max 3 affiliate CTAs per review (verdict, final, sticky on mobile)
-plus table buttons on comparisons. Text says where it goes ("See the official ... page").
+One primary button style. Reviews: verdict, final, plus one that follows the reader
+(sticky bar on mobile, shown only after the verdict button scrolls away; sidebar box on desktop),
+so a reader sees at most 3 on any screen. Comparisons: table/cards plus one "Which one fits you"
+card per product. Guides have no affiliate links: a mid-article "Thinking about a paid program?"
+card links to our overviews, so readers see the drawbacks first. Text says where it goes ("See the official ... page").
 No countdowns, stars, "only X left", or badges we did not earn.
 
 ## Why these colors and fonts (decided 2026-12-06)
