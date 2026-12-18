@@ -67,6 +67,11 @@ const isProd = import.meta.env.PROD && process.env.PREVIEW !== '1';
       // GA4 events (same names as the old site): outbound_click, form_submit, scroll_75
       document.addEventListener('click', function (e) {
         var a = e.target.closest && e.target.closest('a[data-aff]');
+        // ClickBank: pass the GA client id as extclid so the postback sale joins this visit in GA4.
+        if (a && /hop\.clickbank\.net/.test(a.href) && a.href.indexOf('extclid=') < 0) {
+          var m = document.cookie.match(/(?:^|; )_ga=GA\d\.\d\.(\d+\.\d+)/);
+          if (m) a.href += '&extclid=' + m[1];
+        }
         if (a) gtag('event', 'outbound_click', { affiliate_product: a.dataset.aff, placement: a.dataset.placement, outbound_url: a.href, link_text: (a.textContent || '').trim().slice(0, 100) });
       });
       // form_submit is sent by OptIn.astro only after MailerLite reports success, so one signup counts once.
