@@ -16,7 +16,7 @@ export interface Product {
   /** One line for product cards in guides and sidebars (facts only, no claims). */
   summary: string;
   reviewSlug: string;
-  /** Vendor product image (mock-up of a digital product), cropped to drop third-party logos and badges. */
+  /** Product card image: vendor mock-up (cropped, no third-party logos) or our own photo where the vendor bans its images. */
   image: { src: string; width: number; height: number; alt: string };
   /** Official link builder input */
   link: { base: string; placementParam?: 'tid' | 'cam' };
@@ -53,7 +53,8 @@ export const products: Record<string, Product> = {
     format: 'Digital binaural-beat audio, about 7 minutes a day, headphones',
     summary: 'A daily binaural-beat audio track. $39 one-time on the order form, 60-day refund through Digistore24.',
     reviewSlug: 'genius-wave-review',
-    image: { src: '/images/genius-wave-product.webp', width: 610, height: 490, alt: 'The Genius Wave product mock-up: a box, a disc and a phone screen' },
+    // Our own photo, not the vendor's: the Genius Wave affiliate terms ban images the affiliate does not own (2026-12-19).
+    image: { src: '/images/photos/headphones-desk-800.webp', width: 800, height: 533, alt: 'Grey over-ear headphones, a phone and a notebook on a white desk' },
     // Link from the vendor's own affiliate link tool (realgeniuswave.com/DSAffiliates, read 2026-12-19):
     // https://realgeniuswave.com/DSvsl/?aff=ID&cam=CAMPAIGNKEY&pid=vsl. The campaign key shows per sale
     // in Digistore24 Reports > Transactions and is sent to GA4 as `placement` by the thank-you page tag.
