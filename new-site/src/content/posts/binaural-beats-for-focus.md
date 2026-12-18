@@ -41,10 +41,6 @@ So binaural beats may help some people focus a little. They are not a proven way
 3. Try it for a week and write down how focused you felt (1 to 10).
 4. If it helps, a paid program may give you more structure. Read our [reviews](/reviews) first.
 
-## Paid programs we cover
-
-We have research-based overviews of [The Genius Switch](/genius-switch-review) and [The Genius Wave](/genius-wave-review). You can also see them [side by side](/genius-switch-vs-genius-wave).
-
 ## More focus audio guides
 
 - [Do binaural beats work?](/do-binaural-beats-work) What the two big research reviews found.

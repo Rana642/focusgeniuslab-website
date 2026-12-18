@@ -4,4 +4,17 @@ import { products } from '../data/products';
 interface Props { product: string }
 const p = products[Astro.props.product];
 ---
-<div class="sticky-cta"><span class="small"><strong>{p.name}</strong></span><AffiliateLink product={p.id} placement="sticky">Check price</AffiliateLink></div>
+<div class="sticky-cta" data-sticky-cta><span class="small"><strong>{p.name}</strong></span><AffiliateLink product={p.id} placement="sticky">Check price</AffiliateLink></div>
+<script is:inline>
+  // Mobile: show the bar only after the reader has scrolled past the verdict button,
+  // so it does not cover the disclosure and does not repeat a button already on screen.
+  (function () {
+    var bar = document.querySelector('[data-sticky-cta]');
+    var cta = document.querySelector('[data-verdict] a[data-aff]');
+    if (!bar || !cta) return;
+    // A scroll check, not IntersectionObserver: a fast jump past the button never "crosses" it.
+    function update() { bar.toggleAttribute('data-hidden', cta.getBoundingClientRect().bottom > 0); }
+    update();
+    addEventListener('scroll', update, { passive: true });
+  })();
+</script>

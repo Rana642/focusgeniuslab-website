@@ -9,13 +9,16 @@ import OptIn from '../components/OptIn.astro';
 import StickyCta from '../components/StickyCta.astro';
 import AffiliateLink from '../components/AffiliateLink.astro';
 import CompareTable from '../components/CompareTable.astro';
+import PickCards from '../components/PickCards.astro';
+import GuideProducts from '../components/GuideProducts.astro';
+import SideBox from '../components/SideBox.astro';
 import { authors } from '../data/authors';
 import { site } from '../data/site';
 import type { Post } from '../lib/posts';
 import { isMoney } from '../lib/posts';
 
-interface Props { post: Post; headings: { depth: number; slug: string; text: string }[] }
-const { post, headings } = Astro.props;
+interface Props { post: Post; headings: { depth: number; slug: string; text: string }[]; html?: string }
+const { post, headings, html } = Astro.props;
 const d = post.data;
 const author = authors[d.author];
 const money = isMoney(post);
@@ -38,6 +41,15 @@ const schema: Record<string, unknown>[] = [
   },
 ];
 const toc = headings.filter((h) => h.depth === 2);
+// Guides: put the product card mid-article, not only at the bottom. It goes after the "Paid programs"
+// section if there is one, otherwise before the last H2 section.
+let guideParts: [string, string] | null = null;
+if (!money && html) {
+  const starts = [...html.matchAll(/<h2[\s>]/g)].map((m) => m.index!);
+  const paid = starts.findIndex((i) => /^<h2[^>]*>[^<]*paid program/i.test(html.slice(i)));
+  const at = paid >= 0 ? (starts[paid + 1] ?? html.length) : starts.length >= 2 ? starts[starts.length - 1] : -1;
+  if (at >= 0) guideParts = [html.slice(0, at), html.slice(at)];
+}
 const kindLabel = { pillar: 'Guide', article: 'Article', review: 'Review', comparison: 'Comparison' }[d.kind];
 ---
 <Base title={d.title} description={d.description} draft={draft} schema={schema}>
@@ -67,7 +79,9 @@ const kindLabel = { pillar: 'Guide', article: 'Article', review: 'Review', compa
 
       {d.kind === 'comparison' && d.compare.length > 0 && <CompareTable ids={d.products} rows={d.compare} />}
 
-      {(d.pros.length > 0 || d.cons.length > 0) && <ProsCons pros={d.pros} cons={d.cons} />}
+      {d.kind === 'comparison' && d.picks.length > 0 && <PickCards picks={d.picks} />}
+
+      {(d.pros.length > 0 || d.cons.length > 0) && <ProsCons pros={d.pros} cons={d.cons} tested={tested} />}
 
       {d.kind === 'review' && tested && (
         <section aria-labelledby="proof-h">
@@ -79,7 +93,9 @@ const kindLabel = { pillar: 'Guide', article: 'Article', review: 'Review', compa
         </section>
       )}
 
-      <slot />
+      {guideParts
+        ? <><Fragment set:html={guideParts[0]} /><GuideProducts /><Fragment set:html={guideParts[1]} /></>
+        : <slot />}
 
       <Faq items={d.faq} />
 
@@ -94,12 +110,15 @@ const kindLabel = { pillar: 'Guide', article: 'Article', review: 'Review', compa
       <AuthorBox id={author.id} />
       <OptIn />
     </article>
-    {toc.length > 2 && (
-      <aside class="toc" aria-label="On this page">
-        <p class="small"><strong>On this page</strong></p>
-        <ol>{toc.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ol>
-      </aside>
-    )}
+    <aside class="side" aria-label="On this page">
+      {toc.length > 2 && (
+        <div class="toc">
+          <p class="small"><strong>On this page</strong></p>
+          <ol>{toc.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ol>
+        </div>
+      )}
+      <SideBox product={d.kind === 'review' ? mainProduct : undefined} />
+    </aside>
   </div>
   {d.kind === 'review' && mainProduct && <StickyCta product={mainProduct} />}
 </Base>

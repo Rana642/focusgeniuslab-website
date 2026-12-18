@@ -13,26 +13,17 @@ const steps = [
   { n: '4', t: 'We point to free options', d: 'When a free track does the same job, we tell you before you pay.' },
 ];
 ---
-<Base title={site.name} description="Plain guides to binaural beats and focus music, plus research-based overviews of paid focus audio programs with drawbacks and sources.">
+<Base home title={`${site.name}: ${site.tagline}`} description="Plain guides to binaural beats and focus music, plus research-based overviews of paid focus audio programs with drawbacks and sources.">
   <section class="hero">
     <div class="wrap">
       <span class="pill">Focus audio, checked against research</span>
       <h1>Find out if focus audio helps you before you pay for it</h1>
-      <p class="lede">We read what focus and brain-audio programs promise and check it against published research. Every product page lists the drawbacks and says who should skip it. New to this? Start with the free guide.</p>
+      <p class="lede">We read what focus and brain-audio programs promise and check it against published research. Every product page lists the drawbacks and says who should skip it. New to this? Start with the free guide. Already looking at a program? Compare the two we cover.</p>
       <div class="hero-actions">
         <a class="btn btn-primary" href="/binaural-beats-for-focus">Read the focus audio guide</a>
-        <a class="btn btn-ghost" href="/how-we-research">How we research</a>
+        <a class="btn btn-ghost" href="/genius-switch-vs-genius-wave">Compare the two programs</a>
       </div>
-      <div class="trust-row"><span>Sources linked on every page</span><span>Drawbacks on every product page</span><span>No fake ratings or testimonials</span><span>Free options first</span></div>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="wrap">
-      <div class="section-head"><h2>Start here</h2><a href="/binaural-beats-for-focus">All guides →</a></div>
-      {guides.length
-        ? <div class="grid-3">{guides.map((p) => <a class="card stretched" href={`/${p.id}`}><span class="pill">{p.data.kind === 'pillar' ? 'Guide' : 'Article'}</span><h3>{p.data.title}</h3><p class="small muted">{p.data.description}</p></a>)}</div>
-        : <p class="muted">Guides are being written.</p>}
+      <div class="trust-row"><span>Sources linked on every page</span><span>Drawbacks on every product page</span><span>No fake ratings or testimonials</span><span>Free options first</span><a href="/how-we-research">How we research →</a></div>
     </div>
   </section>
 
@@ -42,6 +33,15 @@ const steps = [
       {reviews.length
         ? <div class="grid-3">{reviews.map((p) => <a class="card stretched" href={`/${p.id}`}><span class="pill">{p.data.kind === 'review' ? 'Review' : 'Comparison'}</span><h3>{p.data.title}</h3><p class="small muted">{p.data.description}</p></a>)}</div>
         : <p class="muted">Product overviews are being written.</p>}
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head"><h2>Free guides</h2><a href="/binaural-beats-for-focus">All guides →</a></div>
+      {guides.length
+        ? <div class="grid-3">{guides.map((p) => <a class="card stretched" href={`/${p.id}`}><span class="pill">{p.data.kind === 'pillar' ? 'Guide' : 'Article'}</span><h3>{p.data.title}</h3><p class="small muted">{p.data.description}</p></a>)}</div>
+        : <p class="muted">Guides are being written.</p>}
     </div>
   </section>
 

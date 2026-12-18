@@ -43,6 +43,8 @@ const posts = defineCollection({
       .default({ days: 0, evidence: [] }),
     /** Rows for the comparison table (comparison pages) */
     compare: z.array(z.object({ label: z.string(), values: z.record(z.string(), z.string()) })).default([]),
+    /** Comparison pages: who should pick which product (one card + CTA each) */
+    picks: z.array(z.object({ product: z.string(), fit: z.string() })).default([]),
     sources: z.array(z.object({ title: z.string(), url: z.string().url() })).default([]),
   }),
 });

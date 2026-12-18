@@ -1,0 +1,21 @@
+---
+// Product card for guides and articles. Links go to our overviews, not to the vendor:
+// readers see the drawbacks first, and guides stay free of affiliate links (no disclosure needed).
+import { products } from '../data/products';
+const ids = ['genius-switch', 'genius-wave'];
+---
+<aside class="guide-products" aria-labelledby="gp-h" data-guide-products>
+  <p class="gp-kicker">Paid options</p>
+  <h2 id="gp-h">Thinking about a paid program?</h2>
+  <p>Try a free track for a week first. If it helps and you want a set daily routine, these are the two programs we looked into. We have not used them ourselves. Each overview covers the price, the refund and the drawbacks.</p>
+  <div class="gp-list">
+    {ids.map((id) => (
+      <a class="gp-item" href={`/${products[id].reviewSlug}`}>
+        <strong>{products[id].name}</strong>
+        <span class="small muted">{products[id].summary}</span>
+        <span class="gp-link">Read the overview <span aria-hidden="true">→</span></span>
+      </a>
+    ))}
+  </div>
+  <p class="small gp-compare"><a href="/genius-switch-vs-genius-wave">Compare them side by side</a></p>
+</aside>

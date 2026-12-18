@@ -1,0 +1,29 @@
+---
+// Sticky sidebar box on desktop (hidden under 960px, where the mobile sticky bar takes over on reviews).
+// Review pages: one affiliate CTA (placement "sidebar"). Other pages: links to our overviews only.
+import AffiliateLink from './AffiliateLink.astro';
+import { products } from '../data/products';
+interface Props { product?: string }
+const { product } = Astro.props;
+const p = product ? products[product] : undefined;
+const ids = ['genius-switch', 'genius-wave'];
+---
+{p ? (
+  <div class="side-box" data-side-box>
+    <p class="small"><strong>{p.name}</strong></p>
+    <dl class="small">
+      <dt>Price</dt><dd>{p.price ?? 'Changes with promotions'}</dd>
+      <dt>Refund</dt><dd>{p.guarantee}</dd>
+    </dl>
+    <AffiliateLink product={p.id} placement="sidebar" block>Check the price</AffiliateLink>
+    <p class="cta-note">Opens the official page in a new tab.</p>
+  </div>
+) : (
+  <div class="side-box" data-side-box>
+    <p class="small"><strong>Paid programs we cover</strong></p>
+    <ul class="small">
+      {ids.map((id) => <li><a href={`/${products[id].reviewSlug}`}>{products[id].name} overview</a></li>)}
+      <li><a href="/genius-switch-vs-genius-wave">Compare both</a></li>
+    </ul>
+  </div>
+)}

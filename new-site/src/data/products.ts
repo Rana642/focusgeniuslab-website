@@ -13,6 +13,8 @@ export interface Product {
   price: string | null;
   guarantee: string;
   format: string;
+  /** One line for product cards in guides and sidebars (facts only, no claims). */
+  summary: string;
   reviewSlug: string;
   /** Official link builder input */
   link: { base: string; placementParam?: 'tid' | 'campaignkey' };
@@ -29,6 +31,7 @@ export const products: Record<string, Product> = {
     price: '$39 one-time',
     guarantee: '90-day money-back guarantee (ClickBank)',
     format: 'Digital audio, about 7 minutes a day, headphones',
+    summary: 'A daily 7-minute audio track. $39 one-time, 90-day refund through ClickBank.',
     reviewSlug: 'genius-switch-review',
     link: {
       base: `https://hop.clickbank.net/?affiliate=${AFFILIATE_ID}&vendor=thegeniusx&pid=vsl`,
@@ -43,6 +46,7 @@ export const products: Record<string, Product> = {
     price: null,
     guarantee: '90-day money-back guarantee (Digistore24)',
     format: 'Digital binaural-beat audio, about 7 minutes a day, headphones',
+    summary: 'A daily 7-minute binaural-beat track. Price changes with promotions, 90-day refund through Digistore24.',
     reviewSlug: 'genius-wave-review',
     // Official promolink copied from the Digistore24 dashboard (checked 2026-12-06).
     // Campaign keys are not added until tested with Digistore24's attribution tool (CHECKLIST P0).
