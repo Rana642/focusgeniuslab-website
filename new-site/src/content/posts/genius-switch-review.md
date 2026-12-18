@@ -5,7 +5,7 @@ kind: review
 keyword: "genius switch review"
 intent: commercial
 method: research
-status: draft
+status: published
 updated: 2026-12-13
 hub: reviews
 products: [genius-switch]

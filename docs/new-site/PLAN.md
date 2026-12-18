@@ -107,8 +107,12 @@ readable body text (18 px on mobile); high contrast.
 
 ### D. Content (honest, first-hand)
 - [x] ~~Buy and test both products~~ Owner decided 2026-12-13: research-based product pages instead (section 5).
-- [ ] 1 review per product, 1 comparison, pillar "binaural beats for focus"
-      + 6-10 supporting articles before or soon after launch.
+- [x] 1 overview per product, 1 comparison, pillar "binaural beats for focus"
+      + 8 supporting articles (2026-12-13, keywords from DataForSEO US volume:
+      music for studying 27,100; pink noise vs white noise 4,400; white noise
+      for studying 2,900; binaural beats for studying 1,000; binaural beats
+      ADHD 1,000; do binaural beats work 880; brown noise for focus 590; are
+      binaural beats safe 140). All published in the repo (owner OK); not deployed.
 - [ ] Author page + How we research page + disclosure page.
 
 ### E. Launch

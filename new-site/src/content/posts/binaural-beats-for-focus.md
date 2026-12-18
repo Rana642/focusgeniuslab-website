@@ -4,8 +4,8 @@ description: "Binaural beats for focus explained: what a 22-study meta-analysis 
 kind: pillar
 keyword: "binaural beats for focus"
 intent: info
-status: draft
-updated: 2026-12-06
+status: published
+updated: 2026-12-13
 hub: focus-audio
 answer: "Binaural beats are two slightly different tones, one in each ear, that the brain hears as a soft pulse. Research is mixed: a 2019 meta-analysis of 22 studies found a medium average effect on attention, memory, anxiety and pain, but a 2023 review found no clear proof that they change brainwaves. They are safe for most people to try with headphones at low volume, and free tracks are a good first step."
 faq:
@@ -24,7 +24,7 @@ sources:
 
 ## How binaural beats work
 
-Play a 200 Hz tone in the left ear and a 210 Hz tone in the right ear, and the brain perceives a 10 Hz "beat". The idea is that the brain's rhythm may follow that beat a little, Some people say it helps them calm down or focus.
+Play a 200 Hz tone in the left ear and a 210 Hz tone in the right ear, and the brain perceives a 10 Hz "beat". The idea is that the brain's rhythm may follow that beat a little. Some people say it helps them calm down or focus.
 
 ## What the research says
 
@@ -44,3 +44,13 @@ So binaural beats may help some people focus a little. They are not a proven way
 ## Paid programs we cover
 
 We have research-based overviews of [The Genius Switch](/genius-switch-review) and [The Genius Wave](/genius-wave-review). You can also see them [side by side](/genius-switch-vs-genius-wave).
+
+## More focus audio guides
+
+- [Do binaural beats work?](/do-binaural-beats-work) What the two big research reviews found.
+- [Binaural beats for studying](/binaural-beats-for-studying), with a one-week test.
+- [Binaural beats for ADHD](/binaural-beats-for-adhd): what the small trials show.
+- [Are binaural beats safe?](/are-binaural-beats-safe) Volume, seizures and driving.
+- [Music for studying](/music-for-studying): why lyrics get in the way.
+- [White noise for studying](/white-noise-for-studying) and [pink noise vs white noise](/pink-noise-vs-white-noise).
+- [Brown noise for focus](/brown-noise-for-focus): popular, but not yet studied.

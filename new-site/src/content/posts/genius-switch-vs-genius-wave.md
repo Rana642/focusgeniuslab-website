@@ -5,7 +5,7 @@ kind: comparison
 keyword: "genius switch vs genius wave"
 intent: commercial
 method: research
-status: draft
+status: published
 updated: 2026-12-13
 hub: reviews
 products: [genius-switch, genius-wave]
@@ -27,6 +27,11 @@ faq:
     a: "Yes. Both have a 90-day refund: ClickBank handles it for The Genius Switch, Digistore24 for The Genius Wave."
   - q: "Do I need headphones for both?"
     a: "The Genius Wave needs headphones because it uses binaural beats. Headphones are also recommended for The Genius Switch."
+sources:
+  - title: "Garcia-Argibay, Santed & Reales (2019). Efficacy of binaural auditory beats in cognition, anxiety, and pain perception: a meta-analysis. Psychological Research."
+    url: "https://doi.org/10.1007/s00426-018-1066-8"
+  - title: "Ingendoh, Posny & Heine (2023). Binaural beats to entrain the brain? A systematic review. PLoS ONE 18(5): e0286023."
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10198548/"
 ---
 
 ## The short version
@@ -35,6 +40,6 @@ Both are short daily audio programs with a 90-day refund. The main differences a
 
 ## Who should pick which
 
-If you want binaural beats specifically, The Genius Wave is built around them. If you want a fixed one-time price you can see before checkout, The Genius Switch shows one. Both have a 90-day refund, so either can be tried at low risk. Before you pay for either, try a free binaural-beat track for a week, as our [focus audio guide](/binaural-beats-for-focus) explains.
+If you want binaural beats specifically, The Genius Wave is built around them. If you want a fixed one-time price you can see before checkout, The Genius Switch shows one. Both have a 90-day refund, so you can try either at low risk. Before you pay for either, try a free binaural-beat track for a week, as our [focus audio guide](/binaural-beats-for-focus) explains.
 
 Read the full overviews: [The Genius Switch](/genius-switch-review) · [The Genius Wave](/genius-wave-review).
