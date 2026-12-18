@@ -41,6 +41,11 @@ brain/focus audio. Earns through ClickBank and Digistore24 (affiliate ID
 - GTM `GTM-NDV8LHWX`, GA4 property 545689724 (`G-MJJGV2NZ46`).
 - `assets/tracking.js` pushes `outbound_click`, `form_submit`, `scroll_75`.
 - Search Console: `sc-domain:focusgeniuslab.com`.
+- New site (new-site/): no GTM (owner 2026-12-19). GA4 is loaded directly with gtag.js in
+  `Base.astro` (`site.ga4Id`). Events: `outbound_click` (affiliate_product, placement,
+  outbound_url, link_text), `form_submit` (only on MailerLite success), `scroll_75`.
+  GA4 custom dimension `placement` exists; key events are purchase, outbound_click,
+  scroll_75, form_submit.
 
 ## Deploy
 Upload changed files to Hostinger `public_html`. Do not upload `docs/`,

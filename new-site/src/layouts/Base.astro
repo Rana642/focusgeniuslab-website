@@ -42,10 +42,19 @@ const isProd = import.meta.env.PROD && process.env.PREVIEW !== '1';
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="sitemap" href="/sitemap.xml" />
     {schema.map((s) => <script type="application/ld+json" set:html={JSON.stringify(s)} />)}
-    {isProd && site.gtmId && (
-      <script is:inline define:vars={{ id: site.gtmId }}>
-        (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer',id);
-      </script>
+    <script is:inline>
+      // gtag stub: events queue in dataLayer; gtag.js is only loaded on the production build.
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){ dataLayer.push(arguments); }
+    </script>
+    {isProd && site.ga4Id && (
+      <>
+        <script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${site.ga4Id}`}></script>
+        <script is:inline define:vars={{ id: site.ga4Id }}>
+          gtag('js', new Date());
+          gtag('config', id);
+        </script>
+      </>
     )}
   </head>
   <body>
@@ -55,17 +64,15 @@ const isProd = import.meta.env.PROD && process.env.PREVIEW !== '1';
     <main id="main"><slot /></main>
     <Footer />
     <script is:inline>
-      // Analytics events (same names as the old site): outbound_click, form_submit, scroll_75
-      window.dataLayer = window.dataLayer || [];
+      // GA4 events (same names as the old site): outbound_click, form_submit, scroll_75
       document.addEventListener('click', function (e) {
         var a = e.target.closest && e.target.closest('a[data-aff]');
-        // Parameter names match the GTM tag "GA4 — Outbound Affiliate Click" (affiliate_product, outbound_url, link_text).
-        if (a) dataLayer.push({ event: 'outbound_click', affiliate_product: a.dataset.aff, placement: a.dataset.placement, outbound_url: a.href, link_text: (a.textContent || '').trim().slice(0, 100), page: location.pathname });
+        if (a) gtag('event', 'outbound_click', { affiliate_product: a.dataset.aff, placement: a.dataset.placement, outbound_url: a.href, link_text: (a.textContent || '').trim().slice(0, 100) });
       });
-      // form_submit is pushed by OptIn.astro only after MailerLite reports success, so one signup counts once.
+      // form_submit is sent by OptIn.astro only after MailerLite reports success, so one signup counts once.
       var s75 = false;
       addEventListener('scroll', function () {
-        if (!s75 && scrollY + innerHeight > document.body.scrollHeight * 0.75) { s75 = true; dataLayer.push({ event: 'scroll_75', page: location.pathname }); }
+        if (!s75 && scrollY + innerHeight > document.body.scrollHeight * 0.75) { s75 = true; gtag('event', 'scroll_75'); }
       }, { passive: true });
     </script>
   </body>

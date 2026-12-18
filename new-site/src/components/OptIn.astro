@@ -38,7 +38,7 @@ const ml = site.mailerlite;
     window['ml_webform_success_' + embedId] = function () {
       box.querySelector('.row-form').style.display = 'none';
       box.querySelector('.row-success').style.display = 'block';
-      (window.dataLayer = window.dataLayer || []).push({ event: 'form_submit', page: location.pathname });
+      if (window.gtag) gtag('event', 'form_submit', { form_name: 'home_optin' });
     };
     function load() {
       if (window.__mlLoaded) return; window.__mlLoaded = true;
