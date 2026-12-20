@@ -18,7 +18,7 @@ writeFileSync(join(dir, 'research.html'), `<!doctype html><html lang="en"><head>
 </main></body></html>`);
 writeFileSync(join(dir, 'bad.html'), `<!doctype html><html lang="en"><head><title>Bad</title>
 <meta name="description" content="A deliberately bad page used to prove that the audit guard fails it.">
-<link rel="canonical" href="https://x.test/bad">
+<link rel="canonical" href="https://x.test/bad.html">
 <script type="application/ld+json">{"aggregateRating":{"ratingValue":5}}</script></head>
 <body><main><h1>Bad</h1><h1>Two</h1>
 <a href="https://hop.clickbank.net/?affiliate=shoaib642&vendor=x">buy</a>
@@ -31,7 +31,7 @@ const out = r.stdout + r.stderr;
 const expect = [
   'doorway pattern', 'exactly one <h1>', 'img without alt', 'not built by <AffiliateLink>', 'rel="sponsored noopener"',
   'target="_blank"', 'without tid', 'no FTC disclosure', 'banned claim', 'rating schema', 'test days', 'proof images', 'Quick verdict',
-  'at least 1 source',
+  'at least 1 source', 'canonical ends in .html',
 ];
 const missing = expect.filter((e) => !out.includes(e));
 if (r.status !== 1 || missing.length) {
