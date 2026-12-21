@@ -45,7 +45,7 @@ These bands work together all the time. No single band is "the genius one".
 
 Most of the excitement comes from Alzheimer's research. In mice, flickering light and clicking sound at 40 Hz raised gamma activity and reduced signs of the disease. Two reviews, from 2022 and 2024, describe this work and say human research is still in its early stages.
 
-In people, small studies found that 40 Hz light and sound is safe and makes the brain produce a 40 Hz rhythm. In a 2025 follow-up, five people with mild Alzheimer's used 40 Hz light and sound for one hour a day for two years. Three of them declined less than expected. That is promising, but five people is far too few to draw conclusions.
+In people, small studies reported that 40 Hz light and sound was well tolerated and made the brain produce a 40 Hz rhythm. They were too small to show it is safe for everyone. In a 2025 follow-up, five people with mild Alzheimer's used 40 Hz light and sound for one hour a day for two years. Three of them declined less than expected. That is promising, but five people is far too few to draw conclusions.
 
 For healthy people, the evidence is thinner. A 2020 study found that 40 Hz binaural beats helped people improve a little faster on an attention task over several days. More in our [40 Hz binaural beats guide](/40-hz-binaural-beats).
 

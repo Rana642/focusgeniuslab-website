@@ -36,7 +36,7 @@ One idea behind this is that people with ADHD may need a bit more stimulation to
 
 ## Music vs noise
 
-A 2024 meta-analysis of white and pink noise found a small benefit on tasks for young people with ADHD. Music has more mixed studies, but many people enjoy it more, which makes it easier to stick with. See [white noise for studying](/white-noise-for-studying) and [binaural beats for ADHD](/binaural-beats-for-adhd) for the other options.
+A 2024 meta-analysis of white and pink noise found a small benefit on tasks for young people with ADHD. Music has more mixed studies, so compare both and keep the one that works better for you. See [white noise for studying](/white-noise-for-studying) and [binaural beats for ADHD](/binaural-beats-for-adhd) for the other options.
 
 ## How to test music for your focus
 

@@ -15,7 +15,7 @@ faq:
   - q: "Do isochronic tones need headphones?"
     a: "No. The pulse is in the sound itself, so speakers work. Binaural beats need headphones."
   - q: "Are isochronic tones safe?"
-    a: "For most people at a low volume, yes. Flashing or pulsing stimulation can be a concern for people with epilepsy, so ask a doctor first if you have a seizure history."
+    a: "No study has looked at their safety or seizure risk. The few trials reported no problems, but they were small. Keep the volume low, and if you have epilepsy or a seizure history, ask a doctor before you try them."
 sources:
   - title: "Fry et al. (2021). Music augmented with isochronic auditory beats or vibrotactile stimulation does not affect subsequent ergometer cycling performance: a pilot study. Frontiers in Human Neuroscience 15, 713193."
     url: "https://doi.org/10.3389/fnhum.2021.713193"

@@ -11,7 +11,7 @@ hub: focus-audio
 answer: "Brown noise vs white noise comes down to pitch. White noise has equal energy at every frequency and sounds like a sharp hiss. Brown noise puts most of its energy in the low notes and sounds like a deep rumble. White noise has some research behind it for focus in people with ADHD. Brown noise has almost none. For sleep, a 2021 review rated the evidence for any steady noise as very low quality."
 faq:
   - q: "Which is better for ADHD, brown noise or white noise?"
-    a: "White noise has been studied in ADHD and showed a small benefit in a 2024 meta-analysis. Brown noise is popular in ADHD communities, but no study has tested it yet."
+    a: "White noise has been studied in ADHD. A 2024 meta-analysis that pooled white and pink noise studies found a small benefit. Brown noise is popular in ADHD communities, but no study has tested it yet."
   - q: "Which is better for sleep?"
     a: "Neither has strong evidence. Many people prefer brown noise at night because it has no high-pitched hiss. Try both at a low volume."
   - q: "Can brown noise damage hearing?"
@@ -40,7 +40,7 @@ Pink noise sits between the two. Our [pink noise vs white noise guide](/pink-noi
 
 ## Focus: what the studies say
 
-White noise has been tested more. A 2007 study found that children with attention problems did better on a memory task with white noise in the background, while children without attention problems did a little worse. A 2024 meta-analysis of white and pink noise studies found the same pattern: a small benefit for young people with ADHD or attention problems, and a small cost for others.
+White noise has been tested more. A 2007 study found that children with attention problems did better on a memory task with white noise in the background, while children without attention problems did a little worse. A 2024 meta-analysis that pooled white and pink noise studies, so it does not separate the two, found the same pattern: a small benefit for young people with ADHD or attention problems, and a small cost for others.
 
 That meta-analysis found no studies on brown noise. So when people say brown noise helps them focus, it comes from personal experience, not trials. Read more in [brown noise for focus](/brown-noise-for-focus) and [white noise for studying](/white-noise-for-studying).
 
