@@ -39,6 +39,12 @@ sources:
     url: "https://doi.org/10.1007/s00426-018-1066-8"
   - title: "Ingendoh, Posny & Heine (2023). Binaural beats to entrain the brain? A systematic review. PLoS ONE 18(5): e0286023."
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10198548/"
+  - title: "The Brain Song: official sales page, text version (read Dec 21, 2026)"
+    url: "https://thebrainsong.com/text/"
+  - title: "The Brain Song: official FAQ (12-minute track, 90-day guarantee)"
+    url: "https://thebrainsong.com/TOS/FAQ.html"
+  - title: "The Brain Song: official refunds page (60-day window)"
+    url: "https://thebrainsong.com/TOS/refunds/"
   - title: "ClickBank Support: How can I cancel or request a refund for a ClickBank order?"
     url: "https://support.clickbank.com/en/articles/15542289-how-can-i-cancel-or-request-a-refund-for-a-clickbank-order"
 ---
