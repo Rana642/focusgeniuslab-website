@@ -4,6 +4,11 @@ export const site = {
   // GA4 property 545689724, loaded directly with gtag.js (owner 2026-12-19: no GTM on the new site).
   // Events: outbound_click (affiliate_product, placement), form_submit, scroll_75.
   ga4Id: 'G-MJJGV2NZ46',
+  // Google AdSense publisher id, e.g. 'ca-pub-1234567890123456' (AdSense > Account > Account information).
+  // Empty = no AdSense code, no verification tag, and /ads.txt only holds a comment.
+  // When set: verification meta tag on every page, Auto ads script on indexable pages only
+  // (not on noindex pages such as 404 and the free test page), and /ads.txt gets the Google line.
+  adsenseClient: '',
   // Only place the contact email is set. Owner must create this mailbox before launch.
   contactEmail: 'contact@focusgeniuslab.com',
   // MailerLite form "FocusGeniusLab Home Opt-in" (double opt-in), copied from the old site's embed (2026-12-06).

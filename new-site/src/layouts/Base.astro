@@ -21,6 +21,9 @@ const withBrand = `${title} | ${site.name}`;
 // build.format 'file' gives the home page a pathname like /index.html, so the home page says so itself.
 const fullTitle = home ? title : withBrand.length <= 65 ? withBrand : title;
 const isProd = import.meta.env.PROD && process.env.PREVIEW !== '1';
+// AdSense: no ads on pages without real content (404, thank-you gift page, drafts), per AdSense program policies.
+const adsense = isProd && site.adsenseClient ? site.adsenseClient : '';
+const showAds = adsense && !noindex && !draft;
 ---
 <!doctype html>
 <html lang="en">
@@ -42,6 +45,8 @@ const isProd = import.meta.env.PROD && process.env.PREVIEW !== '1';
     <link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="sitemap" href="/sitemap.xml" />
+    {adsense && <meta name="google-adsense-account" content={adsense} />}
+    {showAds && <script is:inline async src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${adsense}`} crossorigin="anonymous"></script>}
     {schema.map((s) => <script type="application/ld+json" set:html={JSON.stringify(s)} />)}
     <script is:inline>
       // gtag stub: events queue in dataLayer; gtag.js is only loaded on the production build.

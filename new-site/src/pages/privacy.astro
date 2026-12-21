@@ -1,12 +1,43 @@
 ---
 import Base from '../layouts/Base.astro';
+import { site } from '../data/site';
+// Ads text shows only once AdSense is switched on (site.adsenseClient), so the policy never describes ads we do not run.
+const ads = Boolean(site.adsenseClient);
 ---
-<Base title="Privacy policy" description="What data Focus Genius Lab collects, why, and how to opt out.">
+<Base title="Privacy policy" description="What data Focus Genius Lab collects, which cookies Google Analytics, ads and affiliate networks set, and how to opt out.">
   <div class="page-head"><div class="wrap"><h1>Privacy policy</h1></div></div>
   <div class="wrap section prose">
-    <p>We use Google Tag Manager and Google Analytics 4 to count visits and clicks, and MailerLite to send emails to people who subscribe (double opt-in). We do not sell personal data.</p>
-    <h2>Cookies and analytics</h2><p>Analytics may set cookies to measure visits. You can block them in your browser settings.</p>
-    <h2>Email</h2><p>If you subscribe, MailerLite stores your email address. Every email has an unsubscribe link.</p>
-    <h2>Affiliate links</h2><p>When you click an affiliate link, ClickBank or Digistore24 may set cookies to track a purchase. Their own privacy policies apply.</p>
+    <p class="small muted">Last updated: 21 December 2026</p>
+    <p>This page explains what data {site.name} (focusgeniuslab.com) collects, why, and the choices you have. We do not sell personal data. Questions: <a href={`mailto:${site.contactEmail}`}>{site.contactEmail}</a>.</p>
+
+    <h2>Analytics</h2>
+    <p>We use Google Analytics 4 to count visits, pages read, how far people scroll and which links they click. It sets cookies (such as <code>_ga</code>) and receives your IP address, browser and device type. We use this only to see which pages help readers. You can block these cookies in your browser or use the <a href="https://tools.google.com/dlpage/gaoptout" rel="noopener" target="_blank">Google Analytics opt-out add-on</a>.</p>
+
+    {ads && (
+      <>
+        <h2>Advertising (Google AdSense)</h2>
+        <p>We show ads served by Google AdSense. Third-party vendors, including Google, use cookies to serve ads based on your earlier visits to this website or other websites. Google's use of advertising cookies lets it and its partners show you ads based on your visits to this site and/or other sites on the internet.</p>
+        <p>You can turn off personalized ads in <a href="https://adssettings.google.com" rel="noopener" target="_blank">Google Ads Settings</a>. You can also opt out of some third-party vendors' use of cookies for personalized ads at <a href="https://optout.aboutads.info" rel="noopener" target="_blank">aboutads.info</a> or, in Europe, <a href="https://www.youronlinechoices.eu" rel="noopener" target="_blank">youronlinechoices.eu</a>. Read <a href="https://policies.google.com/technologies/partner-sites" rel="noopener" target="_blank">how Google uses information from sites that use its services</a>.</p>
+        <p>Visitors in the European Economic Area, the UK and Switzerland see a consent message from Google before personalized ads or ad cookies are used. You can change your choice at any time from the privacy link in that message.</p>
+      </>
+    )}
+
+    <h2>Affiliate links</h2>
+    <p>Some links go to products sold through ClickBank or Digistore24. When you click one, the network sets a cookie so a purchase can be credited to us, and it may receive a click id from our analytics so we can see which page led to a sale. We never see your name, payment details or address. The network's own privacy policy applies to your purchase (for example <a href="https://www.digistore24.com/info/privacy?language=en" rel="noopener" target="_blank">Digistore24's privacy policy</a>; ClickBank links its policy at the foot of every order page).</p>
+
+    <h2>Email</h2>
+    <p>If you subscribe, MailerLite stores your email address and the date you joined. We use it only to send the emails you asked for. The form uses Google reCAPTCHA to stop spam. Every email has an unsubscribe link, and you can ask us to delete your address at any time.</p>
+
+    <h2>Hosting</h2>
+    <p>The site runs on Cloudflare, which processes your IP address and request details to deliver pages and block attacks.</p>
+
+    <h2>Your choices and rights</h2>
+    <p>You can block or delete cookies in your browser settings. Depending on where you live (for example under the GDPR or US state privacy laws), you can ask what data we hold about you, ask us to correct or delete it, or object to its use. Email us and we will reply within 30 days.</p>
+
+    <h2>Children</h2>
+    <p>This site is not aimed at children under 13, and we do not knowingly collect their data.</p>
+
+    <h2>Changes</h2>
+    <p>If we change this policy, we update the date at the top of this page.</p>
   </div>
 </Base>
