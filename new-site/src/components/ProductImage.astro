@@ -5,5 +5,7 @@ const p = products[Astro.props.product];
 ---
 <figure class="product-figure" data-product-image>
   <img src={p.image.src} alt={p.image.alt} width={p.image.width} height={p.image.height} loading="lazy" decoding="async" />
-  <figcaption>Product image from the vendor. {p.name} is a digital download: the box and disc are a mock-up.</figcaption>
+  <figcaption>{p.image.own
+    ? `Our own photo, not the product. ${p.name} is a digital download.`
+    : `Product image from the vendor. ${p.name} is a digital download: the box and disc are a mock-up.`}</figcaption>
 </figure>

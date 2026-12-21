@@ -6,7 +6,7 @@ kind: pillar
 keyword: "binaural beats for focus"
 intent: info
 status: published
-updated: 2026-12-13
+updated: 2026-12-21
 hub: focus-audio
 answer: "Binaural beats are two slightly different tones, one in each ear, that the brain hears as a soft pulse. Research is mixed: a 2019 meta-analysis of 22 studies found a medium average effect on attention, memory, anxiety and pain, but a 2023 review found no clear proof that they change brainwaves. They are safe for most people to try with headphones at low volume, and free tracks are a good first step."
 faq:
@@ -53,3 +53,8 @@ So binaural beats may help some people focus a little. They are not a proven way
 - [Music for studying](/music-for-studying): why lyrics get in the way.
 - [White noise for studying](/white-noise-for-studying) and [pink noise vs white noise](/pink-noise-vs-white-noise).
 - [Brown noise for focus](/brown-noise-for-focus): popular, but not yet studied.
+- [Binaural beats for sleep](/binaural-beats-for-sleep): small studies, and one big one that found nothing.
+- [Gamma waves](/gamma-waves) and [40 Hz binaural beats](/40-hz-binaural-beats): what the 40 Hz research shows.
+- [Isochronic tones](/isochronic-tones): the pulsing alternative to binaural beats.
+- [Music for ADHD](/music-for-adhd): what two systematic reviews found.
+- [Brown noise vs white noise](/brown-noise-vs-white-noise), [brown noise for sleep](/brown-noise-for-sleep) and [green noise](/green-noise).

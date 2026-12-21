@@ -17,7 +17,7 @@ export interface Product {
   summary: string;
   reviewSlug: string;
   /** Product card image: vendor mock-up (cropped, no third-party logos) or our own photo where the vendor bans its images. */
-  image: { src: string; width: number; height: number; alt: string };
+  image: { src: string; width: number; height: number; alt: string; /** true = our own photo, not the vendor's */ own?: boolean };
   /** Official link builder input */
   link: { base: string; placementParam?: 'tid' | 'cam' };
 }
@@ -54,11 +54,30 @@ export const products: Record<string, Product> = {
     summary: 'A daily binaural-beat audio track. $39 one-time on the order form, 60-day refund through Digistore24.',
     reviewSlug: 'genius-wave-review',
     // Our own photo, not the vendor's: the Genius Wave affiliate terms ban images the affiliate does not own (2026-12-19).
-    image: { src: '/images/photos/headphones-desk-800.webp', width: 800, height: 533, alt: 'Grey over-ear headphones, a phone and a notebook on a white desk' },
+    image: { src: '/images/photos/headphones-desk-800.webp', width: 800, height: 533, alt: 'Grey over-ear headphones, a phone and a notebook on a white desk', own: true },
     // Link from the vendor's own affiliate link tool (realgeniuswave.com/DSAffiliates, read 2026-12-19):
     // https://realgeniuswave.com/DSvsl/?aff=ID&cam=CAMPAIGNKEY&pid=vsl. The campaign key shows per sale
     // in Digistore24 Reports > Transactions and is sent to GA4 as `placement` by the thank-you page tag.
     link: { base: `https://realgeniuswave.com/DSvsl/?aff=${AFFILIATE_ID}&pid=vsl`, placementParam: 'cam' },
+  },
+  'brain-song': {
+    id: 'brain-song',
+    name: 'The Brain Song',
+    network: 'clickbank',
+    vendor: 'brainsongx',
+    // Read on thebrainsong.com (sales page, text version, FAQ, refunds page) on 2026-12-21: $39, no subscription listed,
+    // sales page says 90-day guarantee but the site's refunds page says 60 days. Same vendor group as The Genius Wave,
+    // whose terms ban images the affiliate does not own, so we use our own photo.
+    price: '$39 one-time (sales page, Dec 21, 2026)',
+    guarantee: '90-day guarantee on the sales page; the refunds page says 60 days',
+    format: 'Digital audio track, once a day, headphones',
+    summary: 'A daily memory audio track. $39 one-time, refund through ClickBank.',
+    reviewSlug: 'brain-song-review',
+    image: { src: '/images/photos/focus-reading-headphones-800.webp', width: 800, height: 533, alt: 'A young woman with headphones reads a book at a bright white desk', own: true },
+    link: {
+      base: `https://hop.clickbank.net/?affiliate=${AFFILIATE_ID}&vendor=brainsongx&pid=vsl`,
+      placementParam: 'tid',
+    },
   },
 };
 
