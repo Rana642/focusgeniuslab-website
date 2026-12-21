@@ -60,6 +60,25 @@ export const products: Record<string, Product> = {
     // in Digistore24 Reports > Transactions and is sent to GA4 as `placement` by the thank-you page tag.
     link: { base: `https://realgeniuswave.com/DSvsl/?aff=${AFFILIATE_ID}&pid=vsl`, placementParam: 'cam' },
   },
+  'brain-song': {
+    id: 'brain-song',
+    name: 'The Brain Song',
+    network: 'clickbank',
+    vendor: 'brainsongx',
+    // Read on thebrainsong.com (sales page, text version, FAQ, refunds page) on 2026-12-21: $39, no subscription listed,
+    // sales page says 90-day guarantee but the site's refunds page says 60 days. Same vendor group as The Genius Wave,
+    // whose terms ban images the affiliate does not own, so we use our own photo.
+    price: '$39 one-time (sales page, Dec 21, 2026)',
+    guarantee: '90-day guarantee on the sales page; the refunds page says 60 days',
+    format: 'Digital audio track, once a day, headphones',
+    summary: 'A daily memory audio track. $39 one-time, refund through ClickBank.',
+    reviewSlug: 'brain-song-review',
+    image: { src: '/images/photos/focus-reading-headphones-800.webp', width: 800, height: 533, alt: 'A young woman with headphones reads a book at a bright white desk' },
+    link: {
+      base: `https://hop.clickbank.net/?affiliate=${AFFILIATE_ID}&vendor=brainsongx&pid=vsl`,
+      placementParam: 'tid',
+    },
+  },
 };
 
 /** Build the outbound affiliate URL for a placement (e.g. "verdict", "table", "final"). */
