@@ -2,6 +2,8 @@
   // Cloudflare Workers + Static Assets. Project on Shoaib's account (owner approved 2026-12-19).
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "focusgeniuslab",
+  // Shoaib's own Cloudflare account (the login sees 8 accounts; without this, deploy stops and asks). Owner OK 2026-12-20.
+  "account_id": "38dcc5b41d188d82af5c77d62632eeb4",
   "compatibility_date": "2026-12-01",
   // Worker only for /api/* (ClickBank postback -> GA4). Everything else is static.
   "main": "worker/index.js",
