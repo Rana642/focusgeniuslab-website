@@ -4,7 +4,7 @@ import { site } from '../data/site';
 // Ads text shows only once AdSense is switched on (site.adsenseClient), so the policy never describes ads we do not run.
 const ads = Boolean(site.adsenseClient);
 ---
-<Base title="Privacy policy" description="What data Focus Genius Lab collects, which cookies Google Analytics, ads and affiliate networks set, and how to opt out.">
+<Base title="Privacy policy" description={`What data Focus Genius Lab collects, which cookies Google Analytics${ads ? ', ads' : ''} and affiliate networks set, and how to opt out.`}>
   <div class="page-head"><div class="wrap"><h1>Privacy policy</h1></div></div>
   <div class="wrap section prose">
     <p class="small muted">Last updated: 21 December 2026</p>
